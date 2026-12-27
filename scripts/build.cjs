@@ -48,8 +48,9 @@ for (const lang of ['zh-CN', 'en']) {
   practice(view)
   manualPages(view)
 }
+const siteCommit = process.env.SITE_COMMIT
 write(
   'dist/version.json',
-  JSON.stringify({ version: ctx.tag, commit: ctx.sha, published: release.published_at, ...ctx.stats }, null, 2),
+  JSON.stringify({ version: ctx.tag, commit: ctx.sha, siteCommit, published: release.published_at, ...ctx.stats }, null, 2),
 )
 console.log('Built', ctx.tag, ctx.sha, ctx.stats)

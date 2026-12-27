@@ -19,6 +19,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: read
     outputs:
       publish: ${{ steps.release.outputs.publish }}
     steps:
@@ -43,9 +46,12 @@ jobs:
           if [[ -n "$PIN" ]]; then test "$tag" = "$PIN"; fi
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           # Pull requests build and test without enabling a deployment.
-          publish=false
+          publish=none
           if [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_EVENT_NAME" != pull_request ]]; then
-            publish=true
+            publish=$(gh api "repos/$GITHUB_REPOSITORY/pages" | jq -er '
+              if .build_type == "workflow" then "workflow"
+              elif .build_type == "legacy" and .source.branch == "gh-pages" and .source.path == "/" then "branch"
+              else error("Expected Pages from GitHub Actions or gh-pages / (root)") end')
           fi
           echo "publish=$publish" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
@@ -60,14 +66,69 @@ jobs:
           package-manager-cache: false
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run build
+        env:
+          SITE_COMMIT: ${{ github.sha }}
       - run: npm test
+        env:
+          SITE_COMMIT: ${{ github.sha }}
+      - uses: actions/upload-artifact@v7
+        if: steps.release.outputs.publish == 'branch'
+        with:
+          name: static-site
+          path: dist
+          if-no-files-found: error
+          retention-days: 1
       - uses: actions/upload-pages-artifact@v5
-        if: steps.release.outputs.publish == 'true'
+        if: steps.release.outputs.publish == 'workflow'
         with:
           path: dist
+  publish-branch:
+    needs: build
+    if: needs.build.outputs.publish == 'branch' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+      - uses: actions/download-artifact@v8
+        with:
+          name: static-site
+          path: ${{ runner.temp }}/site
+      - name: Update only the configured Pages branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/pages"
+          gh api "$endpoint" | jq -e '.build_type == "legacy" and .source.branch == "gh-pages" and .source.path == "/"'
+          site="$RUNNER_TEMP/site"
+          test -s "$site/index.html"
+          test -s "$site/en/index.html"
+          jq -e --arg sha "$GITHUB_SHA" '.siteCommit == $sha' "$site/version.json"
+          touch "$site/.nojekyll"
+          # Stage the complete generated tree, preserving any configured domain.
+          git --work-tree="$site" add --all -- . ':(exclude)CNAME'
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Publish Stemma website from ${GITHUB_SHA:0:12}"
+            git push origin HEAD:refs/heads/gh-pages
+          fi
+          # A push using GITHUB_TOKEN does not trigger a Pages build. Also retry
+          # a previous interrupted publication when there is no new content.
+          head=$(git rev-parse HEAD)
+          if gh api "$endpoint/builds/latest" | jq -e --arg head "$head" '.commit == $head and .status == "built"'; then
+            echo "Pages has already built $head."
+          else
+            gh api --method POST "$endpoint/builds"
+          fi
   deploy:
     needs: build
-    if: needs.build.outputs.publish == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: needs.build.outputs.publish == 'workflow' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
