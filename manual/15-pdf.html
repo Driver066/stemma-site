@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · PDF · 阅读 PDF / 标记 PDF / 导出 Word 文档 / 把笔记导出为 PDF / 交作业 / PDF 工具箱">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/15-pdf.html">
+<meta property="og:title" content="PDF · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · PDF · 阅读 PDF / 标记 PDF / 导出 Word 文档 / 把笔记导出为 PDF / 交作业 / PDF 工具箱">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/15-pdf.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" aria-current="page"><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　15</div><h1>PDF</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#阅读-pdf">阅读 PDF</a><a class="level-2" href="#标记-pdf">标记 PDF</a><a class="level-2" href="#导出-word-文档">导出 Word 文档</a><a class="level-2" href="#把笔记导出为-pdf">把笔记导出为 PDF</a><a class="level-2" href="#交作业">交作业</a><a class="level-2" href="#pdf-工具箱">PDF 工具箱</a></div></details>
+        <div class="prose"><h2 id="阅读-pdf" data-translation="reading-pdfs">阅读 PDF</h2>
+<p>在文件树里点 PDF，它在标签页里打开。</p>
+<ul>
+<li>Cmd/Ctrl+F 搜索 PDF 里的文字。</li>
+<li>工具栏的页码框里输入页码跳页，还可以缩放。底部状态栏也显示当前页和缩放比例，点「第 3/12 页」同样可以输入页码跳过去。</li>
+<li>PDF 里的网页链接在内置浏览器里打开；文档内部的链接（如目录）跳到对应页。</li>
+<li>从文件树把 PDF 拖到笔记右边缘，等右半边高亮再松手，就能左边写笔记、右边看 PDF。已经打开的 PDF 也可以直接拖动标签页分屏。</li>
+<li>PDF 的书签显示在左侧栏的「大纲」页里，带页码，点一项就跳过去，见<a href="16-organizing.html#notebook-和-pdf">大纲</a>。在那里还能加、改名、移动、删除书签并存回 PDF，见<a href="16-organizing.html#编辑-pdf-的书签">编辑 PDF 的书签</a>。</li>
+<li>工具栏最右边半黑半白的「反色」按钮把白底黑字变成黑底白字（彩色保持色相），只改页面的显示：标记照常、导出和打印不受影响，链接悬浮预览里的 PDF 页跟随下面的设置。在「设置 &gt; 外观」打开「深色主题下 PDF 默认反色」后，深色主题下 PDF 一打开就是反色的。</li>
+<li>点工具栏的「框选公式」，在页面上框住一个公式或一整段。选区会以高分辨率重新绘制，供<a href="03-math.html#识别图片里的公式">识别为 LaTeX 或 Markdown</a>。Esc 退出框选。</li>
+</ul>
+<h2 id="标记-pdf" data-translation="marking-pdfs">标记 PDF</h2>
+<p>在工具栏里选一种工具。按 Esc 或再点一次当前工具，回到阅读模式。</p>
+<ul>
+<li><strong>画笔和荧光笔</strong>可以连续写画，也能从已有标记上起笔。每次抬笔就完成一笔，不会自动弹出选框。用荧光笔划过文字可以高亮原文。</li>
+<li><strong>橡皮擦</strong>点一下擦掉整笔或一处高亮，拖过多处可以连续擦除。旧 PDF 里合成一个标记的多笔会一起擦掉。</li>
+<li><strong>选择</strong>可以直接拖动单笔。点一个标记可以改颜色或点垃圾桶删除。点 × 或选框外的空白处取消选中。</li>
+<li><strong>套索多选</strong>时，切到「选择」，从页面空白处按住并绕着几笔画圈。松手时套索自动闭合，选中当前页完整落在圈内的画笔笔迹。高亮和跨过圈边的笔迹留在原处。拖动选框内任意位置就能一起移动，点选框旁的垃圾桶或按 Delete、退格键可一起删除。</li>
+</ul>
+<p>改动自动存回 PDF 文件，别的 PDF 阅读器也能看到。</p>
+<h2 id="导出-word-文档" data-translation="exporting-a-word-document">导出 Word 文档</h2>
+<p>需要把稿件发给编辑继续修改时，打开 Markdown 笔记，选「文件 &gt; 导出 Word 文档 (.docx)…」。纸张、方向、页边距、字体、字号和行距沿用上次 PDF 设置，可以单独调整。点「导出…」选择保存位置。</p>
+<p>标题、正文、列表、引文、表格、网页链接、代码、加粗、斜体、下划线、删除线、可读取的本地图片和脚注都会带入文档。在 Word 里可以继续编辑脚注和常见的上下标、分式、根式。复杂公式会保留 LaTeX 原文，远程或无法读取的图片会保留说明文字。导出后如有提示，请检查对应位置。文首属性和隐藏注释不随稿件导出。</p>
+<h2 id="把笔记导出为-pdf" data-translation="exporting-a-note-to-pdf">把笔记导出为 PDF</h2>
+<p>打开一篇笔记，选「文件 &gt; 导出为 PDF…」。选项分成几个分区列在对话框左边，每个分区名下面写着它现在的设置；右边一边调一边看实时的分页预览：</p>
+<ul>
+<li>交作业：作业模式，每题一页，见<a href="15-pdf.html#交作业">交作业</a>。</li>
+<li>页面：纸张大小、方向、缩放和页边距。</li>
+<li>文字：字体、字号和行距；是否把文件名作为标题、是否在标题下显示属性、是否按标题生成 PDF 书签。「自动文字用英文」让 callout 标题（Problem、Solution、Proof…）等由应用加上的文字印成英文，界面是中文也一样，适合英文授课的课。</li>
+<li>脚注默认排在引用页底部。同一页重复引用只列一次。要沿用文末注，在「文字」下打开「将脚注集中排在文末」。</li>
+<li>页眉和页脚：<code>{title}</code> 文件名、<code>{page}</code> 页码、<code>{pages}</code> 总页数、<code>{date}</code> 日期，用 <code>|</code> 分成左、中、右三段。</li>
+<li>分页：在每个一级或二级标题前、在 <code>---</code> 横线处分页。单独一行写 <code>\newpage</code> 或 <code>\pagebreak</code> 总会分页。实时预览里，光标移开后，标记显示为「分页」小方框。点一下方框就能编辑原文。</li>
+<li>自定义 CSS：加你自己的样式。</li>
+</ul>
+<p>点「导出…」，选好位置并保存。做沙盒里的「导出一篇笔记」练习时，保存成功就算完成，存到沙盒内外都可以。退出沙盒时，沙盒里的 PDF 会和其他样例一起删除。</p>
+<p>选项会记住，下次导出时还是这样。笔记里还有核对推导、量纲、化学或代码检查找到的错误或警告时，对话框最上面会提醒，点「查看问题」打开<a href="08-checking.html#问题面板">问题面板</a>，也可以不管它照样导出。导出的 PDF 里公式、callout、脚注、图片和 plot 图都照样排版，<code>%%注释%%</code> 会去掉。</p>
+<p>想要 LaTeX 排版的 PDF，用<a href="14-latex.html#把笔记导出为-latex">导出为 LaTeX 并编译 PDF</a>。</p>
+<h2 id="交作业" data-translation="handing-in-homework">交作业</h2>
+<p>在导出对话框的「交作业」分区打开「作业模式」，导出适合交 Gradescope 的 PDF：</p>
+<ul>
+<li>每道题另起一页。「分题方式」决定怎么认题：自动（笔记里有二级标题 <code>##</code> 就按它，没有就按 <code>[!problem]</code>、<code>[!exercise]</code> callout）、每个二级标题、每个题目 callout，或每个一级标题。紧挨在题目 callout 上面的标题跟着题目到同一页。第一道题前面只有标题和姓名课号时，它留在第 1 页。</li>
+<li>「姓名课号」把姓名、课号、作业号和日期印在第一页顶部、单独一张封面，或者不印。从属性（front matter）读：<code>name</code>（或 <code>姓名</code>、<code>student</code>、<code>author</code>）、<code>course</code>（或 <code>课号</code>、<code>课程</code>、<code>class</code>）、<code>assignment</code>（或 <code>hw</code>、<code>homework</code>、<code>作业</code>）、<code>due</code>（或 <code>date</code>、<code>日期</code>）；没有作业号就用文件名。属性里没有名字时，在对话框里填一次，以后会记住。印出来的标签是英文。</li>
+<li>预览上方的表随时显示每道题在第几页。导出后同一张表会弹出来：PDF 传到 Gradescope 后它会让你给每道题选页，照着表选就行。「复制」把表复制成文字。</li>
+</ul>
+<p>为了知道每道题在哪一页，导出时会在每道题开头放一个看不见的链接，读出它被印在哪一页，存文件前再把它删掉：交上去的 PDF 里没有这些链接。</p>
+<h2 id="pdf-工具箱" data-translation="the-pdf-toolbox">PDF 工具箱</h2>
+<p>工具箱在单独的标签页里把 PDF 和图片的页面拼到一起。从「文件 &gt; PDF 工具箱…」打开；或者点 PDF 工具栏上的「编辑页面」按钮（带着这个 PDF）；或者在文件树里右键 PDF 或图片，选「在 PDF 工具箱中打开」。</p>
+<ul>
+<li>添加文件：点「添加文件…」，或者把 PDF、图片从文件树或桌面拖到页面之间想放的位置。</li>
+<li>点一页选中它；Shift 点选一段连续的页，Cmd/Ctrl 点选加上或去掉一页；Cmd/Ctrl+A 全选。方向键在页之间移动，Alt+方向键把选中的页往前或往后挪一格。</li>
+<li>拖动页面排顺序。「向左转」「向右转」旋转选中的页；垃圾桶按钮或 Delete 键删掉它们；「空白页」在它们后面插一张同样大小的空白页。撤销按钮或 Cmd/Ctrl+Z 撤销一步。</li>
+<li>「保存为 PDF…」把全部页存成一个 PDF：合并就是添加几个文件再保存。「保存所选页…」只存选中的页。「拆分…」按每页一个文件、每几页一个文件，或者 <code>1-3, 4-6, 7-</code> 这样的页码范围，存到你选的文件夹里；同名文件不会被覆盖，会自动加编号。</li>
+<li>「从 PDF 提取名称」按每份文件的首页，依次尝试源 PDF 的书签、前十页目录中的内部链接或点线页码、该页的醒目文字。先核对来源，取消勾选不合适的建议，再应用。手动名称会保留。提取在本地完成，不识别图片中的文字。</li>
+<li>用「命名规则」按页码或序号命名，可以设置前缀、后缀、起始编号、最少位数和分隔符。点「应用」时默认保留手动名称。「批量粘贴文件名」每行对应一个文件，空行和不足的行沿用原名，行数过多时先删去多余的行。</li>
+<li>在「拆分…」的「文件命名」里点缩略图预览，直接改名，按 Tab 或 Enter 跳到下一行。无需输入 .pdf。修改标红的名称，或点「重名自动编号」。目标文件夹有同名文件时，先确认新名称再保存。</li>
+<li>图片（比如手机拍的手写作业）会按相机记下的方向自动转正，太大的会缩小，放在 Letter 或 A4 纸上并留一点边，也可以选「跟图片一样大」（「图片纸张」）。「扫描效果」把照片变成灰度，纸更白、字更黑。iPhone 的 HEIC 照片在 macOS 上会自动转换；在 Windows 和 Linux 上请先导出成 JPEG。</li>
+<li>原来的文件不会被改，除非你保存时自己选了同一个文件名。加了密码的 PDF 不能添加，先另存一份不带密码的。</li>
+</ul>
+</div>
+        <nav class="pager"><a href="14-latex.html"><small>← 上一章</small>LaTeX</a><a href="16-organizing.html"><small>下一章 →</small>整理笔记</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/15-pdf.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#阅读-pdf">阅读 PDF</a><a class="level-2" href="#标记-pdf">标记 PDF</a><a class="level-2" href="#导出-word-文档">导出 Word 文档</a><a class="level-2" href="#把笔记导出为-pdf">把笔记导出为 PDF</a><a class="level-2" href="#交作业">交作业</a><a class="level-2" href="#pdf-工具箱">PDF 工具箱</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

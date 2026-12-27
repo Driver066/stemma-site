@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settings · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Settings · Color themes, note colors and fonts / Motion / Searching the settings / Where settings are kept">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/19-settings.html">
+<meta property="og:title" content="Settings · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Settings · Color themes, note colors and fonts / Motion / Searching the settings / Where settings are kept">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/19-settings.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" aria-current="page"><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　19</div><h1>Settings</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#color-themes-note-colors-and-fonts">Color themes, note colors and fonts</a><a class="level-2" href="#motion">Motion</a><a class="level-2" href="#searching-the-settings">Searching the settings</a><a class="level-2" href="#where-settings-are-kept">Where settings are kept</a></div></details>
+        <div class="prose"><p>Cmd/Ctrl+, (or the gear at the right of the title bar) opens the settings in a tab; while no folder is open, they take the place of the welcome page, with ← Back to return. Changes take effect at once and are saved on their own.</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Has</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General</td>
+<td>The interface language; saving: Save automatically (off at first), what pressing Save also does (spaces between Chinese and English, formatting code), file history and the kinds of file it keeps; files and links: updating links when a file moves, link previews, the templates folder, what search leaves out; the to-do list's <a href="25-tasks.html#quick-capture">quick-capture key</a>; the <a href="01-getting-started.html#checking-what-is-installed">environment</a> check, with how to install what is missing</td>
+</tr>
+<tr>
+<td>Editor</td>
+<td>The default editing mode; notes: the title above a note, line numbers, the heading path while scrolling, the word count and <a href="02-editing.html#word-count">what it leaves out</a>, lining up tables, closing quotes in text; the format bar and <a href="02-editing.html#customizing-the-format-bar">its buttons</a>; <a href="02-editing.html#focus-mode">focus mode</a>: its unit and typewriter scrolling; callout kinds of your own; completion: completions while typing, adding imports for suggestions, and how library completion is doing (pyright, clangd)</td>
+</tr>
+<tr>
+<td>Spelling and grammar</td>
+<td>English spelling and grammar: spelling, grammar, comments in code, which English, your dictionary, suggestions turned off; <a href="02-editing.html#reading-aloud-to-proofread">read aloud</a>: speed, English voice, Try it</td>
+</tr>
+<tr>
+<td>Appearance</td>
+<td><a href="19-settings.html#color-themes-note-colors-and-fonts">Color theme</a> (one for each look if you like), light or dark, inverting PDFs in the dark look, light drawing boards and structure editors in the dark look; note colors, LaTeX syntax highlighting; fonts (Latin text, Chinese text, headings, code); text size, note width (readable, full or a percentage), the highlight color for matching text; tab width (narrower when many are open, or always the whole name); <a href="19-settings.html#motion">motion</a> and the pomodoro picture; the sidebar tabs</td>
+</tr>
+<tr>
+<td>Math</td>
+<td>Typing math: snippets on or off, Stemma's snippets, the typing aids and <a href="03-math.html#writing-math">rainbow brackets</a>; your own math commands and <a href="03-math.html#numbered-equations-and-references">numbering display math</a> (as in LaTeX, all, or none); checking steps, units and chemical equations, and which earlier values math uses (this section or the whole file); how vectors are written; <a href="03-math.html#recognizing-math-in-pictures">recognizing math in pictures</a>: the default mode, the model, its Python, checking which are installed; your snippets, importing from LaTeX Suite, the list of snippets</td>
+</tr>
+<tr>
+<td>Run</td>
+<td>Python and the Python formatter, the Java development kit, class path and language server, the C++ compiler, the C compiler and their flags</td>
+</tr>
+<tr>
+<td>LaTeX</td>
+<td>Building: the build tool (latexmk or Tectonic), the TeX engine, building again on save; the profiles for export from Markdown</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>Search engine, home page, opening web links in Stemma, clearing browsing data, the ad blocker, extensions; <a href="17-browser.html#clipping-pages">clipping</a>: the folder for clipped pages, saving pictures with the note</td>
+</tr>
+<tr>
+<td>Keyboard shortcuts</td>
+<td>A list of the keys</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="color-themes-note-colors-and-fonts" data-translation="配色主题笔记颜色和字体">Color themes, note colors and fonts</h2>
+<p>With a folder open, click the palette (<strong>Switch theme</strong>) to the left of the gear in the title bar to try colors on the note in front of you.</p>
+<ul>
+<li>System, Light and Dark take effect immediately and leave the picker open.</li>
+<li>Hover over a picture to preview its colors. Move away to restore yours. You can also preview with the arrow keys. Click or press Enter to apply and close, or press Esc or click outside to dismiss the preview.</li>
+<li>Open <strong>Appearance settings</strong> to pick different themes for light and dark. With that option on, the palette changes only the current look.</li>
+</ul>
+<p>Each color theme has a light and a dark look. You can also choose the theme and the look under Settings &gt; Appearance.</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Look</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stemma</td>
+<td>The neutral warm grays it starts with</td>
+</tr>
+<tr>
+<td>Glacier and Nebula</td>
+<td>Pale ice blue by day and deep violet by night; headings from dark to light, purple italics, and orange bold and yellow italics in the dark look</td>
+</tr>
+<tr>
+<td>Paper and Ink</td>
+<td>Ink on warm paper in a serif face, closest to the exported PDF (colors from Flexoki)</td>
+</tr>
+<tr>
+<td>Catppuccin</td>
+<td>Latte by day and Mocha by night: soft pastels, headings in a rainbow</td>
+</tr>
+<tr>
+<td>Rosé Pine</td>
+<td>Dawn by day and Moon by night: muted rose, pine and gold on soft paper and dusk violet</td>
+</tr>
+<tr>
+<td>Graph and Chalk</td>
+<td>By day, notes on green-ruled graph paper in blue ink; by night, chalk on a dark green board</td>
+</tr>
+<tr>
+<td>Tracing Paper and Blueprint</td>
+<td>Graphite and drafting blue on cool white paper by day, pale blue math and amber accents on Prussian blue by night</td>
+</tr>
+<tr>
+<td>Porcelain and Amber Glass</td>
+<td>Celadon sidebars, deep green headings and blue-black math by day, warm white text and mint links on brown by night</td>
+</tr>
+<tr>
+<td>Orchard and Fireflies</td>
+<td>Leaf green math and apple red on pale wheat by day, honey-colored math and pear green headings on dark cherry by night</td>
+</tr>
+<tr>
+<td>Christmas</td>
+<td>Holly green on warm paper in First Snow, lights in a pine forest in Pine Night</td>
+</tr>
+<tr>
+<td>New Year 2027</td>
+<td>Stars on pale violet in Daybreak, fireworks against deep blue in Midnight</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Different themes for light and dark</strong> splits the picker into Light theme and Dark theme, one theme each, such as Paper in light and Catppuccin Mocha in dark. Each card then shows only that look, under that look's own name (Glacier, Nebula, Latte, Mocha, Graph paper, Chalkboard…). Both start from the theme you had; turned off, the theme of the look showing now stays for both. Until you turn it on, both looks keep the same theme, as before.</p>
+<p>The theme colors the whole app: the sidebars, tabs, code, callouts, the lines of plots, the terminal and notebook output, and the paper of the structure editor, drawing boards and 3D molecules. Graph and Chalk adds a grid or chalk dust to notes. Tracing Paper and Blueprint adds fine ticks along the edges of notes.</p>
+<p>Headings, callouts, tabs, outline markers, drafts, notebooks and manual chapters follow the theme. The illustration to the right of a note title changes with the theme and the light or dark look. It disappears in narrow panes, when you hide the title, and in focus mode.</p>
+<p>You can control the following items separately in Settings &gt; Appearance. Focus mode hides them all. The illustrations stay out of your files and exported PDFs keep their white background.</p>
+<ul>
+<li><strong>Illustration below files and outline</strong> uses the space left below the list. A long list gets the whole panel.</li>
+<li><strong>Note endpiece</strong> adds a small illustration below the last line.</li>
+<li><strong>Note corner motion</strong> lets the illustration beside the title move occasionally. Turn it off to keep the picture still without changing other <a href="19-settings.html#motion">motion</a>.</li>
+<li><strong>Code navigation</strong> shows nearby functions and comments along the right edge of wide Python, C, C++ and Java editors. Hover over a number to see its label, or click to jump to that line. The button at the top right of the editor also toggles navigation.</li>
+</ul>
+<p><strong>Note colors</strong>, as with Obsidian's Style Settings plugin, change single colors over the theme: the accent, the note title, headings 1 to 6, bold, italics, math, links and highlights. Pick the light or the dark look first: each keeps its own. A color you changed has a Follow the theme button beside it, which gives it back to the theme.</p>
+<p><strong>LaTeX syntax highlighting</strong> lets you change the colors of structure commands, environment names, general and math commands, math content, delimiters and alignment, reference keys and comments. Choose Light or Dark and change a swatch to see the sample update. Follow the theme resets one color. Follow the theme for all resets all LaTeX colors for that look.</p>
+<p><strong>Fonts</strong> pick one font each for Latin text, Chinese text, headings and code. These come with Stemma, with nothing to install:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>For</th>
+<th>Fonts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Latin text</td>
+<td>Inter, Source Serif 4, Literata</td>
+</tr>
+<tr>
+<td>Chinese text</td>
+<td>Source Han Sans (Noto Sans SC), Source Han Serif (Noto Serif SC), LXGW WenKai</td>
+</tr>
+<tr>
+<td>Headings</td>
+<td>Smiley Sans, or the Chinese fonts above</td>
+</tr>
+<tr>
+<td>Code</td>
+<td>JetBrains Mono, Fira Code, Cascadia Code, Source Code Pro, Maple Mono</td>
+</tr>
+</tbody>
+</table></div>
+<p>System, System serif, System Song and System Kai use fonts the computer already has. Latin and Chinese are chosen apart: in one line, Latin letters take the Latin font and Chinese characters the Chinese one. JetBrains Mono, Fira Code and Cascadia Code join signs such as <code>!=</code> and <code>-&gt;</code> into one, and Chinese in code comments takes the Chinese font chosen.</p>
+<p>Choose <strong>LXGW WenKai</strong> for Chinese text or Headings to show the <strong>LXGW WenKai bold stroke</strong> slider above the font sample. Drag it to compare the bold Chinese characters in 角动量 with the adjacent Latin letters. Only bold Chinese characters set in WenKai get a thicker stroke. It follows the text color. Headings set to Same as the text follow the Chinese text font.</p>
+<p>The width scales with the font size. The default of <code>0.025 em</code> adds a 0.4 pixel stroke at 16 pixels. Choose a width from 0 to 0.050 em. Set it to 0 to use the font's original bold or click Reset to return to 0.025 em. Stemma remembers the width when you switch fonts.</p>
+<h2 id="motion" data-translation="动效">Motion</h2>
+<p>Click in a note with the title in view and pause for at least four seconds. The Christmas ornaments sway, a firework opens above 2027, or a kitten blinks. In a split, only the focused note moves. Typing, choosing an input method candidate or dragging a selection brings the picture to rest. Depending on the theme, gestures are at least 18 to 36 seconds apart.</p>
+<p>Stemma also gives feedback as you work.</p>
+<ul>
+<li>A result written by Shift+Cmd/Ctrl+E (or worked out by SymPy) lights up for a moment, with a small tick after it.</li>
+<li>A step that <a href="08-checking.html">checking</a> marked as wrong lights up the same way once you put it right and the mark goes.</li>
+<li>When code finishes successfully in the output panel, a tick appears briefly.</li>
+<li>With Save automatically off, the tab's close button turns into a tick for a moment after Cmd/Ctrl+S.</li>
+<li>When a pomodoro focus session ends, the timer in the status bar shows &quot;Focus done&quot; with a leaf for a few seconds.</li>
+</ul>
+<p>In Appearance &gt; Motion, <strong>Motion</strong> defaults to Follow the system. Choose On for full motion. Reduced keeps the color changes, and Off hides the marks and the specks on the timer ring. Both keep note corners still, as does Follow the system when your system asks for less motion.</p>
+<p>For <strong>Pomodoro picture</strong>, choose the <a href="24-timer.html#the-focus-forest">focus forest</a>, the squares alone, or none.</p>
+<h2 id="searching-the-settings" data-translation="搜索设置">Searching the settings</h2>
+<p>The box above the list of sections searches all of them at once. Every word typed has to be found, in the name of a setting, in its explanation, or in the title of its group or section (&quot;save&quot; lists everything that happens on Save, &quot;dark&quot; everything about the dark look). Chinese names are also found by the first letters of their pinyin. The settings found can be changed right there; Open this page beside a section goes to the whole section, and Escape clears the search.</p>
+<h2 id="where-settings-are-kept" data-translation="设置存在哪里">Where settings are kept</h2>
+<p>Settings belong to this computer, not to a folder: another folder or the sandbox uses the same settings. A vault's own settings (where attachments go, the templates folder, Callout Manager) are read from its <code>.obsidian/</code> folder and never changed.</p>
+</div>
+        <nav class="pager"><a href="18-chemistry.html"><small>← Previous</small>Chemistry</a><a href="20-shortcuts.html"><small>Next →</small>Keyboard shortcuts</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/19-settings.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#color-themes-note-colors-and-fonts">Color themes, note colors and fonts</a><a class="level-2" href="#motion">Motion</a><a class="level-2" href="#searching-the-settings">Searching the settings</a><a class="level-2" href="#where-settings-are-kept">Where settings are kept</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

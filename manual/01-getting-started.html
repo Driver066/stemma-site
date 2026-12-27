@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>入门 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 入门 · 打开文件夹 / 界面 / 状态栏 / 通知 / 命令面板 / 整理侧栏页签 / 标签页 / 同一文件并排看 / 测试沙盒 / 检查运行环境 / 语言和外观">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/01-getting-started.html">
+<meta property="og:title" content="入门 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 入门 · 打开文件夹 / 界面 / 状态栏 / 通知 / 命令面板 / 整理侧栏页签 / 标签页 / 同一文件并排看 / 测试沙盒 / 检查运行环境 / 语言和外观">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/01-getting-started.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" aria-current="page"><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　01</div><h1>入门</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#打开文件夹">打开文件夹</a><a class="level-2" href="#界面">界面</a><a class="level-2" href="#状态栏">状态栏</a><a class="level-2" href="#通知">通知</a><a class="level-2" href="#命令面板">命令面板</a><a class="level-2" href="#整理侧栏页签">整理侧栏页签</a><a class="level-2" href="#标签页">标签页</a><a class="level-2" href="#同一文件并排看">同一文件并排看</a><a class="level-2" href="#测试沙盒">测试沙盒</a><a class="level-2" href="#检查运行环境">检查运行环境</a><a class="level-2" href="#语言和外观">语言和外观</a></div></details>
+        <div class="prose"><p>Stemma 是写数学、物理和编程作业的编辑器：笔记用 Markdown 加 LaTeX 公式，代码可以直接运行。它读写的就是普通文件夹里的普通文件，可以直接打开 Obsidian 库。</p>
+<div class="callout callout-blue" data-callout="tip">
+<div class="callout-title"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 11V7 M8 4v.5 M15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>这份手册</span></div>
+<p>状态栏左下角的「使用手册」随时打开这份手册，菜单「帮助 &gt; Stemma 使用手册」（F1）也可以。左边的搜索框能搜全部章节。想动手试，用「文件 &gt; 打开测试沙盒」，那里每个功能都有能直接改、直接运行的样例。</p>
+</div>
+<p>Windows 和 Linux 的「文件」「编辑」「视图」在窗口左上角。窗口放不下的菜单收在这一排末尾的「…」里。按 F10 打开第一个菜单，用方向键移动，回车选择，Esc 返回原来的位置。macOS 沿用屏幕顶部的系统菜单栏。</p>
+<h2 id="打开文件夹" data-translation="opening-a-folder">打开文件夹</h2>
+<p>Stemma 以文件夹为单位工作。还没打开文件夹时，欢迎页上有<a href="23-exercises.html#新手引导">新手引导</a>，帮你选语言和外观、检查运行环境、打开沙盒。用「文件 &gt; 打开文件夹…」（Cmd/Ctrl+O）选一个文件夹，左边的文件树就列出里面的文件。下次启动会自动打开上次的文件夹，标签页和分栏的布局也按文件夹记住。</p>
+<ul>
+<li>
+<p>最近打开的文件夹：「文件 &gt; 最近打开」里列着，没打开文件夹时欢迎页下方也列着，点一下就打开。在 Mac 上，右键 Dock 里的 Stemma 图标也能看到，从那里点会在新窗口打开。已经不在的文件夹，点它时会提示并从列表里去掉；悬停在一行上，右边的 × 把它从列表里移除，「文件 &gt; 最近打开 &gt; 清除最近打开的记录」清空整个列表。</p>
+</li>
+<li>
+<p>多个窗口：「文件 &gt; 新建窗口」（Cmd/Ctrl+Shift+N）开一个新窗口，每个窗口打开自己的文件夹，比如一个开数学作业、一个开物理笔记。欢迎页上按住 Cmd/Ctrl 点一个最近的文件夹，或点它右边的窗口图标，会在新窗口里打开。同一个文件夹只在一个窗口里打开：要打开的文件夹已经在别的窗口里时，那个窗口会跳到前面。退出时开着的窗口，下次启动会照原样再打开。</p>
+</li>
+<li>
+<p>Obsidian 库可以直接打开：附件文件夹、模板文件夹、Callout Manager 插件的设置会从 <code>.obsidian/</code> 里读出来。</p>
+</li>
+<li>
+<p>在文件树里单击文件，它在当前标签页打开，替换原来的文件（和 Obsidian 一样）；Cmd/Ctrl+单击、鼠标中键点击，或者右键选「在新标签页打开」，在新标签页打开。文件已经在别的标签页开着时，直接切过去。</p>
+</li>
+<li>
+<p>按住 Cmd/Ctrl，把鼠标停在文件树里的文件名上，就能在旁边<a href="05-links.html#悬停预览">预览内容</a>，不用先打开文件。按住键移到下一行可以接着看，点预览标题相当于单击文件。</p>
+</li>
+<li>
+<p>连选文件或文件夹时，先点起点，再按住 Shift 点终点。只选中两者之间的可见行，包含首尾。再次按住 Shift 点击，或按 Shift+↑/↓，可以从同一起点调整范围。按 Esc 只保留焦点所在行。</p>
+</li>
+<li>
+<p>把选中的项目一起拖到树里的文件夹就能移动。右键点选区内任意一行，可以复制路径（每行一条）或移到废纸篓。移动或删除文件夹时，其中的内容会一起处理。如果选中的都是文件，还可以分别在新标签页打开。</p>
+</li>
+<li>
+<p>新建文件：Cmd/Ctrl+N，或者在文件树上右键。文件名不写扩展名时建成笔记（<code>.md</code>）。</p>
+</li>
+<li>
+<p>文件名前的图标表示类型：笔记、LaTeX、Python、Java、C/C++、notebook、Mathematica notebook、化学结构、数据、图片等。灰色的 TeX 图标是 LaTeX 编译在 <code>.tex</code> 旁边留下的文件（<code>.aux</code>、<code>.toc</code>、<code>.synctex.gz</code> 等）。</p>
+</li>
+<li>
+<p>从文件树拖一个文件到编辑区，松手前看高亮范围。整块高亮时，在这个分区打开标签页。靠近上、下、左、右边缘时，只有半边高亮，松手就在那一侧新建分区。已经分屏时，只拆分鼠标所在的分区。</p>
+</li>
+<li>
+<p>同一分区里已经打开的文件，拖到中间会切回原标签页。把同一篇笔记或代码文件拖到边缘，可以同时看两个位置，两边的修改同步。</p>
+</li>
+<li>
+<p>要拖动插入引用，在「设置 &gt; 通用 &gt; 文件和链接」里关闭「拖动文件打开标签页或分屏」。再从文件树拖到笔记正文，就会插入链接，图片等附件会嵌入笔记。</p>
+</li>
+<li>
+<p>无论开关是否开启，拖到标签栏都能指定标签页的位置。文件已经打开时，原标签会移过去。</p>
+</li>
+<li>
+<p>文件树里可以拖动文件和文件夹，右键可以重命名、删除、在 Finder（Windows 和 Linux 上是文件管理器）中显示、复制路径。笔记移动或改名时，指向它的链接会跟着更新（见<a href="05-links.html">双链与图片</a>）。</p>
+</li>
+</ul>
+<h2 id="界面" data-translation="the-window">界面</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标题栏</td>
+<td>文件夹名、中间的搜索框（Cmd/Ctrl+P）、左侧栏开关、右侧栏开关和设置按钮</td>
+</tr>
+<tr>
+<td>左侧栏</td>
+<td>找路用的页签：文件、大纲、链接。Cmd/Ctrl+\ 显示或隐藏，右边缘可以拖宽</td>
+</tr>
+<tr>
+<td>标签页</td>
+<td>笔记、代码、PDF、图片、网页、设置都在标签页里打开。把标签拖到另一边就能分栏并排看</td>
+</tr>
+<tr>
+<td>右侧栏</td>
+<td>公式库、常数、化学、函数、变量和假设、<a href="08-checking.html#问题面板">问题</a>、<a href="24-timer.html">计时器</a>（正计时、倒计时、番茄钟）、<a href="25-tasks.html">待办</a>、<a href="17-browser.html#侧栏的网页页签">网页</a>和核对程序输出的<a href="11-running-code.html#用样例核对作业">样例</a>。后面的<a href="21-scratchpad.html">草稿栏</a>保留画图、计算、结构式、代码和 Markdown 草稿，重启不丢。按 Cmd/Ctrl+Opt/Alt+\ 显示或隐藏侧栏，拖动左边缘可以调宽</td>
+</tr>
+<tr>
+<td>输出面板</td>
+<td>运行结果、样例差异、终端、LaTeX 编译信息。Cmd/Ctrl+J 显示或隐藏</td>
+</tr>
+<tr>
+<td>状态栏</td>
+<td>左边是「使用手册」和保存状态，右边是当前文件的信息：错误和警告数、字数、光标位置、文件类型等，随文件类型不同（见下面的<a href="01-getting-started.html#状态栏">状态栏</a>）</td>
+</tr>
+</tbody>
+</table></div>
+<p>点状态栏右边的文件类型（如「Python」「Markdown」），会弹出这种语言的菜单，和菜单栏里的那个一样。</p>
+<h2 id="状态栏" data-translation="the-status-bar">状态栏</h2>
+<p>窗口最下面一条。左边是「使用手册」、正在跑的<a href="24-timer.html#一直在跑">计时器</a>和当前文件有没有保存，右边是最前面那个标签页的信息，窗口太窄时左边的几项先藏起来。</p>
+<ul>
+<li><strong>笔记、代码、LaTeX、纯文本</strong>：错误和警告数（有的时候才显示，点一下打开问题面板）、字数（笔记和纯文本）、光标所在的行和列。选中文字时行列后面写「（已选 120）」，选了好几行写「（已选 120，3 行）」；用了多个光标时显示「3 个光标」。<strong>点行列可以转到某一行</strong>：输入行号，或「行:列」（如 <code>42:7</code>）后回车。鼠标停在行列上显示文件共几行。
+<ul>
+<li>换行符：<code>LF</code>（macOS、Linux 的习惯）或 <code>CRLF</code>（Windows 传来的文件），保存时保持原样。</li>
+<li>LaTeX 文件还显示用哪个引擎编译（pdfLaTeX、XeLaTeX、LuaLaTeX）：文件开头写了 <code>% !TeX program = …</code> 就按它，否则按设置；设置里选了 Tectonic 时显示 Tectonic（它用自带的 XeTeX）；写了 <code>% !TeX root = main.tex</code> 的子文件显示「主文件：main.tex」。</li>
+<li>铃铛左边是文件类型，点一下弹出这种语言的菜单。</li>
+</ul>
+</li>
+<li><strong>Jupyter 笔记本</strong>：见<a href="12-notebooks.html#状态栏">笔记本的状态栏</a>，有当前是第几个单元格、编辑/命令模式、内核状态等。</li>
+<li><strong>PDF</strong>：缩放比例和「第 3/12 页」，点页码可以输入页码跳过去。</li>
+<li><strong>图片</strong>：宽 × 高（像素）。</li>
+</ul>
+<h2 id="通知" data-translation="notifications">通知</h2>
+<p>点状态栏右端的铃铛，回看这个窗口最近的 30 条通知，包括公式旁的提示。铃铛上的圆点表示有新消息。记录只在本次打开文件夹期间保留。</p>
+<ul>
+<li>操作完成后，右下角的卡片显示 3 秒，提醒显示 5 秒。鼠标停在卡片上可以慢慢读，移开后重新计时。卡片还在时收到相同提示，次数加一，重新计时。卡片消失后从一次算起，首次不显示次数。</li>
+<li>通知列表只合并相邻的相同记录。比如先后两轮「草稿已清空」分别出现 2 次和 5 次，中间没有其他通知，列表就显示「×7」。时间取最后一次收到通知的本地时间，非当天的记录还会显示日期。</li>
+<li>点一条记录右边的 × 只移除这一条。点「清空记录」会保留仍需处理的警报。</li>
+<li>光标留在正文里就能按 Esc 收起提示。补全列表、对话框等打开时，先由它们处理 Esc。公式旁的提示也会在继续输入或移动光标时收起。</li>
+<li>保存失败或文件在别处被改过时，提示会留在对应的编辑器里。点 × 收起后，点状态栏的红色保存状态就能再次查看和处理。收起提示不会丢弃修改。</li>
+</ul>
+<h2 id="命令面板" data-translation="the-command-palette">命令面板</h2>
+<p>记不住某个功能在哪个菜单、快捷键是什么时，按 Cmd/Ctrl+Shift+P（或「视图 &gt; 命令面板…」）打开命令面板，输入名字就能找到并执行它。</p>
+<ul>
+<li>可以搜索菜单栏里所有能点的命令（包括当前文件的 Python / Java / C / C++ / Jupyter / Markdown / LaTeX 菜单、最近打开的文件夹、各个侧栏页签和草稿），设置的各个页面，还有使用手册的每一节。</li>
+<li>怎么搜：按相关度排，名字完全一样的最前，然后是名字开头、某个词开头、包含。中文名可以打拼音首字母或整个拼音，比如 <code>scjg</code> 或 <code>suanchu</code> 找到「算出结果」，<code>dkwjj</code> 找到「打开文件夹…」；多音字两种读法都认（<code>cz</code> 和 <code>zz</code> 都能找到「重做」）。用空格隔开几个词时，每个词都要对上，也可以对上上级菜单的名字，比如 <code>符号 化简</code> 找到「编辑 &gt; 符号计算 &gt; 化简」。英文名可以只打每个词的开头几个字母（<code>wkout</code> 找到 Work Out Result）。</li>
+<li>每一行右边写着它在哪个菜单下，有快捷键的还写着快捷键，用几次就记住了。</li>
+<li>上下方向键选，回车执行，Esc 关掉。什么都不输入时，最上面是最近用过的命令。</li>
+<li>一样相关时，命令排在设置页前面，设置页排在手册章节前面。</li>
+<li>先打一个符号换成别的找法（中文输入法打出的 <code>》</code>、<code>＃</code>、<code>：</code> 也算）：
+<ul>
+<li><code>&gt;</code> 或什么都不打：找命令。</li>
+<li><code>#</code>：列出文件夹里所有笔记用到的标签（正文里的 <code>#标签</code> 和属性里的 <code>tags</code>），右边是用了几处，标签名也能打拼音首字母。回车列出用到这个标签的地方（包括它下面的 <code>#标签/子标签</code>），再回车跳过去；标签后面空一格再打字，按文件名筛选。「设置 &gt; 通用」里搜索时排除的文件夹，这里也不算。</li>
+<li><code>:</code>：跳到当前文件的某一行，<code>:42</code> 是第 42 行，<code>:42:5</code> 是第 42 行第 5 列。打的时候编辑器就滚过去并选中那一行，回车留下，Esc 回到原来的位置。</li>
+</ul>
+</li>
+<li>Cmd/Ctrl+P 搜文件时，打 <code>文件名:行号</code>（如 <code>notes:42</code>）打开文件并跳到那一行；先打 <code>&gt;</code>、<code>#</code> 或 <code>:</code> 就换成命令面板。</li>
+</ul>
+<h2 id="整理侧栏页签" data-translation="arranging-the-sidebar-tabs">整理侧栏页签</h2>
+<p>点面板标题旁的 <strong>ⓘ</strong> 查看用法。即使列表里已经有内容，说明也一直在这里。按 Esc、点说明框外面或点右上角的关闭按钮即可收起。</p>
+<p>两侧栏顶上的每个图标是一个页签。「视图」菜单中，文件、大纲、链接、公式、常数、化学、函数、变量和假设、问题依次对应 Ctrl+Cmd+1–9（Windows 和 Linux 上 Ctrl+Shift+1–9）。快捷键会打开页签所在的侧栏并切到它。计时器、待办、网页和样例也可以从「视图」菜单打开。</p>
+<p>左右侧栏的图标都只排一行。放不下时，点行尾的 <strong>…</strong>，就能按原顺序找到剩下的页签。选中页签不会改变顺序。如果当前页签还在列表里，<strong>…</strong> 会高亮，鼠标悬停可以看到页签名。拉宽侧栏，图标会依次回来。手动隐藏的页签不会出现在列表里。</p>
+<ul>
+<li><strong>拖动页签换位置</strong>，蓝色竖线是放下去的位置。拖到 <strong>…</strong> 上可以把页签移到整栏末尾。也可以从列表里把页签直接拖到任一侧的图标行，或在列表里右键操作。</li>
+<li><strong>换到另一侧</strong>：把页签拖到另一侧栏的图标行里；或者右键页签选「移到右侧栏」/「移到左侧栏」。</li>
+<li><strong>隐藏</strong>：右键页签选「隐藏此页签」。右键任意页签或图标行空白处，「页签」子菜单列出所有页签，打勾的显示，点一下就切换；用快捷键打开一个隐藏的页签，它也会重新出现。</li>
+<li><strong>恢复</strong>：右键菜单里的「恢复默认布局」，或者「设置 &gt; 外观 &gt; 侧栏页签」。设置页里也能给每个页签选放哪一侧、是否显示。</li>
+<li>布局在所有窗口通用，重启后保持。类型不同的页签之间（找路、资源、草稿）有一条细竖线隔开。</li>
+</ul>
+<h2 id="标签页" data-translation="tabs">标签页</h2>
+<p>按住 Cmd（Windows 和 Linux 上按 Ctrl），把鼠标停在顶部的文件标签上，就能<a href="05-links.html#悬停预览">预览文件</a>。按住键在标签之间移动，可以依次查看文件。点预览标题就切换到对应的标签页。关掉「链接预览」后，标签页也不再弹出预览。</p>
+<p>右键点一个标签页：</p>
+<ul>
+<li>「关闭」「关闭其他标签页」「关闭右侧的标签页」「关闭全部标签页」只管这个标签所在的那一栏。</li>
+<li>「向右拆分」把这个标签挪到右边新开的一栏（这一栏要有两个以上标签）。</li>
+<li>「在右侧再开一个视图」在右边新开一栏，再显示一次这个文件，见下面的<a href="01-getting-started.html#同一文件并排看">同一文件并排看</a>。</li>
+<li>文件的标签还有：「重命名…」（直接在标签上改名，回车确定，Esc 取消；指向它的链接一样会跟着改）、「在文件侧栏中显示」（打开侧栏，展开上面的文件夹，选中这个文件）、「在访达中显示」、「复制路径」「复制相对路径」和「移到废纸篓」。</li>
+<li>右键文件标签或文件树里的单个文件，可以查看<a href="16-organizing.html#文件历史">文件历史</a>、复制双链（图片、画板、结构式和 PDF 可复制嵌入链接）或「创建已保存文件的副本」。副本放在原文件旁边，重名会自动编号。要带上还没保存的修改，先选「保存」。</li>
+<li>笔记的「导出」里可以选 PDF、LaTeX、LaTeX 并编译 PDF、Mathematica 笔记本。代码文件可以运行、检查或在终端中运行，LaTeX 可以编译和看日志，Jupyter 笔记本可以导出为 Python 或 JShell 脚本。</li>
+<li>PDF 和支持的图片可以直接在 PDF 工具箱中打开。本地图片还能「识别图片中的公式」。</li>
+<li>右键网页标签可以刷新、静音、剪藏成笔记或复制网址。</li>
+</ul>
+<p>右键标签栏空白处或关掉最后一个标签后的空白页，可以新建文件、新建浏览器标签页，或重新打开刚才关闭的文件或网页。在文件树里右键文件夹可以只搜索这个文件夹和它的子文件夹，也可以在这里打开终端。</p>
+<p>中键点标签页也能关闭它。</p>
+<h2 id="同一文件并排看" data-translation="the-same-file-side-by-side">同一文件并排看</h2>
+<p>读到文件后面、又想对照前面某一处时，可以把同一个文件在右边再开一个视图：</p>
+<ul>
+<li>标签页右键「在右侧再开一个视图」，或者「视图 &gt; 在右侧再开一个视图」（Cmd+Opt+S）。新视图从原来的位置开始，可以各自滚动、各放一个光标。</li>
+<li>在<a href="16-organizing.html#大纲">大纲</a>里按住 Opt（Windows 和 Linux：Alt）点一个标题，或者右键标题选「在旁边打开」，旁边的视图直接跳到那一节；旁边已经有这个文件的视图时就用它，不再多开。</li>
+</ul>
+<p>两个视图都能编辑，改一边另一边马上跟着变，文件只保存一份。关掉其中一个，另一个照常编辑和保存。笔记、代码、LaTeX 这些文本文件都可以这样开；PDF、图片、notebook 不行。</p>
+<h2 id="测试沙盒" data-translation="the-sandbox">测试沙盒</h2>
+<p>「文件 &gt; 打开测试沙盒」会在临时文件夹里放一套样例并打开，每个功能一个文件夹，先读里面的「说明」，再做「练习」：每道题自动核对，做对了就变绿。沙盒里的「学习路线」告诉你先做哪篇，见<a href="23-exercises.html">练习和新手引导</a>。沙盒在你点标题栏的「退出」、打开别的文件夹或退出 Stemma 时整个删除。沙盒用的是你自己的设置，在那里改的设置会保留。</p>
+<h2 id="检查运行环境" data-translation="checking-what-is-installed">检查运行环境</h2>
+<p>写笔记、公式、画图、导出 PDF 不需要装别的东西。运行代码、Notebook、符号计算、编译 LaTeX 要用到电脑上的程序，Stemma 不会假设它们都装好了。「帮助 &gt; 检查运行环境…」（也就是「设置 &gt; 通用 &gt; 运行环境」）会逐项检查：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>用于</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>运行 Python 文件和代码块；下面三项都装在这个 Python 里</td>
+</tr>
+<tr>
+<td>Jupyter 内核（ipykernel）</td>
+<td>Python Notebook</td>
+</tr>
+<tr>
+<td>SymPy</td>
+<td><a href="09-symbolic.html">符号计算</a>，以及「算出结果」里数值算不了的部分</td>
+</tr>
+<tr>
+<td>Matplotlib 和 NumPy</td>
+<td>Notebook 和 Python 代码里画图（可选）</td>
+</tr>
+<tr>
+<td>JDK</td>
+<td>编译、运行 Java 课程作业，使用 JShell 和 Java Notebook（JDK 17 及以上版本）</td>
+</tr>
+<tr>
+<td>C++ 编译器、C 编译器</td>
+<td>运行 C++ 和 C（Mac 上是 clang，Windows、Linux 上是 gcc）</td>
+</tr>
+<tr>
+<td>LaTeX</td>
+<td>把 <code>.tex</code> 编译成 PDF（看「设置 &gt; LaTeX」选的是 latexmk 还是 Tectonic）</td>
+</tr>
+<tr>
+<td>clangd</td>
+<td>写 C 和 C++ 时的补全和错误提示（可选）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>找到的显示版本或路径；没找到的标红，点「安装方法」看这台电脑（macOS、Windows 或 Linux）上怎么装，命令旁边有复制按钮，网页链接在系统浏览器里打开。</li>
+<li>装 Python 包的命令写的是「设置 &gt; 运行」里选的那个 Python 的完整路径，保证装到 Stemma 用的地方。pip 报 externally-managed-environment（Homebrew 或较新 Linux 自带的 Python）时，照提示建一个虚拟环境，再在设置里选它。</li>
+<li>装好后点「重新检查」。刚装的编译器、LaTeX 有时要退出再打开 Stemma 才找得到。</li>
+<li>用哪个 Python、编译器在「设置 &gt; 运行」里选，见<a href="11-running-code.html">运行代码</a>。</li>
+</ul>
+<h2 id="语言和外观" data-translation="language-and-appearance">语言和外观</h2>
+<ul>
+<li>界面语言在「设置 &gt; 通用」里选（跟随系统、中文、English），切换后立即生效。这份手册、沙盒和下载的离线文档也跟着界面语言走。</li>
+<li>打开文件夹后，点顶栏齿轮左边的调色盘，选「跟随系统」「浅色」或「深色」，也可以直接换配色主题。「设置 &gt; 外观」里还能改正文字号和正文宽度。</li>
+<li>所有设置见<a href="19-settings.html">设置</a>，快捷键见<a href="20-shortcuts.html">快捷键</a>。</li>
+</ul>
+</div>
+        <nav class="pager"><span></span><a href="02-editing.html"><small>下一章 →</small>编辑笔记</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/01-getting-started.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#打开文件夹">打开文件夹</a><a class="level-2" href="#界面">界面</a><a class="level-2" href="#状态栏">状态栏</a><a class="level-2" href="#通知">通知</a><a class="level-2" href="#命令面板">命令面板</a><a class="level-2" href="#整理侧栏页签">整理侧栏页签</a><a class="level-2" href="#标签页">标签页</a><a class="level-2" href="#同一文件并排看">同一文件并排看</a><a class="level-2" href="#测试沙盒">测试沙盒</a><a class="level-2" href="#检查运行环境">检查运行环境</a><a class="level-2" href="#语言和外观">语言和外观</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

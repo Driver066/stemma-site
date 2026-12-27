@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chemistry · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Chemistry · Writing formulas and equations / Balance check / Molar mass / Periodic table / Structures / Dark and light / Lone pairs, charges a">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/18-chemistry.html">
+<meta property="og:title" content="Chemistry · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Chemistry · Writing formulas and equations / Balance check / Molar mass / Periodic table / Structures / Dark and light / Lone pairs, charges a">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/18-chemistry.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" aria-current="page"><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　18</div><h1>Chemistry</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#writing-formulas-and-equations">Writing formulas and equations</a><a class="level-2" href="#balance-check">Balance check</a><a class="level-2" href="#molar-mass">Molar mass</a><a class="level-2" href="#periodic-table">Periodic table</a><a class="level-2" href="#structures">Structures</a><a class="level-3" href="#dark-and-light">Dark and light</a><a class="level-3" href="#lone-pairs-charges-and-curved-arrows">Lone pairs, charges and curved arrows</a><a class="level-3" href="#chemdraws-hotkeys">ChemDraw's hotkeys</a><a class="level-3" href="#in-a-note">In a note</a><a class="level-3" href="#smiles">SMILES</a><a class="level-3" href="#3d">3D</a><a class="level-3" href="#from-chemdraw">From ChemDraw</a><a class="level-2" href="#significant-figures">Significant figures</a><a class="level-3" href="#uncertainty">Uncertainty</a><a class="level-3" href="#result-units">Result units</a><a class="level-2" href="#formula-packs">Formula packs</a><a class="level-2" href="#ice-tables">ICE tables</a><a class="level-2" href="#reagent-tables">Reagent tables</a><a class="level-2" href="#calibration-curves">Calibration curves</a><a class="level-2" href="#tlc-plates">TLC plates</a><a class="level-2" href="#units">Units</a><a class="level-2" href="#export">Export</a></div></details>
+        <div class="prose"><p>To control a burette, watch an indicator change color and record pH in your notes, see <a href="26-labs.html#acidbase-titration">acid–base titration</a>.</p>
+<p>Chemical formulas and equations are written the way mhchem writes them: inside <code>\ce{…}</code> in math. Notes, exported PDFs and exported LaTeX all typeset them.</p>
+<h2 id="writing-formulas-and-equations" data-translation="写化学式和方程式">Writing formulas and equations</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Write</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>$\ce{H2O}$</code></td>
+<td><span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathrm">H</span><span class="mord"><span class="mord"><span class="mord rlap"><span class="katex-inner"><span class="mord" style="color:transparent;"><span class="mord mathnormal" style="margin-right:0.0785em;color:transparent;">X</span></span></span><span class="katex-fix"></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:-0.15em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord mathrm">O</span></span></span></span></span>: digits become subscripts</td>
+</tr>
+<tr>
+<td><code>$\ce{SO4^2-}$</code>, <code>$\ce{Fe^{3+}}$</code>, <code>$\ce{OH-}$</code></td>
+<td>Charges of ions</td>
+</tr>
+<tr>
+<td><code>$\ce{CuSO4*5H2O}$</code></td>
+<td>The dot of a hydrate</td>
+</tr>
+<tr>
+<td><code>$\ce{2H2 + O2 -&gt; 2H2O}$</code></td>
+<td>An equation; <code>+</code> needs a space on each side</td>
+</tr>
+<tr>
+<td><code>$\ce{N2 + 3H2 &lt;=&gt; 2NH3}$</code></td>
+<td>An equilibrium</td>
+</tr>
+<tr>
+<td><code>$\ce{CaCO3 -&gt;[\Delta] CaO + CO2 ^}$</code></td>
+<td>Conditions over the arrow; <code>^</code> is a gas, <code>v</code> a precipitate</td>
+</tr>
+<tr>
+<td><code>$\ce{A -&gt;[above][below] B}$</code></td>
+<td>Text over and under the arrow</td>
+</tr>
+<tr>
+<td><code>$\ce{H2O(l)}$</code>, <code>$\ce{NaCl(aq)}$</code></td>
+<td>States</td>
+</tr>
+<tr>
+<td><code>$\pu{25.0 mL}$</code>, <code>$\pu{-285.8 kJ/mol}$</code></td>
+<td>A number with its unit</td>
+</tr>
+</tbody>
+</table></div>
+<p>Type <code>cee</code> in math for <code>\ce{}</code> and <code>pu</code> for <code>\pu{}</code>; in the text of a note, <code>cee</code> gives <code>$\ce{}$</code>. Inside <code>\ce{}</code> and <code>\pu{}</code> the math snippets and automatic fractions stay out of the way, so <code>H2</code> does not become <code>H_{2}</code> and <code>-&gt;</code> does not become <code>\to</code>.</p>
+<p>The format bar and the Markdown menu of the menu bar have a Chemistry group: arrows, equilibrium arrows, arrows with conditions, charges, states, precipitates and gases. With the cursor in a <code>\ce{}</code> they go in where it is; elsewhere they come in a <code>\ce{}</code> of their own.</p>
+<h2 id="balance-check" data-translation="配平检查">Balance check</h2>
+<p>An equation in <code>\ce{}</code> is checked for the number of each atom and the total charge on its two sides. If they differ, the equation gets a yellow wavy underline; rest the mouse on it to see which atoms differ, as &quot;O is 2 on the left and 1 on the right&quot;.</p>
+<ul>
+<li>When Stemma finds a balance, the card previews the equation with the new coefficients in green. Click Balance to set the smallest whole counts that balance it: <code>H2 + O2 -&gt; H2O</code> becomes <code>2H2 + O2 -&gt; 2H2O</code>. Ionic redox equations balance too; write electrons as <code>e-</code>.</li>
+<li>Click Ignore to skip this equation. To check it again, click the gray mark in Live Preview and choose Resume checking.</li>
+<li>What it cannot read is left alone: formulas with placeholders such as <code>R</code> or <code>n</code>, and chains of steps like <code>A -&gt; B -&gt; C</code>.</li>
+<li>Organic steps, written with reagents over the arrow and a compound of two or more carbons, are usually not balanced, and are not checked.</li>
+<li>Settings &gt; Checking &gt; Check chemical equations turns it off.</li>
+</ul>
+<h2 id="molar-mass" data-translation="摩尔质量">Molar mass</h2>
+<p>Rest the mouse on a formula in <code>\ce{}</code> to see its molar mass and each element's share of the mass. Over the rest of an equation, it lists the molar mass of every species and says whether the equation is balanced. On a balance check card, click <strong>Molar masses</strong> to expand or collapse the list. If the list doesn't fit, scroll inside the card.</p>
+<p>The table uses IUPAC standard atomic weights, which have no units. For elements without a standard atomic weight, brackets show an isotope's mass number, such as <code>[98]</code> for technetium. Molar masses estimated from these numbers are marked ≈ and given in g/mol.</p>
+<h2 id="periodic-table" data-translation="周期表">Periodic table</h2>
+<p>Click the flask in the right sidebar to open Chemistry. Pick a common element or search for <code>Fe</code>, <code>26</code>, <code>iron</code> or <code>铁</code>. Try a pinyin initial such as <code>t</code>, use the arrow keys to pick a suggestion and press Enter. Capitalization matters. <code>Co</code> is cobalt and <code>CO</code> is carbon monoxide.</p>
+<p>Click <strong>Open the Full Table</strong> to keep your search and selection in a larger tab.</p>
+<ul>
+<li><strong>Find an element.</strong> Hover to preview its electron shells, period and group without changing what you insert. Click to see its configuration, ground term and common oxidation states.</li>
+<li><strong>Explore trends.</strong> Click a category in the legend to highlight it. Click again to clear it. Select <strong>Electronegativity</strong> for values on the Pauling scale. A dash means no data.</li>
+<li><strong>Compare elements.</strong> Click <strong>Pin to Compare</strong>, then type the symbol, name or atomic number of any other element, or click it in the table. For example, pin iron and type <code>Cu</code> to compare iron and copper. Click <strong>Pin Cu instead</strong> to swap columns. The insertion buttons use the element on the right.</li>
+<li><strong>Explore a formula.</strong> Type <code>CuSO4*5H2O</code> to highlight copper, sulfur, oxygen and hydrogen. Click oxygen to see its properties alongside the atom counts, mass fractions and molar mass of the hydrate.</li>
+<li><strong>Use the keyboard.</strong> Press <code>Ctrl+Shift+6</code> (<code>Ctrl+Cmd+6</code> on Mac) or choose <strong>View &gt; Chemistry</strong> to focus search and select the current query. You can type <code>5/8</code> in a note as usual. In the full table, press Tab to enter the grid, use the arrow keys to move and press Tab again for the insertion buttons. Esc dismisses suggestions, clears the search or filter, then ends a comparison.</li>
+</ul>
+<p>Place the cursor in a note, then click <strong>Symbol</strong>, <strong>Molar mass</strong> or <strong>Configuration</strong>. For a compound you can insert the formula or the full result, such as <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mopen">(</span><span class="mord"><span class="mord"><span class="mord mathrm">CuSO</span></span><span class="mord"><span class="mord"><span class="mord rlap"><span class="katex-inner"><span class="mord" style="color:transparent;"><span class="mord mathnormal" style="margin-right:0.0785em;color:transparent;">X</span></span></span><span class="katex-fix"></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:-0.15em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span><span class="mord mtight"><span class="mord mtight">4</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord">⋅</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">H</span><span class="mord"><span class="mord"><span class="mord rlap"><span class="katex-inner"><span class="mord" style="color:transparent;"><span class="mord mathnormal" style="margin-right:0.0785em;color:transparent;">X</span></span></span><span class="katex-fix"></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:-0.15em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0em;"><span style="top:-2.7em;"><span class="pstrut" style="height:2.7em;"></span><span><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord mathrm">O</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">249.677</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathrm">g/mol</span></span></span></span></span>. The full table shows the destination file. Click its name to return to the note. When no editor is available, the buttons copy LaTeX.</p>
+<h2 id="structures" data-translation="结构式">Structures</h2>
+<p>Structure files open in the structure editor, Ketcher: <code>.ket</code> (Ketcher's own), <code>.mol</code> and <code>.sdf</code> (molfiles), <code>.rxn</code> (reactions), and <code>.cdxml</code> and <code>.cdx</code> (ChemDraw). Click one in the file tree. The editor saves to the file as you draw, in the file's own format, so a ChemDraw file stays a ChemDraw file.</p>
+<ul>
+<li>The left toolbar has bonds (single, double, triple, wedges and hashes), chains, charges, reaction arrows and plus signs. Rings are in the bottom toolbar, and elements in the right one; its periodic table button has the rest.</li>
+<li>The arrow button of the left toolbar opens all the arrows: equilibrium, retrosynthesis and free curved ones. For mechanism arrows that stay on their atoms, see below. Radicals, isotopes and charges are in the properties of an atom: double-click it.</li>
+<li>Undo, redo and zoom are in the top toolbar. Its structure tools hold Layout, Clean Up, Aromatize and Calculate CIP, which marks stereocenters R or S. The cube shows the structure in 3D.</li>
+</ul>
+<h3 id="dark-and-light" data-translation="深色和浅色">Dark and light</h3>
+<p>While the app is dark, the structure editor is dark too: its white turns near black, bonds and carbon turn light, and each element keeps its colour, made light enough to read on the dark canvas (light elements such as chlorine, sulfur and fluorine do not go dark). The half-filled circle next to the cube in the top toolbar switches this one editor between light and dark, in the scratchpad's structure page as well; a change of the theme or of the setting puts every editor back as the setting says. To keep a white canvas in the dark theme, turn on &quot;Light structure editor in the dark look&quot; under Settings &gt; Appearance. Structures drawn in notes and exported PDFs are not affected.</p>
+<h3 id="lone-pairs-charges-and-curved-arrows" data-translation="孤对电子电荷和弯箭头">Lone pairs, charges and curved arrows</h3>
+<p>What Ketcher does not draw is on the strip at the bottom right of the editor:</p>
+<ul>
+<li><strong>Lone pairs</strong> shows the lone pairs of every atom, counted from its valence electrons, its charge, its bonds and its hydrogens: two on the oxygen of an alcohol, three on a halide, none on most carbons. The button beside it draws each pair as two dots or as a bar.</li>
+<li>The lone pair tool adds a pair to the atom clicked, or takes away the pair clicked; the single electron tool adds one electron, for a radical or a Lewis symbol. Then the atom keeps the pairs as placed, and is no longer counted.</li>
+<li>⊕ and ⊖ add a circled charge, and δ+ and δ− a partial charge, to the atom clicked; click again to take it away. A circled charge counts as the atom's charge when none is set on the atom itself.</li>
+<li>The s, p and sp³ tools draw an orbital on the atom clicked, for a picture of bonding: an s as a shaded sphere, a p as two lobes, an sp³ as one big lobe with its small back lobe. A p goes up first, and across if one is already up; an atom can have several p and sp³ orbitals. With no tool picked, drag the end of a lobe to turn it or make it longer, or the edge of an s to make it bigger.</li>
+<li>The curved arrow draws an arrow for a mechanism: drag from a lone pair, a bond or an atom to an atom or a bond. The fishhook arrow is the same for one electron. Each end stays on what it was dragged from and to, so the arrows follow the atoms when they move.</li>
+<li>With no tool picked, drag a pair, an electron or a charge to move it around its atom. Click an arrow to pick it and drag the dot in its middle to bend it. Delete takes away what is picked, the eraser what is clicked, and ⌘Z or Ctrl+Z takes back a change.</li>
+</ul>
+<p>They are saved in <code>.ket</code> and <code>.cdxml</code> files, and drawn in the note's picture and its PDF. A <code>.mol</code>, <code>.rxn</code>, <code>.sdf</code> or <code>.cdx</code> file cannot keep them: the strip says so, with a button that saves a copy as <code>.ket</code> (or <code>.cdxml</code> for a <code>.cdx</code>).</p>
+<p>A <code>.cdxml</code> file works both ways with ChemDraw. Lone pairs, electrons and charges drawn in ChemDraw, its curved arrows, its δ+ and δ− and its s, p and hybrid orbitals show up when the file opens here, ready to move or erase; Ketcher alone would leave them out. Saved here, they are written as ChemDraw's own symbols, arcs and captions, so ChemDraw shows them too; ChemDraw draws arcs of a quarter, a third, a half or three quarters of a turn only, so an arrow's bow may change a little there. Changed in ChemDraw and opened here again, the file shows what ChemDraw has.</p>
+<p>A <code>.cdx</code> file cannot keep them. When one with ChemDraw's lone pairs or charges opens, the strip says so and nothing is saved until you choose: <strong>Save a copy as .cdxml and edit that</strong>, leaving the ChemDraw file as it was, or <strong>Edit this file anyway</strong>.</p>
+<h3 id="chemdraws-hotkeys" data-translation="chemdraw-快捷键">ChemDraw's hotkeys</h3>
+<p>The structure editor takes ChemDraw's hotkeys: rest the pointer on an atom or a bond and press a key. After a key, the next one goes to the atom just drawn (ChemDraw's hotspot, shown highlighted) until the mouse moves, so keys can follow one another: over an atom, <code>1 1 1</code> draws a chain of three. The arrow keys move the hotspot along a bond. ⌘Z or Ctrl+Z takes back each key. Over nothing, keys are Ketcher's own.</p>
+<p>Over an atom, a letter writes a label in its place:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Label</th>
+<th>Key</th>
+<th>Label</th>
+<th>Key</th>
+<th>Label</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>o</code> or <code>q</code></td>
+<td>OH</td>
+<td><code>O</code></td>
+<td>OMe</td>
+<td><code>n</code> or <code>w</code></td>
+<td>NH₂</td>
+</tr>
+<tr>
+<td><code>N</code></td>
+<td>NO₂</td>
+<td><code>s</code></td>
+<td>SH</td>
+<td><code>S</code></td>
+<td>SiH₃</td>
+</tr>
+<tr>
+<td><code>p</code></td>
+<td>PH₂</td>
+<td><code>P</code></td>
+<td>Ph</td>
+<td><code>f</code></td>
+<td>F</td>
+</tr>
+<tr>
+<td><code>F</code></td>
+<td>CF₃</td>
+<td><code>l</code> or <code>C</code></td>
+<td>Cl</td>
+<td><code>L</code></td>
+<td>Li</td>
+</tr>
+<tr>
+<td><code>b</code></td>
+<td>Br</td>
+<td><code>B</code></td>
+<td>BH₂</td>
+<td><code>h</code></td>
+<td>H</td>
+</tr>
+<tr>
+<td><code>H</code></td>
+<td>Cbz</td>
+<td><code>y</code></td>
+<td>Boc</td>
+<td><code>Q</code></td>
+<td>Fmoc</td>
+</tr>
+<tr>
+<td><code>m</code></td>
+<td>Me</td>
+<td><code>M</code></td>
+<td>MgBr</td>
+<td><code>c</code></td>
+<td>CH₃</td>
+</tr>
+<tr>
+<td><code>i</code></td>
+<td>I</td>
+<td><code>d</code></td>
+<td>D</td>
+<td><code>A</code></td>
+<td>Ac</td>
+</tr>
+<tr>
+<td><code>e</code></td>
+<td>Et</td>
+<td><code>E</code></td>
+<td>CO₂Me</td>
+<td><code>+</code> / <code>-</code></td>
+<td>charge up / down</td>
+</tr>
+</tbody>
+</table></div>
+<p>OMe, NO₂, Ph, CF₃, Cbz, Boc, Fmoc, Me, MgBr, Ac, Et and CO₂Me are drawn as abbreviations, which Ketcher can expand from the menu of a right-click.</p>
+<p>A number or another letter over an atom grows from it, the atom staying as it is. From the end of a chain, what grows zigzags on from it; from inside one, it is added to the atom:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Grows</th>
+<th>Key</th>
+<th>Grows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>1</code> or <code>0</code></td>
+<td>a bond</td>
+<td><code>2</code></td>
+<td>C=O (and the chain on)</td>
+</tr>
+<tr>
+<td><code>3</code> or <code>a</code></td>
+<td>a phenyl</td>
+<td><code>4</code> / <code>5</code></td>
+<td>a wedged / hashed methyl (and the chain on)</td>
+</tr>
+<tr>
+<td><code>6</code> / <code>7</code></td>
+<td>a cyclohexyl / cyclopentyl</td>
+<td><code>v</code> / <code>u</code></td>
+<td>a cyclopropyl / cyclobutyl</td>
+</tr>
+<tr>
+<td><code>8</code></td>
+<td>a double bond</td>
+<td><code>9</code></td>
+<td>a methyl (and the chain on)</td>
+</tr>
+<tr>
+<td><code>z</code></td>
+<td>a triple bond</td>
+<td><code>Z</code></td>
+<td>an azide, N₃</td>
+</tr>
+<tr>
+<td><code>k</code></td>
+<td>a sulfonyl, SO₂</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The rings take the atom as one of their corners: a phenyl or a cycloalkyl on an end, a spiro ring inside a chain.</p>
+<p>Over a bond:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Does</th>
+<th>Key</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>1</code> / <code>2</code> / <code>3</code></td>
+<td>single / double / triple</td>
+<td><code>D</code></td>
+<td>aromatic</td>
+</tr>
+<tr>
+<td><code>w</code></td>
+<td>wedge (again: turned round)</td>
+<td><code>h</code>, <code>W</code> or <code>H</code></td>
+<td>hash</td>
+</tr>
+<tr>
+<td><code>y</code></td>
+<td>wavy</td>
+<td><code>a</code></td>
+<td>fuses a benzene</td>
+</tr>
+<tr>
+<td><code>z</code></td>
+<td>fuses a cyclopentadiene</td>
+<td><code>v</code>, <code>4</code>–<code>8</code></td>
+<td>fuses a ring of 3, 4 to 8</td>
+</tr>
+</tbody>
+</table></div>
+<p>A fused ring goes on the side of the bond with fewer atoms, or else on the side the pointer is.</p>
+<h3 id="in-a-note" data-translation="在笔记里">In a note</h3>
+<p>Embed a structure file as a picture: <code>![[aspirin.mol]]</code>, or <code>![[aspirin.mol|200]]</code> for a width of 200 pixels. Rest the mouse on the picture for its buttons: Edit opens the file in the editor beside the note, and 3D shows it in three dimensions. The picture follows changes to the file.</p>
+<p>The Chemistry button of the format bar has Draw a Structure…, which makes a new <code>Structure &lt;date&gt;.ket</code> where pasted pictures go, embeds it at the cursor and opens it in the editor.</p>
+<h3 id="smiles" data-translation="smiles">SMILES</h3>
+<p>A <code>smiles</code> code block draws a structure for each line. A name after the SMILES goes under the picture; lines starting with <code>#</code> are left out; <code>&gt;&gt;</code> writes a reaction.</p>
+<pre><code class="language-markdown">```smiles
+CCO ethanol
+C[C@H](N)C(=O)O L-alanine
+CC(=O)O.OCC&gt;&gt;CC(=O)OCC.O esterification
+```
+</code></pre>
+<p>Click the pictures to edit the block. A line that cannot be read says so.</p>
+<h3 id="3d" data-translation="3d">3D</h3>
+<p>The 3D button works out the molecule's shape, with its hydrogens: bond lengths and angles from crystal structures, then a force field (MMFF94). Drag to turn it, scroll to zoom, and choose Ball and stick, Sticks or Space-filling. Esc closes it. Reactions have no 3D.</p>
+<p>If the 3D calculation fails, the viewer tries to draw a flat diagram and labels it at the bottom. You can rotate it to inspect which atoms are connected. The diagram cannot tell you the actual bond angles or shape.</p>
+<h3 id="from-chemdraw" data-translation="从-chemdraw-粘贴">From ChemDraw</h3>
+<p>Copy a drawing in ChemDraw and paste it into a note: it is saved as a <code>.cdx</code> file where pasted pictures go, embedded, and drawn. Edit opens it in the structure editor.</p>
+<p>PDF export draws embedded structures and SMILES blocks as they are in the note.</p>
+<h2 id="significant-figures" data-translation="有效数字">Significant figures</h2>
+<p>Markdown &gt; Math &gt; Significant Figures in This Note (also on a right-click on math) turns on counting significant figures for the note (it writes <code>sigfigs: true</code> in its front matter, so it stays on). Sig figs then shows in the status bar; click it to turn it off. It is off unless turned on, since physics and math courses do not count them.</p>
+<p>With it on, Work Out Result rounds each result as chemistry courses do:</p>
+<ul>
+<li>A number with a decimal point, or with a unit after it, is measured: <code>2.50</code> has three figures, <code>0.0040</code> two, <code>25\,\mathrm{mL}</code> two. A whole number without a unit, such as the 2 of <code>2\pi r</code>, is exact, and so are constants.</li>
+<li>Products, quotients, powers and roots keep the fewest figures of what goes in; sums and differences keep the last decimal place they all have.</li>
+<li>A logarithm keeps as many decimal places as its argument has figures, so <code>-\log(1.8 \times 10^{-5})</code> gives <code>4.74</code>; <code>10^{-4.74}</code> gives two figures back.</li>
+<li>Zeros that only hold the place are not written as figures: 3000 to two figures is <code>3.0 \times 10^{3}</code>.</li>
+</ul>
+<h3 id="uncertainty" data-translation="不确定度">Uncertainty</h3>
+<p>A value written with <code>\pm</code>, as <code>$m = 2.50 \pm 0.02\,\mathrm{g}$</code>, carries its uncertainty: results worked out from it get theirs by propagating the uncertainties (first order, added in quadrature), and are written as <code>(100.0 \pm 0.8)\,\mathrm{g/L}</code>, the uncertainty to one figure, or two when it starts with 1.</p>
+<h3 id="result-units" data-translation="结果的单位">Result units</h3>
+<p>A result is given in the units the note wrote its values in, where they fit: grams and liters stay grams and liters, rather than kilograms and cubic meters. Named units such as J and N keep their names.</p>
+<h2 id="formula-packs" data-translation="公式包">Formula packs</h2>
+<p>The formula library has four packs for chemistry: General Chemistry 1 (stoichiometry, gases, thermochemistry, atoms and bonding), General Chemistry 2 (solutions, kinetics, equilibrium, acids and bases, thermodynamics, electrochemistry, nuclear), Analytical Chemistry (statistics, calibration, titrations, activity, spectroscopy, chromatography) and Physical Chemistry (thermodynamics, kinetics, statistical mechanics, quantum chemistry).</p>
+<h2 id="ice-tables" data-translation="ice-表">ICE tables</h2>
+<p>An <code>ice</code> code block sets up an equilibrium and solves it. Write the reaction, the starting amounts on a line beginning <code>I:</code>, and the constant:</p>
+<pre><code class="language-markdown">```ice
+HA(aq) &lt;=&gt; H+(aq) + A-(aq)
+I: 0.10, 0, 0
+Ka = 1.8e-5
+```
+</code></pre>
+<p>It shows the I, C and E rows, the constant written out in x, x itself, and the pH and pOH when H⁺, H₃O⁺ or OH⁻ is in the table. The equation is solved exactly, not by taking x as small; a line under the table says whether the 5 % rule would have held. Solids, liquids and water, marked <code>(s)</code> or <code>(l)</code>, are left out of the constant and need no starting amount. The constant can be K, Kc, Kp, Ka, Kb, Ksp or Kw, written <code>1.8e-5</code> or <code>1.8 \times 10^{-5}</code>. Results keep the fewest significant figures of what was given.</p>
+<h2 id="reagent-tables" data-translation="试剂表">Reagent tables</h2>
+<p>A <code>reagents</code> code block is the reagent table of a lab notebook: write a reagent on each line, its cells split by <code>|</code>, and the rest is worked out.</p>
+<pre><code class="language-markdown">```reagents
+benzoic acid | C7H6O2 | 1.22 g | 1 equiv
+methanol | CH3OH | 3 equiv | d 0.792
+sulfuric acid | H2SO4 | 0.10 mL | d 1.84 | cat.
+product: methyl benzoate | C8H8O2 | 1.05 g
+```
+</code></pre>
+<ul>
+<li>The first cell is the name; <code>product:</code> in front marks what is made.</li>
+<li>The other cells can come in any order: a formula (its molar mass is worked out) or a molar mass (<code>122.12 g/mol</code>, <code>MW 122.12</code>); a mass (<code>g</code>, <code>mg</code>); an amount (<code>mmol</code>, <code>mol</code>); a volume (<code>mL</code>, <code>µL</code>); equivalents (<code>1.5 equiv</code>, <code>1.5 eq</code>); a density (<code>d 0.792</code>, <code>0.792 g/mL</code>); a concentration (<code>2.0 M</code>); a purity (<code>98%</code>). Anything else, such as <code>cat.</code> or <code>solvent</code>, is kept as a note.</li>
+<li>The first reagent whose amount can be worked out sets the scale. The others get their mmol, mass and volume from their equivalents, or their equivalents from what was weighed out. Values worked out are shown in color.</li>
+<li>The product's theoretical yield is one equivalent (or as many as written), and when its mass is given, the yield in percent.</li>
+</ul>
+<h2 id="calibration-curves" data-translation="标准曲线">Calibration curves</h2>
+<p>A <code>calibration</code> code block fits a straight line to standards by least squares and reads unknowns off it:</p>
+<pre><code class="language-markdown">```calibration
+x: concentration (mg/L)
+y: absorbance
+0, 0.002
+1.0, 0.101
+2.0, 0.198
+4.0, 0.405
+unknown: 0.150, 0.153, 0.149
+```
+</code></pre>
+<p>It shows the line with the uncertainties of its slope and intercept, R², the standard deviation about the line, a plot of the standards, the line and the unknowns, and each unknown's x with its standard uncertainty. Several measurements of one unknown on its line are averaged; name unknowns as <code>unknown A:</code>, <code>unknown B:</code>.</p>
+<h2 id="tlc-plates" data-translation="tlc-薄层板">TLC plates</h2>
+<p>A <code>tlc</code> code block draws a thin-layer chromatography plate and works out the Rf of each spot:</p>
+<pre><code class="language-markdown">```tlc
+solvent: 3:1 hexanes/EtOAc
+front: 5.0 cm
+SM: 2.1
+co: 2.1, 3.4
+product: 3.4, 1.0 faint
+stain: UV, then KMnO4
+```
+</code></pre>
+<p><code>front</code> is how far the solvent ran from the line the lanes were spotted on, and each lane how far its spots ran, in the same unit. Without a front, the numbers are taken as Rf. Spots with the same Rf in different lanes are drawn in the same color, as a co-spot shows them. Add <code>faint</code> to a spot for a pale one, or <code>streak</code> for one that tails. The Chemistry button of the format bar has TLC Plate.</p>
+<h2 id="units" data-translation="单位">Units</h2>
+<p>Units in math know what chemistry writes: <code>g</code>, <code>L</code>, <code>mL</code>, <code>mol</code>, <code>mmol</code>, <code>M</code> (mol/L), <code>atm</code>, <code>Torr</code>, <code>mmHg</code>, <code>bar</code>, <code>kJ/mol</code>, <code>kcal</code>, <code>cm^{-1}</code>, <code>Da</code> and <code>u</code>, with the prefixes k, m, u (micro), n and others. So Work Out Result and the <a href="08-checking.html#units">unit check</a> work for chemistry problems too. <code>pH</code> is not taken for a unit.</p>
+<h2 id="export" data-translation="导出">Export</h2>
+<p>A note that uses <code>\ce</code> or <code>\pu</code> gets <code>\usepackage[version=4]{mhchem}</code> when it is exported to LaTeX.</p>
+</div>
+        <nav class="pager"><a href="17-browser.html"><small>← Previous</small>Browser</a><a href="19-settings.html"><small>Next →</small>Settings</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/18-chemistry.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#writing-formulas-and-equations">Writing formulas and equations</a><a class="level-2" href="#balance-check">Balance check</a><a class="level-2" href="#molar-mass">Molar mass</a><a class="level-2" href="#periodic-table">Periodic table</a><a class="level-2" href="#structures">Structures</a><a class="level-3" href="#dark-and-light">Dark and light</a><a class="level-3" href="#lone-pairs-charges-and-curved-arrows">Lone pairs, charges and curved arrows</a><a class="level-3" href="#chemdraws-hotkeys">ChemDraw's hotkeys</a><a class="level-3" href="#in-a-note">In a note</a><a class="level-3" href="#smiles">SMILES</a><a class="level-3" href="#3d">3D</a><a class="level-3" href="#from-chemdraw">From ChemDraw</a><a class="level-2" href="#significant-figures">Significant figures</a><a class="level-3" href="#uncertainty">Uncertainty</a><a class="level-3" href="#result-units">Result units</a><a class="level-2" href="#formula-packs">Formula packs</a><a class="level-2" href="#ice-tables">ICE tables</a><a class="level-2" href="#reagent-tables">Reagent tables</a><a class="level-2" href="#calibration-curves">Calibration curves</a><a class="level-2" href="#tlc-plates">TLC plates</a><a class="level-2" href="#units">Units</a><a class="level-2" href="#export">Export</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>整理笔记 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 整理笔记 · 搜索 / 在文件中替换 / 大纲 / Notebook 和 PDF / 编辑 PDF 的书签 / 链接面板 / 模板 / 文件历史">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/16-organizing.html">
+<meta property="og:title" content="整理笔记 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 整理笔记 · 搜索 / 在文件中替换 / 大纲 / Notebook 和 PDF / 编辑 PDF 的书签 / 链接面板 / 模板 / 文件历史">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/16-organizing.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" aria-current="page"><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　16</div><h1>整理笔记</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#搜索">搜索</a><a class="level-2" href="#在文件中替换">在文件中替换</a><a class="level-2" href="#大纲">大纲</a><a class="level-3" href="#notebook-和-pdf">Notebook 和 PDF</a><a class="level-3" href="#编辑-pdf-的书签">编辑 PDF 的书签</a><a class="level-2" href="#链接面板">链接面板</a><a class="level-2" href="#模板">模板</a><a class="level-2" href="#文件历史">文件历史</a></div></details>
+        <div class="prose"><h2 id="搜索" data-translation="search">搜索</h2>
+<p>点标题栏中间的搜索框，或按 Cmd/Ctrl+P：</p>
+<ul>
+<li>按文件名和文件内容一起搜，文件名的结果在前，下面是文件里匹配的行。</li>
+<li>下面可以按类型筛选：笔记、PDF、图片、代码。这些筛选都只搜文件。</li>
+<li>最后一个筛选「文件夹」只搜文件夹名（空文件夹也算），选中后不打开什么，而是在左边的文件侧栏里展开、选中这个文件夹。下次打开搜索框又回到搜文件。Tab 键也能在这些筛选之间切换。</li>
+<li>「排除文件夹…」把不想搜的文件夹排除掉（也在「设置 &gt; 通用 &gt; 文件和链接」的「搜索时排除」里）。</li>
+<li>没输入时列出最近打开的文件。</li>
+</ul>
+<p>Cmd/Ctrl+Shift+F（「文件 &gt; 在文件中搜索…」）打开同一个搜索框，只搜文件内容，不列文件名。输入框右边的 <code>Aa</code>、<code>ab</code>、<code>.*</code> 分别是区分大小写、全字匹配、正则表达式。</p>
+<h2 id="在文件中替换" data-translation="replace-in-files">在文件中替换</h2>
+<p>Cmd/Ctrl+Shift+H（「文件 &gt; 在文件中替换…」），或在只搜内容的搜索框里点左边的小箭头，下面多出「替换为」一栏：</p>
+<ul>
+<li>结果按文件分组，文件名右边是匹配数，左侧的「第几行」是原文件里的行号。同一行有几处匹配，就会列出几条结果。红底是要换掉的文字，绿底是换成的文字。</li>
+<li>按住 Cmd（Windows 和 Linux 上用 Ctrl）把鼠标停在一条结果上，可以查看这一处替换和前后各三行原文。把鼠标移进预览可以滚动查看长行。「设置 &gt; 通用 &gt; 链接预览」也控制这里的预览，可以改成直接悬停或关闭。</li>
+<li>鼠标停在一行上（或用方向键选中），右边有「替换」和「×」：替换只换这一处，× 把这一处从列表里去掉、不替换。文件那一行的两个按钮作用于整个文件。</li>
+<li>「全部替换」替换列表里剩下的所有匹配。快捷键：Cmd/Ctrl+Enter 替换选中的这一处，Cmd/Ctrl+Shift+Enter 全部替换。</li>
+<li>替换后上面显示换了多少处，点「撤销」把这次替换的所有文件改回去（之后又被改过的文件不动，会列出来）。开着的文件在编辑器里改，也可以在那个文件里按 Cmd/Ctrl+Z 单独撤销。</li>
+<li>打开了「正则表达式」时，「替换为」里可以用 <code>$1</code>、<code>$2</code>、<code>$&lt;名字&gt;</code> 引用括号里匹配到的部分，<code>$&amp;</code> 是整个匹配，<code>$$</code> 是一个 <code>$</code>。比如把 <code>\\vec\{(\w)\}</code> 换成 <code>\mathbf{$1}</code>，所有 <code>\vec{v}</code> 都变成 <code>\mathbf{v}</code>。</li>
+<li>匹配只在一行之内找。Notebook（<code>.ipynb</code>）的内容能搜，但不在这里替换，打开它在单元格里改。</li>
+<li>搜索框关掉再按 Cmd/Ctrl+Shift+H，上次的搜索词、替换词和选项还在，方便看完一个文件再回来接着换。</li>
+</ul>
+<p>只在当前文件里查找用 Cmd/Ctrl+F，见<a href="02-editing.html#查找和替换">编辑笔记</a>。</p>
+<h2 id="大纲" data-translation="outline">大纲</h2>
+<p>打开 Markdown 笔记，点大纲右上角的「段落摘要」。点一条摘要就能跳到原文。普通段落显示首句，标题前的小字 <code>h1</code> 到 <code>h6</code> 表示标题级别。提示框（Callout）显示类型和标题，没有标题时取正文首句。</p>
+<p>列表显示顶层项数和第一项。任务清单显示完成进度，优先列出第一项未完成的任务。表格显示表头、数据行数和列数，行数不含表头和分隔行。代码块显示语言、行数和第一行非空代码。悬停或用 Tab 键移到摘要上，可以多看几行。</p>
+<p>点铅笔改写摘要，标题级别、类型和计数会保留。清空文字或点「恢复默认摘要」即可重置。自定摘要按工作区和文件路径保存在本机，不写入 Markdown 或交稿文件。</p>
+<p>点「段落重组」试排顺序。点选多段或按住 Shift 连选，拖到一起，也可以用「上移」「下移」逐步调整。列表、表格、提示框和代码块会整块移动。点「应用顺序」才会改正文，撤销一次即可还原。如果移动会让分隔线变成文件属性，或让代码块吞掉后文，先调整顺序再应用。相邻列表会合并时，需要再确认一次。只移动一小段时也可以直接拖动正文旁的手柄。</p>
+<p>左侧栏的「大纲」页（「视图 &gt; 大纲」）列出当前笔记或 LaTeX 文件的标题，点一个就跳过去。Notebook 的标题和代码单元格、PDF 的书签也会列出来（见下文）。光标所在的那一节会高亮，标题前的小三角可以收起下级标题。</p>
+<ul>
+<li>标题里的公式会排版出来，粗体、斜体、删除线、高亮和行内代码也照样显示；双链和链接只显示文字。LaTeX 的 <code>\textbf</code>、<code>\emph</code> 等也一样。</li>
+<li>按住 Cmd（Windows 和 Linux：Ctrl）把鼠标停在一个标题上，大纲旁会弹出这一节的预览，和<a href="05-links.html#悬停预览">双链的悬停预览</a>一样可以点进去编辑。设置里把链接预览关掉时，这里也不弹。</li>
+<li>按住 Opt（Alt）点标题，或者右键选「在旁边打开」，在右边的视图里打开那一节，见<a href="01-getting-started.html#同一文件并排看">同一文件并排看</a>。右键还能「复制指向这个标题的链接」，得到 <code>[[笔记#标题]]</code>。</li>
+<li>点标题栏右边的图钉，大纲就固定在这个文件上：切到别的文件编辑，大纲也不跟着换；点固定文件的标题会切回它的标签页。再点一次图钉取消固定；固定的文件关掉后自动取消。</li>
+</ul>
+<h3 id="notebook-和-pdf" data-translation="notebooks-and-pdfs">Notebook 和 PDF</h3>
+<ul>
+<li>Notebook 的大纲列出 Markdown 单元格里的标题，每个标题下面列出它下面的代码单元格，显示第一行代码，方括号里是运行序号。点一项会选中那个单元格并滚过去，不会进入编辑。Notebook 里选中的单元格在大纲里高亮。大纲标题栏上带代码图标的按钮可以隐藏或显示代码单元格，隐藏后只剩标题。</li>
+<li>有书签的 PDF（自带的目录，多数书和 LaTeX 导出的讲义都有）在大纲里列出书签和各自的页码。点一项跳到那一页，正在看的那一页对应的书签会高亮。PDF 里本来收起的书签一开始也是收起的。没有书签的 PDF 会提示没有书签。</li>
+<li>按住 Cmd（Windows 和 Linux：Ctrl）把鼠标停在一项上，大纲旁也会弹出预览：Notebook 的标题显示它下面的单元格（到下一个同级或更高级的标题为止），代码单元格显示这个单元格和它的输出；PDF 的预览从书签指向的那一页开始，可以上下滚动查看整份 PDF。点预览的标题就跳过去。</li>
+<li>两种都能用图钉固定，和笔记一样。</li>
+</ul>
+<h3 id="编辑-pdf-的书签" data-translation="editing-a-pdfs-bookmarks">编辑 PDF 的书签</h3>
+<p>PDF 在前台时，点大纲标题栏上的铅笔（或者右键一个书签选「编辑书签」）就能改它的书签；没有书签的 PDF 也可以这样加。编辑期间大纲一直停在这个 PDF 上。</p>
+<ul>
+<li>「在当前位置加书签」（带加号的书签按钮）在选中的书签后面加一个，指向正在看的那一页和页面上的位置，并直接让你输入标题。右键一个书签选「在这一项下面加书签」，加成它的下级。</li>
+<li>双击标题（或按回车、F2）改名。</li>
+<li>Tab / Shift+Tab 或两个缩进按钮让选中的书签降一级、升一级；Opt/Alt+↑、↓ 或箭头按钮上移、下移。下级书签跟着一起动。</li>
+<li>在书签右边的页码框里改数字，书签就指向那一页；也可以右键选「改为指向当前位置」。</li>
+<li>Delete、退格或垃圾桶按钮删除选中的书签和它的下级。Cmd/Ctrl+Z 撤销上一步。</li>
+<li>点一个书签会显示它指向的那一页，方便核对。</li>
+</ul>
+<p>点「存回 PDF」之前不会改文件，点了以后一次把所有书签写进 PDF；在 PDF 上做的标记都会保留，PDF 重新打开后还停在原来的位置。「取消」不改文件（有改动时要点两次）。没改页码的书签保留原来在页面上的精确位置和颜色。加密的 PDF 不能改书签。</p>
+<h2 id="链接面板" data-translation="the-links-panel">链接面板</h2>
+<p>左侧栏的「链接」页列出反向链接、出链和未链接的提及，见<a href="05-links.html#链接面板">双链与图片</a>。</p>
+<h2 id="模板" data-translation="templates">模板</h2>
+<p>「编辑 &gt; 插入模板…」把模板插到光标处：</p>
+<ul>
+<li><code>{{title}}</code>、<code>{{date}}</code>、<code>{{time}}</code>、<code>{{folder}}</code> 换成笔记名、日期、时间和所在文件夹；</li>
+<li>模板的属性会合并进笔记的属性；</li>
+<li>应用自带作业和课堂笔记两个模板。</li>
+</ul>
+<p>模板文件夹在「设置 &gt; 通用 &gt; 文件和链接」的「模板文件夹」里指定；不指定时读 Obsidian 模板插件的设置（<code>.obsidian/templates.json</code>）。</p>
+<h2 id="文件历史" data-translation="file-history">文件历史</h2>
+<p>右键标签页或文件树里的单个文件，选「文件历史…」。即使正在写另一篇笔记，也能直接对比这个文件的版本。关闭窗口后继续原来的工作。要恢复时先核对文件名和差异，恢复会改动所选文件。</p>
+<p>如果此类文件没有开启历史记录，可以在窗口中开启。关掉记录后仍能查看保留期内的旧快照。</p>
+<p>保存时，Stemma 会给有改动的文件留快照，通常每 5 分钟一份。每个文件最多保留 100 份，最长 14 天。超过 2,097,152 个 UTF-16 码元的文本不留快照。</p>
+<ul>
+<li>「文件 &gt; 文件历史…」选一个旧版本，和现在的内容逐行对比，再恢复。恢复到打开着的文件时算一次编辑，Cmd/Ctrl+Z 可以撤回。</li>
+<li>在笔记、代码等文本文件的差异中，点一组连续改动旁的「只恢复这一处」，只把这几行恢复成旧稿。文件会在编辑器中打开，可按 Cmd/Ctrl+Z 撤销。要整篇恢复，仍用「恢复这个版本」。</li>
+<li>删掉的文件也能在文件历史里找回来。</li>
+<li>默认只给笔记（Markdown）留历史。在「设置 &gt; 通用 &gt; 保存 &gt; 保留历史的文件」里可以再勾上 LaTeX、代码、Notebook、画板、结构式（.ket、.mol、.cdxml 等）和其它文本文件。PDF、图片和 .cdx 这类非文本文件没有历史。</li>
+<li>也可以在同一处关掉整个文件历史。</li>
+</ul>
+</div>
+        <nav class="pager"><a href="15-pdf.html"><small>← 上一章</small>PDF</a><a href="17-browser.html"><small>下一章 →</small>浏览器</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/16-organizing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#搜索">搜索</a><a class="level-2" href="#在文件中替换">在文件中替换</a><a class="level-2" href="#大纲">大纲</a><a class="level-3" href="#notebook-和-pdf">Notebook 和 PDF</a><a class="level-3" href="#编辑-pdf-的书签">编辑 PDF 的书签</a><a class="level-2" href="#链接面板">链接面板</a><a class="level-2" href="#模板">模板</a><a class="level-2" href="#文件历史">文件历史</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

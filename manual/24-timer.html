@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>计时器 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 计时器 · 打开 / 一直在跑 / 正计时 / 倒计时 / 番茄钟 / 专注小树林 / 响铃和通知">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/24-timer.html">
+<meta property="og:title" content="计时器 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 计时器 · 打开 / 一直在跑 / 正计时 / 倒计时 / 番茄钟 / 专注小树林 / 响铃和通知">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/24-timer.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" aria-current="page"><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　24</div><h1>计时器</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#一直在跑">一直在跑</a><a class="level-2" href="#正计时">正计时</a><a class="level-2" href="#倒计时">倒计时</a><a class="level-2" href="#番茄钟">番茄钟</a><a class="level-3" href="#专注小树林">专注小树林</a><a class="level-2" href="#响铃和通知">响铃和通知</a></div></details>
+        <div class="prose"><p>右侧栏的「计时器」页签里有三个计时器：正计时（秒表）、倒计时和番茄钟。写作业、限时做题、按番茄钟复习都能用。三个计时器互不影响，可以同时跑。</p>
+<h2 id="打开" data-translation="opening-it">打开</h2>
+<ul>
+<li>菜单「视图 &gt; 计时器」，或者点右侧栏里的计时器页签（时钟图标，在「问题」后面）。页签可以拖到左侧栏，也可以右键隐藏，见<a href="01-getting-started.html#整理侧栏页签">整理侧栏页签</a>。</li>
+<li>面板顶部的「正计时 / 倒计时 / 番茄钟」三个带图标的页签切换三个页面。别的页面有计时器在跑时，它的图标旁有一个闪烁的小圆点。</li>
+<li>每个页面中间是圆环和时间，下面是三个圆形按钮：中间的大按钮开始/暂停，左边重置，右边是各自的操作（计圈、加一分钟、跳过）。鼠标停在按钮上会显示它的名字。</li>
+<li>有计时器在跑时，计时器页签图标右上角也有一个圆点；倒计时到点后圆点变红，直到你重新开始或重置。</li>
+</ul>
+<h2 id="一直在跑" data-translation="they-keep-running">一直在跑</h2>
+<ul>
+<li>计时由 Stemma 自己管，不属于哪个窗口：切到别的页签、收起侧栏、关掉窗口，计时都不停。所有窗口看到的是同一组计时器。</li>
+<li>退出 Stemma 再打开，正计时接着算（按真实时间），倒计时和番茄钟如果在退出期间到点了，就直接显示结束，不再补响铃。</li>
+<li><strong>状态栏</strong>最左边「使用手册」右边会显示正在跑的计时器：秒表图标加「12:34」是正计时，沙漏是倒计时，番茄钟专注时是大脑图标，休息时是咖啡杯（绿色）；倒计时到点后显示红色的「时间到」。点一下打开计时器页签，并切到那个计时器。</li>
+</ul>
+<h2 id="正计时" data-translation="stopwatch">正计时</h2>
+<ul>
+<li>大按钮开始、暂停、继续；左边的按钮归零。圆环默认一小时转一圈，像时钟的分针。</li>
+<li>下面的「圆环和时钟」可以改圆环转一圈的时间：点 1 分、5 分、15 分、30 分、1 小时、2 小时，或者点「自定义」自己写，写法和倒计时的时长一样（<code>45</code> 是 45 分钟，<code>1小时30分</code>、<code>1h 30m</code>、<code>2h</code>），按整分钟算，最长一天。同一处的「显示 0.1 秒」开关决定时间后面要不要带十分之一秒（计圈列表也跟着变）；关掉后时间只到秒，看着更安静。状态栏里的正计时一直只显示到秒。</li>
+<li>右边的旗子按钮「计圈」记下当前时间，下面从新到旧列出每一圈的单圈用时和累计用时，正在跑的那一圈是灰色；有三圈以上时，最快的一圈标绿、最慢的标红。适合记每道题各用了多久。</li>
+<li>点一下计时器面板后可以用键盘：空格开始/暂停，L 计圈，R 重置（在输入框里打字时不算）。</li>
+</ul>
+<h2 id="倒计时" data-translation="countdown">倒计时</h2>
+<ul>
+<li>
+<p>点下面的常用时长（1、3、5、10、15、25、30、45 分钟、1 小时、90 分钟），或者<strong>点圆环里的时间</strong>，它会变成输入框，直接写：</p>
+<ul>
+<li>只写数字是分钟：<code>25</code>、<code>2.5</code></li>
+<li>时钟格式：<code>1:30</code>（1 分 30 秒）、<code>1:00:00</code>（1 小时）</li>
+<li>带单位：<code>1h 20m</code>、<code>90s</code>、<code>2 min 30 sec</code>、<code>1小时20分</code>、<code>45秒</code></li>
+</ul>
+<p>最短 1 秒，最长一天。按回车直接开始，按 Esc 不改；没改就点开别处，时间也不会变。</p>
+</li>
+<li>
+<p>圆环随时间变短，下面写着总时长。右边的「+1」给正在跑的倒计时加一分钟；已经到点时，它再倒数一分钟（相当于「再响一次」）。</p>
+</li>
+<li>
+<p>到点时响三声铃，窗口右下角出现「倒计时结束：25 分钟到了。」的提示；Stemma 不在前台时还会发一条系统通知，点通知回到计时器。</p>
+</li>
+</ul>
+<h2 id="番茄钟" data-translation="pomodoro">番茄钟</h2>
+<p>番茄钟把时间分成「专注」和「休息」交替进行：默认专注 25 分钟、短休息 5 分钟，每完成 4 个专注后长休息 15 分钟。</p>
+<ul>
+<li>大按钮开始当前阶段；一段结束时响铃并提示下一段是什么。默认要你点开始才进入下一段；打开「一段结束后自动开始下一段」就会自动接上。</li>
+<li>上面的「专注 / 短休息 / 长休息」三个小标签可以直接换阶段（会从头开始这一段）。专注是蓝色，休息是绿色，圆环和按钮跟着变色。</li>
+<li>时间下面的小圆点是这一轮的专注：实心是已完成，半个是正在进行。</li>
+<li>右边的按钮「跳过」马上结束这一段、进入下一段；跳过的专注不计数。</li>
+<li>左边的按钮「重置」把这一段归零；这一段还没开始时再按一次，回到这一轮的第一个专注。</li>
+<li>按钮下面写着今天完成了几个专注、一共多少分钟，按专注结束时的日期算，第二天从零开始。</li>
+<li>「时长和轮次」一栏平时只显示「25 / 5 / 15 分钟」，点开后用 − 和 + 调专注、短休息、长休息的分钟数（专注和长休息每次 5 分钟，5 分钟再往下是 1 分钟）和长休息间隔，最下面是自动开始下一段的开关。改了马上生效，正在进行的阶段也按新时长算。</li>
+</ul>
+<h3 id="专注小树林" data-translation="the-focus-forest">专注小树林</h3>
+<p>今天完成几个专注那一行的上面，是一小幅专注的画面；点标题旁的箭头可以收起来：</p>
+<ul>
+<li><strong>今天</strong>显示今天完成的专注。每次专注从一颗种子开始，慢慢发芽、长出枝叶，完成后留下一棵树。专注越久，树长得越大。树多时会排成几排，最新的站在前排。</li>
+<li><strong>本周</strong>按天显示最近七天的树，最右边是今天。鼠标停在某一天上，可以看到那天完成了几个专注、共多少分钟。</li>
+<li><strong>20 周</strong>：每天一个小方格，那天专注越久颜色越深，像 GitHub 上一年的贡献图。鼠标停上去显示是哪天。</li>
+</ul>
+<p>选用「果园 / 萤火」的深色外观时，「今天」的树间会有萤火虫，长休息时会慢慢闪烁。把<a href="19-settings.html#动效">动效</a>设为「减少」，萤火虫就静止不动，设为「关闭」就会隐藏。</p>
+<p>计时器的圆环在走的时候，末端会飘出几颗小光点。「设置 &gt; 外观 &gt; 动效」里可以把这幅画面换成只有方格，或者不显示；小光点跟着<a href="19-settings.html#动效">动效</a>一起关。每天的记录和计时器存在一起，保留最近 380 天，每天最多 200 次。</p>
+<h2 id="响铃和通知" data-translation="chime-and-notifications">响铃和通知</h2>
+<p>面板最下面的「响铃」「通知」两个小按钮是开关，三个计时器共用；关掉时图标带斜杠、颜色变淡：</p>
+<ul>
+<li><strong>响铃</strong>：在最前面的那个窗口里响三声。专注结束是由高到低，休息结束是由低到高，倒计时是同一个音，听声音就知道是哪种。</li>
+<li><strong>通知</strong>：Stemma 在前台时只在窗口里提示，不打扰你；切到别的应用时才发系统通知。macOS 上第一次可能要在「系统设置 &gt; 通知」里允许 Stemma 发通知。</li>
+</ul>
+</div>
+        <nav class="pager"><a href="23-exercises.html"><small>← 上一章</small>练习和新手引导</a><a href="25-tasks.html"><small>下一章 →</small>待办</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/24-timer.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#一直在跑">一直在跑</a><a class="level-2" href="#正计时">正计时</a><a class="level-2" href="#倒计时">倒计时</a><a class="level-2" href="#番茄钟">番茄钟</a><a class="level-3" href="#专注小树林">专注小树林</a><a class="level-2" href="#响铃和通知">响铃和通知</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

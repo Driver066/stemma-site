@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notebook · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · Notebook · C 和 C++ 笔记本 / Java 笔记本 / 运行 / 运行时间 / 核对输出 / 状态栏 / Jupyter 菜单 / 画图里的中文 / 补全和错误 / 大纲 / 内核 / 按键 / 内核缺失或停止 / C 和 C++ 的编辑提示">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/12-notebooks.html">
+<meta property="og:title" content="Notebook · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · Notebook · C 和 C++ 笔记本 / Java 笔记本 / 运行 / 运行时间 / 核对输出 / 状态栏 / Jupyter 菜单 / 画图里的中文 / 补全和错误 / 大纲 / 内核 / 按键 / 内核缺失或停止 / C 和 C++ 的编辑提示">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/12-notebooks.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" aria-current="page"><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　12</div><h1>Notebook</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#c-和-c-笔记本">C 和 C++ 笔记本</a><a class="level-2" href="#java-笔记本">Java 笔记本</a><a class="level-2" href="#运行">运行</a><a class="level-2" href="#运行时间">运行时间</a><a class="level-2" href="#核对输出">核对输出</a><a class="level-2" href="#状态栏">状态栏</a><a class="level-2" href="#jupyter-菜单">Jupyter 菜单</a><a class="level-2" href="#画图里的中文">画图里的中文</a><a class="level-2" href="#补全和错误">补全和错误</a><a class="level-2" href="#大纲">大纲</a><a class="level-2" href="#内核">内核</a><a class="level-2" href="#按键">按键</a><a class="level-3" href="#内核缺失或停止">内核缺失或停止</a><a class="level-3" href="#c-和-c-的编辑提示">C 和 C++ 的编辑提示</a></div></details>
+        <div class="prose"><p><code>.ipynb</code> 文件以单元格的形式打开，在 Jupyter 内核或 JShell 里运行，保存的格式和 Jupyter 写的一样。</p>
+<div class="callout callout-gold" data-callout="warning">
+<div class="callout-title"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 11V7 M8 4v.5 M15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Python 笔记本需要 ipykernel</span></div>
+<p>内核默认用「设置 &gt; 运行」里选的 Python，它需要装 <code>ipykernel</code>（<code>python3 -m pip install ipykernel</code>；Linux 不让这样装时，用虚拟环境或 <code>sudo apt install python3-ipykernel</code>）。画图需要 <code>matplotlib</code>，表格需要 <code>pandas</code>。装没装可以用「帮助 &gt; 检查运行环境…」看，那里有安装命令。</p>
+</div>
+<h2 id="c-和-c-笔记本" data-translation="c-and-c-notebooks">C 和 C++ 笔记本</h2>
+<p>在「帮助 → 检查运行环境」里查看安装 xeus-cpp 的 conda 命令。在「设置 → 运行 → C/C++ 内核环境的 Python」选择该环境中的 Python，原先的 Python 环境可以继续用。新建或打开笔记本，点击内核名称，选择已安装的标准，例如 C11、C17、C23、C++17、C++20、C++23。文件只记录内核规格。源文件的编译标准独立设置。</p>
+<p>在一格里分两行写 <code>#include &lt;stdio.h&gt;</code> 和 <code>int n = 6;</code>，在下一格运行 <code>printf(&quot;%d\n&quot;, n * 7);</code>。xeus-cpp 需要显式打印结果。重复定义前请重启内核，也可以直接给已有变量赋新值。需要用 scanf 读终端输入时请运行完整的 C 文件。单独安装 xeus-cling 环境后，可以省略 C++ 末尾表达式的分号来显示结果。</p>
+<p>C++ 单元格和草稿右上角的 <strong>≪</strong> 会把末尾表达式改写成可见的 <code>std::cout</code> 语句，并在需要时补上 <code>&lt;iostream&gt;</code>。例如把 <code>a.size()</code> 放在最后一行，点 <strong>≪</strong>，检查代码后再运行。点按钮不会执行代码，可以一步撤销。请选择支持流输出的值。没有返回值的调用（如 <code>a.push_back(11)</code>）应放在前面。</p>
+<p>要核对当前标准，在包含 <code>&lt;stdio.h&gt;</code> 后用 <code>printf(&quot;%ld\n&quot;, (long)__STDC_VERSION__);</code>（C）或 <code>printf(&quot;%ld\n&quot;, (long)__cplusplus);</code>（C++）打印编译器的标准宏。例如 C11 得到 201112，C++20 得到 202002。不同系统能安装的内核可能不同。</p>
+<h2 id="java-笔记本" data-translation="java-notebooks">Java 笔记本</h2>
+<p>新建或打开一个 <code>.ipynb</code> 文件，点击工具栏里的内核名称，选择 <strong>Java (JShell)</strong>。在「设置 &gt; 运行」里选 JDK 17 或更高版本。内置内核使用这套 JDK 和已设置的 Java 类路径，无需另装 Python 或 Jupyter。</p>
+<p>在第一格运行 <code>int width = 6;</code>，在下一格运行 <code>width * 7</code>，结果是 42。重启或切换内核前，变量、方法和导入都能跨格复用。读 <code>System.in</code> 会显示输入框。长时间运行的计算可以用「中断」停止。</p>
+<p>代码格里可以直接写 JShell 片段。定义了带 main 方法的类时，需要自己调用该方法。<code>/open</code> 等 JShell 命令请在终端中使用。安装 Java 语言工具后，补全会按文件中的单元格顺序读取代码。实际执行顺序由你决定。</p>
+<p>把光标放在代码格的 <code>System.out.println</code> 上，在「Jupyter &gt; 文档」中选择「查找光标处的 Java API」。离线参考的安装方法见<a href="13-functions-and-docs.html">函数和文档</a>。</p>
+<p>文件会保存代码、输出和内核选择。用其他软件打开时，请在对应软件里选择已安装的 Java 内核。点「导出脚本」可得到 <code>.jsh</code> 文件，文字单元格会写成注释。可以在 JShell 里输入 <code>/open Steps.jsh</code> 加载导出的脚本。</p>
+<h2 id="运行" data-translation="running">运行</h2>
+<ul>
+<li>Shift+Enter 运行当前单元格并跳到下一格；Cmd/Ctrl+Enter 运行后留在原处；Opt/Alt+Enter 运行后在下面加一格。</li>
+<li>工具栏有「全部运行」「中断」「重启」「清除输出」，还有加代码格、加 Markdown 格、上移、下移、删除。重启会清空内核里的变量。</li>
+<li>有 <code>input()</code> 的单元格会在下方出现输入框。</li>
+<li>输出可以是文字、图片、表格、HTML 和 Markdown。</li>
+<li>文字保留程序打印的终端颜色（IPython 的报错信息、pytest、rich、colorama 都会写），颜色跟随浅色/深色主题。回车符回到行首，所以进度条会在原地更新。例如，<code>print(&quot;\033[1;32m通过\033[0m&quot;)</code> 在代码里把 <code>\033[1;32m</code> 和 <code>\033[0m</code> 分别整段着色，运行后输出绿色粗体的「通过」。</li>
+</ul>
+<h2 id="运行时间" data-translation="run-times">运行时间</h2>
+<p>代码格从内核开始执行时计时。排队时不计时，执行中等你回答 <code>input()</code> 的时间会计入。代码下方显示用时，即使这一格没有输出也能看到。把鼠标停在用时上，可查看开始、结束时间和毫秒数。报错或中断时保留已经用掉的时间。没跑到的格子保留原记录。</p>
+<p>选择「全部运行」或「重启内核并运行全部」时，底部状态栏从发出命令开始计时，包含启动内核和单元格之间的等待。把鼠标停在状态栏的计时上，可以看到三项数据。</p>
+<ul>
+<li><strong>上次完整运行</strong>是最近一次成功跑完整本的用时。还没跑完过时显示「—」。单独重跑一格、运行一部分、中断或报错都不会覆盖它。</li>
+<li><strong>各格最近耗时之和</strong>把当前笔记本里每个代码格最近一次已结束的用时相加。重跑一格后，新用时替换旧用时。</li>
+<li><strong>本次会话累计执行</strong>把打开这个标签页后每次执行的用时相加，重复执行也算。重启内核不会清零。</li>
+</ul>
+<p>「运行到当前单元格」等命令会在执行时显示所选范围的用时。修改代码后，原用时标为「上次」。清除输出也会清除对应格的用时。计时记录只保留在当前标签页中，关闭后清空，不写入 <code>.ipynb</code>。</p>
+<h2 id="核对输出" data-translation="checking-output">核对输出</h2>
+<p>修改单元格的代码后，原来的输出会保留。点提示旁的「运行单元格」更新结果。上方代码改过或上方单元格运行得更晚时，下方的输出也可能过期。点「运行到当前单元格」从头按顺序运行到这里。</p>
+<p>排队等待时，原来的输出和编号会保留到这一格开始运行。上方代码报错或内核启动失败时，没跑到的格子会保留原结果。代码已删空的格子会跳过，点「清空当前单元格输出」即可移除旧结果。</p>
+<p>例如，第一格写 <code>v = 3</code>，第二格写 <code>print(v * 2)</code>，依次运行得到 6。把第一格改成 <code>v = 5</code>，只重跑第一格，第二格仍显示 6。重跑第二格后才会显示 10。</p>
+<p>提示依据代码修改和运行顺序，Stemma 不会自动重跑。重新打开文件后，只能根据保存的运行编号判断顺序，无法识别上次关闭前尚未运行的修改。交作业前可以选「Jupyter &gt; 重启内核并运行全部」，从空白内核重新验证结果。</p>
+<h2 id="状态栏" data-translation="the-status-bar">状态栏</h2>
+<p>笔记本在最前面时，窗口底部的状态栏从左到右显示：</p>
+<ul>
+<li>错误和警告数（拼写检查找到的，有的时候才显示）。</li>
+<li>有格在跑时：「1 格运行中」「2 格排队」。</li>
+<li><a href="12-notebooks.html#运行时间">运行时间</a>。将鼠标停在这里可查看三项统计。</li>
+<li><strong>编辑 / 命令</strong>：编辑模式下输入的内容进单元格；按 Esc 切到命令模式，这时 A、B、M、Y、D D 这些单个字母键操作单元格，按 Enter 回到编辑。</li>
+<li><strong>单元格 3/12</strong>，后面是这一格的类型（代码、Markdown、原始），代码格运行过的话还有它的运行编号，如 <code>[5]</code>。<strong>点它可以输入编号跳到那一格。</strong></li>
+<li>编辑模式下，光标在这一格里的行和列（选中文字时还有选中的字符数）。</li>
+<li>内核：状态圆点、内核名和状态（空闲、运行中、运行单元格时启动…），点一下切换内核或 Python，和工具栏右边的按钮一样。</li>
+<li>「Jupyter 笔记本」：点一下打开下面的 Jupyter 菜单。</li>
+</ul>
+<h2 id="jupyter-菜单" data-translation="the-jupyter-menu">Jupyter 菜单</h2>
+<p>右键单元格或它左边的空白，可以运行到这一格、运行上方全部或运行这一格及以下。还可以插入、移动、合并、改变类型、清除输出或删除。要拆分，在编辑框里右键想拆开的位置。菜单作用于右键点到的单元格。</p>
+<p>笔记本在最前面时，菜单栏多一个 <strong>Jupyter</strong> 菜单（点右下角状态栏的「Jupyter 笔记本」也能打开同一个菜单）。「当前单元格」指选中的那一格（左边有色条）。</p>
+<ul>
+<li><strong>运行</strong>：运行单元格（F5）、运行并选中下一格（Shift+Enter）、运行并在下方插入（Opt/Alt+Enter）；运行全部、<strong>运行上方全部</strong>（不含当前格）、<strong>运行到当前单元格</strong>（含当前格）、<strong>运行当前及以下单元格</strong>。</li>
+<li><strong>内核</strong>：中断（<code>II</code>，Shift+F5 也行）、重启（<code>00</code>）、<strong>重启并清空输出</strong>、<strong>重启并运行全部</strong>、选择内核。</li>
+<li><strong>单元格</strong>子菜单：在上方/下方插入代码格或 Markdown 格；改成代码 / Markdown / 原始（Raw）；<strong>在光标处拆分</strong>（Ctrl+Shift+-，Mac 上也是 Ctrl；有选区时拆成三段）；<strong>与下方 / 上方合并</strong>（<code>Shift+M</code> 合并下方，合并后保留上面那格的类型，输出清空）；上移、下移；删除、撤销删除（<code>Z</code>）。</li>
+<li><strong>清空当前单元格输出</strong>、<strong>清空全部输出</strong>。</li>
+<li><strong>导出脚本（.py 或 .jsh）</strong> 会为 Python 笔记本在旁边写一个同名 <code>.py</code>，每格以 <code># %%</code> 开头（VS Code、PyCharm、Spyder 都认这种格式），Markdown 格变成注释，<code>%matplotlib</code>、<code>!pip</code> 这类只有 IPython 认的行也注释掉。再导出一次会覆盖上次导出的文件；同名文件不是导出的就不动。</li>
+<li><strong>文档</strong>随所选内核切换。可以在 Java API 中查找名称，打开 C 或 C++ 参考手册，或浏览 Python 标准库、NumPy 和 Jupyter 使用指南。</li>
+</ul>
+<h2 id="画图里的中文" data-translation="chinese-in-plots">画图里的中文</h2>
+<p>Matplotlib 自带的字体没有中文（日文、韩文也没有），会画成方框。这里的 Python 内核在 Matplotlib 加载时自动给它补上系统里的中文字体（macOS 用苹方或冬青黑体，Windows 用微软雅黑或黑体，Linux 用 Noto Sans CJK 或文泉驿），其余文字仍用原来的字体。你已经在 <code>matplotlibrc</code> 或 <code>rcParams</code> 里设了中文字体的话，就不动。导入之后自己改 <code>font.family</code> 会把补上的字体换掉，那时把中文字体也写进去，比如 <code>plt.rcParams[&quot;font.family&quot;] = [&quot;serif&quot;, &quot;Songti SC&quot;]</code>。</p>
+<h2 id="补全和错误" data-translation="completion-and-errors">补全和错误</h2>
+<p>把鼠标停在调用处的函数名上，不运行单元格也能看到文档里的公式。函数在另一格定义时，点卡片里的单元格编号和行号就能跳过去。</p>
+<p>Python 代码单元格由 pyright 当成一个文件来读，所以一个单元格能补全其他单元格定义的名字和库里的名字，也像 Python 文件一样显示文档、参数、错误和定义（见<a href="11-running-code.html">运行代码</a>）。<code>%matplotlib inline</code>、<code>!pip install</code> 这类行会被跳过。</p>
+<p><a href="08-checking.html#英文拼写和语法">英文拼写检查</a>也会检查注释。在代码单元格里写 <code># The avergae speed</code>，或在文字单元格的 Python 代码块里写同一句，都会标出 <code>avergae</code>。点「问题」面板里的条目可跳到对应单元格。</p>
+<h2 id="大纲" data-translation="outline">大纲</h2>
+<p>左侧栏的「大纲」页列出这个 Notebook 的标题和代码单元格，点一项就跳到那个单元格，见<a href="16-organizing.html#notebook-和-pdf">大纲</a>。</p>
+<h2 id="内核" data-translation="kernels">内核</h2>
+<p>点工具栏上的内核名，可以给这个笔记本换一个已安装的内核（写进笔记本里），或者换一个 Python（只记在这台电脑上）。</p>
+<h2 id="按键" data-translation="keys">按键</h2>
+<p>和 Jupyter 一样：Esc 进入命令模式，回车回到编辑。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>命令模式下</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>A</code> / <code>B</code></td>
+<td>在上方 / 下方加一格</td>
+</tr>
+<tr>
+<td><code>M</code> / <code>Y</code> / <code>R</code></td>
+<td>改成 Markdown / 代码 / 原始（Raw）</td>
+</tr>
+<tr>
+<td><code>DD</code></td>
+<td>删除这一格</td>
+</tr>
+<tr>
+<td><code>Z</code></td>
+<td>撤销删除</td>
+</tr>
+<tr>
+<td><code>Shift+M</code></td>
+<td>和下一格合并</td>
+</tr>
+<tr>
+<td><code>II</code></td>
+<td>中断内核</td>
+</tr>
+<tr>
+<td><code>00</code></td>
+<td>重启内核</td>
+</tr>
+<tr>
+<td>上下方向键</td>
+<td>换到上一格 / 下一格</td>
+</tr>
+</tbody>
+</table></div>
+<p>按 <code>A</code> 或 <code>B</code> 后会直接进入新格编辑。按 <code>⌘Z</code>（Windows 和 Linux 上按 <code>Ctrl+Z</code>）可以撤销新增，选回原来的单元格。如果已经输入了文字，先撤销文字，格子空了再按一次就能撤销新增。按 <code>⌘⇧Z</code>（<code>Ctrl+Shift+Z</code>）可以重做新增。</p>
+<p>编辑单元格时，Ctrl+Shift+- 在光标处把它拆开。</p>
+<p>Markdown 单元格和笔记一样排版公式和 callout。编辑和阅读时，标题都使用设置中的标题字体。单击行内公式可以编辑源码，上方会实时预览公式。</p>
+<h3 id="内核缺失或停止" data-translation="missing-or-stopped-kernels">内核缺失或停止</h3>
+<p>找不到笔记本指定的内核时，请手动选择已安装的内核。原来的输出会保留。C 和 C++ 内核逐格运行，遇到编译错误会取消仍在排队的单元格。如果中断使内核退出，请重启内核。确认可以重复写文件等操作后，再选择运行全部。</p>
+<h3 id="c-和-c-的编辑提示" data-translation="c-and-c-editing">C 和 C++ 的编辑提示</h3>
+<p>安装 clangd 后，可以跨格补全、悬停查看类型并跳转到定义。Stemma 按笔记本中的顺序生成专供 clangd 分析的副本，并在能识别内核标准时采用该标准。实际内核只按运行顺序接收选中的代码。若跳过或改动了定义，编辑器能识别的名字可能还没在内核中生效。「Jupyter → 文档」提供相应语言的离线参考。</p>
+</div>
+        <nav class="pager"><a href="11-running-code.html"><small>← 上一章</small>运行代码与终端</a><a href="13-functions-and-docs.html"><small>下一章 →</small>函数列表与文档</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/12-notebooks.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#c-和-c-笔记本">C 和 C++ 笔记本</a><a class="level-2" href="#java-笔记本">Java 笔记本</a><a class="level-2" href="#运行">运行</a><a class="level-2" href="#运行时间">运行时间</a><a class="level-2" href="#核对输出">核对输出</a><a class="level-2" href="#状态栏">状态栏</a><a class="level-2" href="#jupyter-菜单">Jupyter 菜单</a><a class="level-2" href="#画图里的中文">画图里的中文</a><a class="level-2" href="#补全和错误">补全和错误</a><a class="level-2" href="#大纲">大纲</a><a class="level-2" href="#内核">内核</a><a class="level-2" href="#按键">按键</a><a class="level-3" href="#内核缺失或停止">内核缺失或停止</a><a class="level-3" href="#c-和-c-的编辑提示">C 和 C++ 的编辑提示</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双链与图片 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 双链与图片 · 双链 / 打开链接，前进和后退 / 悬停预览 / 网页链接 / 图片 / 链接面板">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/05-links.html">
+<meta property="og:title" content="双链与图片 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 双链与图片 · 双链 / 打开链接，前进和后退 / 悬停预览 / 网页链接 / 图片 / 链接面板">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/05-links.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" aria-current="page"><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　05</div><h1>双链与图片</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#双链">双链</a><a class="level-2" href="#打开链接前进和后退">打开链接，前进和后退</a><a class="level-2" href="#悬停预览">悬停预览</a><a class="level-2" href="#网页链接">网页链接</a><a class="level-2" href="#图片">图片</a><a class="level-2" href="#链接面板">链接面板</a></div></details>
+        <div class="prose"><h2 id="双链" data-translation="wiki-links">双链</h2>
+<p><code>[[笔记名]]</code> 链接到另一篇笔记，写法和 Obsidian 一样：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>写法</th>
+<th>意思</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[[牛顿运动定律]]</code></td>
+<td>链接到这篇笔记</td>
+</tr>
+<tr>
+<td><code>[[牛顿运动定律#第二定律]]</code></td>
+<td>链接到其中一节</td>
+</tr>
+<tr>
+<td><code>[[牛顿运动定律#^block-id]]</code></td>
+<td>链接到某一块（块 ID 见 <a href="06-obsidian-syntax.html">Obsidian 语法</a>）</td>
+</tr>
+<tr>
+<td><code>[[牛顿运动定律|显示的文字]]</code></td>
+<td>换一个显示文字</td>
+</tr>
+<tr>
+<td><code>[[还不存在的笔记]]</code></td>
+<td>点它会新建这篇笔记</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>输入 <code>[[</code> 和文件名的前几个字，按回车插入列表中选中的文件名。笔记名后输入 <code>#</code> 补全小节，输入 <code>#^</code> 补全块 ID。</li>
+<li>当前笔记不会出现在文件名列表里。直接输入 <code>[[#</code> 选择本篇的小节，或输入 <code>[[#^</code> 选择本篇的块，例如 <code>[[#^third-law]]</code>。</li>
+<li>用中文输入法打 <code>【【</code> 会变成 <code>[[</code>，打 <code>】】</code> 跳出链接。</li>
+<li>普通的 Markdown 链接 <code>[文字](路径.md)</code> 也能点。</li>
+<li>笔记改名或移动时（在文件树里，或改笔记上方的标题），指向它的链接会自动更新。可以在「设置 &gt; 通用 &gt; 文件和链接」里关掉「移动文件时更新链接」。</li>
+</ul>
+<h2 id="打开链接前进和后退" data-translation="following-links-back-and-forward">打开链接，前进和后退</h2>
+<p>照 Obsidian 的做法：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>在哪里打开</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实时预览里单击链接</td>
+<td>当前标签页，换掉正在看的笔记</td>
+</tr>
+<tr>
+<td>实时预览里 Cmd+点击链接</td>
+<td>新标签页</td>
+</tr>
+<tr>
+<td>源码模式里 Cmd+点击链接（单击是放光标）</td>
+<td>当前标签页</td>
+</tr>
+<tr>
+<td>源码模式里 Cmd+Opt+点击链接</td>
+<td>新标签页</td>
+</tr>
+<tr>
+<td>鼠标中键点击链接</td>
+<td>新标签页</td>
+</tr>
+<tr>
+<td>右键链接 &gt;「打开链接」/「在新标签页打开链接」</td>
+<td>当前标签页 / 新标签页</td>
+</tr>
+</tbody>
+</table></div>
+<p>要去的文件已经在别的标签页开着时，直接切到那个标签页，不会开第二份。</p>
+<p>跳走之后能回来：</p>
+<ul>
+<li>Cmd+Opt+← 后退，Cmd+Opt+→ 前进（Windows 和 Linux：Ctrl+Alt+← / →），也可以点标签栏左边的 ‹ ›，或者鼠标的侧键。菜单在「视图 &gt; 后退 / 前进」。</li>
+<li>每个标签页有自己的历史。后退回到跳走前的文件和位置：光标、滚动到的地方都和原来一样。</li>
+<li>会记下的跳转：点链接（包括预览里的链接）、脚注编号和脚注之间跳、代码里 F12 跳到定义，以及从搜索框、大纲、链接、公式、函数页签和输出面板跳到某个位置，还有在文件树里点开文件。</li>
+<li>跳到了别的标签页（比如文件本来就开着，或者 Cmd+点击开了新标签页），在那里后退会切回原来的标签页。</li>
+<li>历史只在应用开着时保留；关掉标签页，它的历史也没了。</li>
+<li>浏览器标签页在前面时，这两个键就是浏览器的后退、前进。</li>
+</ul>
+<h2 id="悬停预览" data-translation="previews-on-hover">悬停预览</h2>
+<p>按住 Cmd/Ctrl 把鼠标停在链接上，会浮出那篇笔记或那一节的预览。「设置 &gt; 通用」的「链接预览」可以改成鼠标一停就预览，或者关掉。</p>
+<p>文件树里的文件名也遵循这个设置。选了直接悬停预览后，鼠标停在文件名上就能查看内容。顶部的文件标签仍需按住 Cmd/Ctrl。关掉「链接预览」也会关掉这两处的预览。</p>
+<p>表格里的双链和指向工作区文件的 Markdown 链接也能预览。比如把鼠标停在 <code>[[表格练习|练习表]]</code> 显示的「练习表」上，按住 Cmd/Ctrl 就能查看「表格练习」，不用先点进这一格。</p>
+<ul>
+<li>在预览里单击文字可以直接编辑，改动自动存回那篇笔记；这时预览不会自己消失，点外面或按 Esc 关掉。</li>
+<li>预览里的链接还能再预览，一层层叠上去。</li>
+<li>按住 Cmd/Ctrl，把鼠标停在正文的上标数字上，可以预览脚注内容。停在脚注开头的编号上，可以预览正文中第一次引用这条脚注的那一行。</li>
+</ul>
+<p>链接指向的不是笔记时，预览显示文件本身：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>链接到</th>
+<th>预览里显示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PDF</td>
+<td>默认从第 1 页开始，<code>[[讲义.pdf#page=3]]</code> 从第 3 页开始，都能上下滚动查看全文。<code>#pages=2-5</code> 或 <code>#page=2-5</code> 只预览第 2 到 5 页，<code>#pages=2-2</code> 只预览第 2 页。点标题在 PDF 里打开链接指定的起始页</td>
+</tr>
+<tr>
+<td>结构式文件（.cdxml、.cdx、.mol、.ket 等）</td>
+<td>画好的结构式</td>
+</tr>
+<tr>
+<td>代码文件（.py、.java、.c、.cpp、.tex、.txt、.json 等）</td>
+<td>上色、带行号的代码，单击就能直接改。<code>[[Lengths.java#Lengths.twice(double)]]</code> 按参数类型选择 Java 重载。<code>[[hw.py#area]]</code> 只显示 <code>area</code> 这个函数（方法写成 <code>类名.方法名</code>），<code>[[hw.py#L10-L20]]</code> 只显示第 10 到 20 行；点标题会跳到那里</td>
+</tr>
+<tr>
+<td>Jupyter notebook</td>
+<td>单元格和输出，包括画出来的图。<code>#cell=3</code> 只显示第 3 个单元格，<code>#函数名</code> 显示定义它的那个</td>
+</tr>
+<tr>
+<td>图片</td>
+<td>图片</td>
+</tr>
+</tbody>
+</table></div>
+<p>别的文件（压缩包、视频等）只显示文件名，点标题用对应的方式打开。</p>
+<h2 id="网页链接" data-translation="web-links">网页链接</h2>
+<p><code>[文字](https://...)</code> 和直接写出的网址会显示成链接。实时预览里单击打开，其他模式里 Cmd/Ctrl+点击。默认在内置<a href="17-browser.html">浏览器</a>里打开；在「设置 &gt; 浏览器」里关掉「在 Stemma 中打开网页链接」就用系统浏览器。</p>
+<h2 id="图片" data-translation="pictures">图片</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>写法</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>![[图片.png]]</code></td>
+<td>在正文里显示图片</td>
+</tr>
+<tr>
+<td><code>![[图片.png|300]]</code></td>
+<td>宽 300 像素</td>
+</tr>
+<tr>
+<td><code>![说明|300](附件/图片.png)</code></td>
+<td>Markdown 写法，也可以指定宽度</td>
+</tr>
+<tr>
+<td><code>![](https://...)</code></td>
+<td>网上的图片</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>截图后直接粘贴（Cmd/Ctrl+V），图片会存进附件文件夹并写好链接。</li>
+<li>从访达或系统文件管理器把图片拖进笔记，会保存图片并写好链接。要从文件树拖入已有图片，在「设置 &gt; 通用 &gt; 文件和链接」里关闭「拖动文件打开标签页或分屏」。</li>
+<li>附件放在哪里由 <code>.obsidian/app.json</code> 决定，和 Obsidian 读同一个设置；没有设置时放在文件夹的最外层，和 Obsidian 一样。</li>
+<li>在文件树里点图片，它在标签页里单独打开。</li>
+<li>改大小：在实时预览里把鼠标移到图上，拖右下角的蓝色角，旁边显示宽度。松手后宽度照 Obsidian 的写法写进源码：<code>![[图片.png|240]]</code>、<code>![说明|240](附件/图片.png)</code>，原来的宽度（和高度）被换掉，说明文字保留。结构式和<a href="22-drawing.html">画板</a>的图也能这样改。按 Cmd/Ctrl+Z 撤销。</li>
+</ul>
+<h2 id="链接面板" data-translation="the-links-panel">链接面板</h2>
+<p>左侧栏的「链接」页（或「视图 &gt; 链接」）列出当前笔记的：</p>
+<ul>
+<li><strong>反向链接</strong>：哪些笔记链到它；</li>
+<li><strong>出链</strong>：它链到哪些文件；</li>
+<li><strong>未链接的提及</strong>：哪些笔记写到了它的名字但没加链接。</li>
+</ul>
+<p>按住 Cmd/Ctrl，把鼠标停在这三组里的文件名上，就能在面板旁预览文件。点预览标题打开文件。这里也遵循「设置 &gt; 通用」里的「链接预览」选项，可以改成直接悬停预览或关掉预览。</p>
+<p>每个地方显示成笔记读起来的样子：公式排好版，粗体、高亮照常显示，链接显示成它的文字，链到当前笔记的那处（或写到它名字的那处）用蓝底标出。点一个地方，会打开那篇笔记并选中那个链接。</p>
+<ul>
+<li><strong>搜索</strong>：面板顶上的搜索框只留下含这些字的地方；笔记名含这些字时，整篇笔记都留下。找到的字用橙底标出，按 Esc 清空。</li>
+<li><strong>按笔记折叠</strong>：每篇笔记名左边的箭头折叠或展开它下面的地方；面板右上角的双箭头按钮一次折叠或展开全部，下次打开还记得。</li>
+<li><strong>显示更多上下文</strong>：面板右上角的引号按钮把每个地方从一行换成它所在的整段（前后最多各 4 行），列表、callout、块公式都照常显示。再点一次换回一行。</li>
+<li>一篇笔记即使已经链到当前笔记，别处写到名字但没加链接的地方也会列进「未链接的提及」。公式和代码里的同名文字不算。</li>
+</ul>
+</div>
+        <nav class="pager"><a href="04-callouts.html"><small>← 上一章</small>Callout</a><a href="06-obsidian-syntax.html"><small>下一章 →</small>Obsidian 语法</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/05-links.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#双链">双链</a><a class="level-2" href="#打开链接前进和后退">打开链接，前进和后退</a><a class="level-2" href="#悬停预览">悬停预览</a><a class="level-2" href="#网页链接">网页链接</a><a class="level-2" href="#图片">图片</a><a class="level-2" href="#链接面板">链接面板</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

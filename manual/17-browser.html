@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浏览器 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 浏览器 · 用法 / 网页深色模式 / 侧栏的网页页签 / 剪藏网页 / 广告拦截 / 扩展 / 登录 Google">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/17-browser.html">
+<meta property="og:title" content="浏览器 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 浏览器 · 用法 / 网页深色模式 / 侧栏的网页页签 / 剪藏网页 / 广告拦截 / 扩展 / 登录 Google">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/17-browser.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" aria-current="page"><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　17</div><h1>浏览器</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#用法">用法</a><a class="level-2" href="#网页深色模式">网页深色模式</a><a class="level-2" href="#侧栏的网页页签">侧栏的网页页签</a><a class="level-2" href="#剪藏网页">剪藏网页</a><a class="level-2" href="#广告拦截">广告拦截</a><a class="level-2" href="#扩展">扩展</a><a class="level-2" href="#登录-google">登录 Google</a></div></details>
+        <div class="prose"><p>Stemma 自带一个浏览器，网页在标签页里打开，可以和笔记并排。</p>
+<h2 id="用法" data-translation="using-it">用法</h2>
+<ul>
+<li>Cmd/Ctrl+T（「文件 &gt; 新建浏览器标签页」）打开新网页标签，在地址栏输入网址或要搜的词。</li>
+<li>笔记和 PDF 里的网页链接默认在这里打开。</li>
+<li>网页里 Cmd/Ctrl+F 查找，Cmd/Ctrl+L 到地址栏，Cmd/Ctrl+R 刷新，Cmd/Ctrl+[ 和 ] 后退、前进。</li>
+<li>把网页标签拖到笔记旁边，一边看一边记。</li>
+<li>点地址栏旁的「⋯ &gt; 把这个网页加到常用」。网页标签和侧栏的「网页」页签共用一份列表。在任一处点「⋯ &gt; 常用网页」就能打开保存的网页。要移除当前网页，点「⋯ &gt; 从常用里去掉这个网页」。</li>
+</ul>
+<p>「设置 &gt; 浏览器」里可以改搜索引擎、主页、是否在 Stemma 里打开网页链接，以及清除浏览数据（会退出所有网站的登录）。</p>
+<h2 id="网页深色模式" data-translation="page-dark-mode">网页深色模式</h2>
+<p>如果网站没有深色模式，点地址栏旁的半黑半白圆形按钮，或选「⋯ &gt; 网页深色模式」。侧栏的「网页」页签也可以从「⋯」菜单开启。</p>
+<p>和 PDF 预览的反色一样，白底变暗、黑字变亮，尽量保留色相。图片和视频也会一起变，剪藏的内容不受影响。开关只对当前标签页生效，刷新或打开其他链接后仍然有效。再点一次就能恢复原色。</p>
+<h2 id="侧栏的网页页签" data-translation="the-web-panel-of-the-side-bars">侧栏的网页页签</h2>
+<p>侧栏里还有一个「网页」页签（地球图标，默认在右侧栏，「视图 &gt; 网页」），适合放音乐、网课直播或者一个计时网页：</p>
+<ul>
+<li>第一次打开是起始页：输入网址或要搜的词，或者点常用网页和推荐（YouTube Music、SoundCloud、网易云音乐、QQ 音乐、Bilibili、YouTube）。</li>
+<li>切到别的页签、收起侧栏，或者把页签拖到另一边，网页都不会重新加载，音乐接着放。网页在放声音时，页签上有一个小喇叭。</li>
+<li>在侧栏点「⋯ &gt; 起始页」可以回到常用网页和推荐列表。只想暂时关掉声音，点「⋯ &gt; 网页静音」。</li>
+<li>下次打开 Stemma 时，网页页签回到上次的网页（不会自己开始播放）。右键页签「隐藏此页签」会关掉这个网页。</li>
+<li>网页页签和网页标签共用登录状态、广告拦截和扩展。</li>
+<li>Spotify、Apple Music 这类只放加密（DRM）音乐的网站在这里放不出来，因为内置浏览器没有 Widevine；YouTube Music、SoundCloud、网易云音乐都可以。</li>
+</ul>
+<h2 id="剪藏网页" data-translation="clipping-pages">剪藏网页</h2>
+<p>把正在看的网页变成一篇 Markdown 笔记：点工具栏的剪刀，或「文件 &gt; 把网页剪藏成笔记」，或在网页上右键。先选中一段再剪（右键「把选中内容剪藏成笔记」），就只剪选中的。</p>
+<ul>
+<li>只留正文（用 Firefox 阅读模式的 Readability），去掉导航、广告和评论。</li>
+<li>网页里的公式（KaTeX、MathJax 2 和 3、维基百科的 MathML）还原成 <code>$…$</code> 和 <code>$$…$$</code>，认不出来的保留文字。</li>
+<li>图片下载到附件文件夹，笔记里写成 <code>![[图片]]</code>，用浏览器自己的登录状态去下载；表格、代码块（带语言）、任务列表、删除线和高亮都转过来。</li>
+<li>笔记开头的属性记下标题、来源网址、作者、发表日期、剪藏日期和摘要，标签是 <code>clippings</code>。</li>
+</ul>
+<p>笔记默认放在打开的文件夹里的「Clippings」文件夹，以网页标题命名，重名时加数字。「设置 &gt; 浏览器 &gt; 剪藏」里可以换文件夹（留空放在最上层），或者不下载图片、保留网上的链接。网页里的图片右键还有「识别图片中的公式」，见<a href="03-math.html#识别图片里的公式">识别图片里的公式</a>。</p>
+<h2 id="广告拦截" data-translation="blocking-ads">广告拦截</h2>
+<p>内置 EasyList 和 EasyPrivacy 的广告和跟踪拦截，每周更新，可以在「设置 &gt; 浏览器」里关掉。</p>
+<h2 id="扩展" data-translation="extensions">扩展</h2>
+<p>可以装 Chrome 扩展：从 Chrome 网上应用店装，或者从电脑上的文件夹、<code>.zip</code>、<code>.crx</code> 加载，按钮显示在工具栏上。用 Chrome 较新的 <code>declarativeNetRequest</code> 规则拦截的扩展（如 uBlock Origin Lite）在这里不起作用；uBlock Origin 的 Chromium 版本可以用。</p>
+<h2 id="登录-google" data-translation="signing-in-to-google">登录 Google</h2>
+<p>可以在内置浏览器里登录 Google 账号。万一 Google 拒绝，网页上方会出现提示条，点「在系统浏览器中登录」就改在系统浏览器里登录。</p>
+</div>
+        <nav class="pager"><a href="16-organizing.html"><small>← 上一章</small>整理笔记</a><a href="18-chemistry.html"><small>下一章 →</small>化学</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/17-browser.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#用法">用法</a><a class="level-2" href="#网页深色模式">网页深色模式</a><a class="level-2" href="#侧栏的网页页签">侧栏的网页页签</a><a class="level-2" href="#剪藏网页">剪藏网页</a><a class="level-2" href="#广告拦截">广告拦截</a><a class="level-2" href="#扩展">扩展</a><a class="level-2" href="#登录-google">登录 Google</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

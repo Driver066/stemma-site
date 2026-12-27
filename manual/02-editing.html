@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>编辑笔记 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 编辑笔记 · 编辑和阅读模式 / 标题和属性 / 拖动移动块 / 格式辅助栏 / 自定义格式栏 / Markdown 菜单 / 右键菜单 / 文字颜色 / 居中 / 粘贴网址变成链接 / 括号和引号 / 多光标和列选择 / 表格 / 多选与列对齐 / 填充、排序与统计 / ">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/02-editing.html">
+<meta property="og:title" content="编辑笔记 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 编辑笔记 · 编辑和阅读模式 / 标题和属性 / 拖动移动块 / 格式辅助栏 / 自定义格式栏 / Markdown 菜单 / 右键菜单 / 文字颜色 / 居中 / 粘贴网址变成链接 / 括号和引号 / 多光标和列选择 / 表格 / 多选与列对齐 / 填充、排序与统计 / ">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/02-editing.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" aria-current="page"><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　02</div><h1>编辑笔记</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#编辑和阅读模式">编辑和阅读模式</a><a class="level-2" href="#标题和属性">标题和属性</a><a class="level-2" href="#拖动移动块">拖动移动块</a><a class="level-2" href="#格式辅助栏">格式辅助栏</a><a class="level-3" href="#自定义格式栏">自定义格式栏</a><a class="level-2" href="#markdown-菜单">Markdown 菜单</a><a class="level-2" href="#右键菜单">右键菜单</a><a class="level-2" href="#文字颜色">文字颜色</a><a class="level-2" href="#居中">居中</a><a class="level-2" href="#粘贴网址变成链接">粘贴网址变成链接</a><a class="level-2" href="#括号和引号">括号和引号</a><a class="level-2" href="#多光标和列选择">多光标和列选择</a><a class="level-2" href="#表格">表格</a><a class="level-3" href="#多选与列对齐">多选与列对齐</a><a class="level-3" href="#填充排序与统计">填充、排序与统计</a><a class="level-3" href="#实验数据分析与快速填充">实验数据分析与快速填充</a><a class="level-2" href="#查找和替换">查找和替换</a><a class="level-2" href="#中英文之间加空格">中英文之间加空格</a><a class="level-2" href="#标题路径">标题路径</a><a class="level-2" href="#专注模式">专注模式</a><a class="level-2" href="#保存">保存</a><a class="level-3" href="#闪退后恢复">闪退后恢复</a><a class="level-2" href="#查词典和同义词">查词典和同义词</a><a class="level-2" href="#朗读校对">朗读校对</a><a class="level-2" href="#字数统计">字数统计</a><a class="level-3" href="#字数目标">字数目标</a></div></details>
+        <div class="prose"><p>笔记是 <code>.md</code> 文件，写法和 Obsidian 一样。</p>
+<h2 id="编辑和阅读模式" data-translation="editing-and-reading-modes">编辑和阅读模式</h2>
+<p>笔记标签栏右上角的模式按钮可以给这个标签临时换一种模式；默认用哪种在「设置 &gt; 编辑器」里选。</p>
+<ol>
+<li><strong>实时预览</strong>：边写边显示格式，光标离开后 <code>**</code>、<code>#</code> 这类标记自动隐藏，公式和表格显示成排版结果，表格可以直接在格子里改。</li>
+<li><strong>实时预览（显示标记）</strong>：显示格式，标记一直可见。</li>
+<li><strong>源码（带高亮）</strong>：原文，带语法颜色。</li>
+<li><strong>源码</strong>：原文，不带样式。</li>
+</ol>
+<p>只想阅读时，可以选下面三种模式。模式按钮上会出现一把小锁。</p>
+<ul>
+<li><strong>阅读模式</strong>沿用实时预览的排版。选中文字时，标记仍然隐藏，公式和表格保持排版。点可折叠 callout 的标题行就能展开或收起。拖动绘图滑块可以试算，参数变化不会写回笔记。</li>
+<li><strong>只读源码（带高亮）</strong>显示 Markdown 原文，带语法颜色。</li>
+<li><strong>只读源码（无高亮）</strong>显示同样的原文，不带语法颜色。</li>
+</ul>
+<p>三种模式都可以查找、选择和复制，标题、任务框和表格也都只读。小锁只对当前标签生效，同一篇笔记在其他视图里的改动仍会同步过来。要继续写作，切回任一编辑模式即可。</p>
+<p>在实时预览和阅读模式里，单击链接会跳转。其他模式里按住 Cmd/Ctrl 再点。</p>
+<p>想在正文里原样显示反引号、星号等符号，可以在前面加反斜杠。例如，写成 <code>Ctrl+Shift+\`</code>，快捷键里的反引号就不会和后面命令的反引号配对。实时预览里，光标移到这个符号旁边时会显示反斜杠，移开后它就隐藏。行内代码和代码块里的反斜杠原样保留。</p>
+<h2 id="标题和属性" data-translation="title-and-properties">标题和属性</h2>
+<ul>
+<li>笔记上方的大标题就是文件名，点进去改，按回车后文件跟着改名。不想显示它，在「设置 &gt; 编辑器」里关掉「在笔记上方显示标题」。</li>
+<li>文件开头 <code>---</code> 之间是属性（YAML），实时预览里显示成属性表。</li>
+</ul>
+<h2 id="拖动移动块" data-translation="dragging-blocks">拖动移动块</h2>
+<p>在两种实时预览模式里，鼠标移到一段内容上，它左边出现六个点的把手。按住把手上下拖，蓝线标出要放的位置，松手就移过去。</p>
+<ul>
+<li>能整块移动的：段落、标题、整个列表、引用和 callout、代码块、块公式、表格。移动后前后自动留一个空行。</li>
+<li>列表条目连同下面缩进的子条目一起移动，可以放到任何列表的条目之间，缩进自动改成新位置的层级。同一高度有几层可放时（比如子列表的末尾和外层下一条之间），蓝线的左端跟着鼠标的左右位置选层级。</li>
+<li>有序列表移动后从原来的起始数字重新编号，移出和移入的两个列表都会重排。</li>
+<li>拖的时候按 Esc 取消。一次移动是一步撤销（Cmd/Ctrl+Z）。</li>
+</ul>
+<h2 id="格式辅助栏" data-translation="the-format-bar">格式辅助栏</h2>
+<p>笔记右边的窄栏放着常用的格式、公式、希腊字母、符号和矩阵按钮。选中文字点「加粗」就加粗；光标在公式里时点希腊字母或矩阵就插进公式。<code>.tex</code> 文件也有一套自己的按钮。在「设置 &gt; 编辑器」里可以关掉「显示格式辅助栏」。</p>
+<ul>
+<li>选中文字，点「下划线」或「更多格式」里的「文字上标」「文字下标」「小号文字」「键帽」。再点一次就取消。没选中文字时，光标会放在标签之间，按 Tab 跳出。</li>
+<li>写 H₂O 时，选中 2，用「更多格式 &gt; 文字下标」。公式里的下标用「常用公式 &gt; 下标」。</li>
+<li>「插入」里可以加表格、代码块、分割线、换行、脚注、行内脚注、块 ID 和画板。「列表」里有无序、有序和任务列表。</li>
+<li>从右键菜单或「Markdown &gt; 格式」选择「背景色」，也可以在设置中把它加到格式栏。文字颜色和背景色可以分别更改或去掉。「更多格式 &gt; 清除格式」会同时去掉两种颜色和文字样式。</li>
+</ul>
+<h3 id="自定义格式栏" data-translation="customizing-the-format-bar">自定义格式栏</h3>
+<p>「设置 &gt; 编辑器 &gt; 格式辅助栏 &gt; 格式栏按钮」里能改格式栏上有哪些按钮、按什么顺序，笔记和 LaTeX 各一套（上面切换）：</p>
+<ul>
+<li>调整顺序：拖动一行，或点它右边的上下箭头。</li>
+<li>去掉按钮：点这一行的 ×；或者直接在格式栏的按钮上右键 &gt;「从格式栏去掉」。</li>
+<li>加按钮时在「可添加的按钮」里按分类筛选，或搜索名称和语法，例如「下标」、<code>&lt;sub&gt;</code>、<code>\alpha</code>。点 + 将按钮加到末尾。可以添加整个菜单或其中一项，也能添加自定义 Callout、背景色、新建画板等。</li>
+<li>「添加分隔线」在最后加一条分隔线，再拖到想要的位置。</li>
+<li>「恢复默认按钮」回到原来的样子。在格式栏上右键 &gt;「自定义格式栏…」直接打开这里。</li>
+</ul>
+<h2 id="markdown-菜单" data-translation="the-markdown-menu">Markdown 菜单</h2>
+<p>笔记在最前面时，菜单栏有「Markdown」菜单（点状态栏的「Markdown」也能打开）：标题级别、列表、引用、callout、代码块、表格、公式和编辑模式。</p>
+<h2 id="右键菜单" data-translation="the-context-menu">右键菜单</h2>
+<ul>
+<li>右键双链可复制链接、在旁边打开或定位到文件侧栏。右键笔记里显示的本地图片可以复制图片、识别公式或在新标签页打开。</li>
+<li>右键公式可以复制 LaTeX 源码、复制为图片、发送到计算器或画图草稿。计算器会填入可编辑的表达式，复杂的 LaTeX 可能需要手动调整。右键化学式可在「摩尔质量」里点选并复制数值，能配平的未配平方程式还可以直接配平。</li>
+<li>代码块可以检查或发送到代码草稿。同语言的代码会接在已有代码后面。右键正文两侧空白或打开「视图」子菜单可以切换专注模式和打字机滚动。</li>
+<li>右键侧栏中的公式可以代入计算或发送到画图草稿，常数可以复制数值或带单位的数值，变量可以复制定义或发送到计算器，函数可以复制签名、查看文档或插入调用。右键问题可跳到原文、复制提示或忽略适用的语法规则。右键草稿页签可另存或清空。</li>
+<li>搜索结果和链接面板里的条目可以在新标签页或旁边打开，也能从右键菜单定位到文件侧栏。</li>
+</ul>
+<p>在编辑器里点右键，菜单按点的地方给出能用的操作：先是和位置有关的（链接、公式、代码块、表格、代码里的名字），然后是格式，最后是剪切、复制、粘贴。右键点在选区外面时，光标先移到点的地方；点在选区里面时，选区不变。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>右键点在</th>
+<th>多出来的操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选中的文字</td>
+<td>粗体、斜体、下划线、删除线、高亮、行内代码、行内公式、更多格式、文字颜色、背景色、注释、清除格式；已经是粗体时变成「取消粗体」</td>
+</tr>
+<tr>
+<td>一行文字</td>
+<td>「段落」改成标题、列表、任务、引用；「插入」链接、双链、脚注、表格、callout、分割线、代码块、公式块、模板</td>
+</tr>
+<tr>
+<td>公式</td>
+<td>算出结果、本笔记按有效数字计算、符号计算、画图</td>
+</tr>
+<tr>
+<td>表格的格子</td>
+<td>「表格」：插入、删除、移动行列，改对齐</td>
+</tr>
+<tr>
+<td>代码块</td>
+<td>运行这个代码块；名字上还有「查文档」</td>
+</tr>
+<tr>
+<td>双链</td>
+<td>打开链接</td>
+</tr>
+<tr>
+<td>英文单词或选中的英文</td>
+<td>「查词典：“…”」「“…”的同义词」；「从这里朗读」，有选区时是「朗读选中的文字」（见<a href="02-editing.html#查词典和同义词">查词典和同义词</a>、<a href="02-editing.html#朗读校对">朗读校对</a>）</td>
+</tr>
+<tr>
+<td>标出拼写或语法问题的英文词</td>
+<td>最上面是建议的改法，下面是「把 「…」 加入词典」或「不再提示这类问题」（见<a href="08-checking.html#英文拼写和语法">英文拼写和语法</a>）</td>
+</tr>
+<tr>
+<td>正文两边的空白</td>
+<td>在「适合阅读的宽度」和另一种宽度之间切换，换编辑模式、行号、格式辅助栏</td>
+</tr>
+</tbody>
+</table></div>
+<p>正文铺满时两边没有空白，这些选项在正文右键菜单最下面的「视图」里。</p>
+<p>在 Python、Java、C 和 C++ 文件里右键可以查文档、运行文件、切换注释、格式化文件。Python 还可以「在 Python 中运行这一行」或「在 Python 中运行选中代码」，查文档时会把别名换成真正的模块名（如 <code>np</code> → <code>numpy</code>）。Java 可以把当前行或选区发送到 JShell。C 和 C++ 可以「切换头文件/源文件」。LaTeX 文件里有「查 texdoc」、编译 PDF、在 PDF 中显示当前行、文字格式和切换注释。</p>
+<h2 id="文字颜色" data-translation="text-color">文字颜色</h2>
+<p>选中文字，在格式辅助栏的「文字颜色」按钮、右键菜单的「文字颜色」或「Markdown &gt; 格式 &gt; 文字颜色」里选一种颜色：红、橙、黄、绿、蓝、紫、粉、灰。笔记里写成 <code>&lt;span style=&quot;color: var(--color-red)&quot;&gt;文字&lt;/span&gt;</code>。</p>
+<ul>
+<li>颜色用的是变量，浅色和深色主题各有一套深浅，两种主题下都看得清；导出 PDF 和 LaTeX 用浅色主题的颜色。Obsidian 的主题也用这些变量名。</li>
+<li>去掉颜色：光标放在彩色文字里（不用选中），或者选中要去掉颜色的那部分，右键选「去掉文字颜色」。这一项只在有颜色可去时出现；「文字颜色」子菜单里的「去掉颜色」、格式辅助栏和 Markdown 菜单里的同名项也一样。只选中一段彩色文字的一部分时，只去掉这部分的颜色，前后仍是原来的颜色。</li>
+<li>「清除格式」也会去掉选中文字的颜色。</li>
+<li>对已经有颜色的文字再选同一种颜色，颜色也会去掉；选别的颜色就换掉。</li>
+<li>光标在彩色文字里、什么都没选时，换的是那一整段的颜色。</li>
+</ul>
+<h2 id="居中" data-translation="centering">居中</h2>
+<p>Markdown 本身不能居中。Stemma 和 GitHub 一样，把单独一行的 <code>&lt;div align=&quot;center&quot;&gt;</code> 和 <code>&lt;/div&gt;</code> 之间的内容居中，里面照常写 Markdown，图片、公式、粗体都行：</p>
+<pre><code>&lt;div align=&quot;center&quot;&gt;
+
+![[图片.png]]
+
+&lt;/div&gt;
+</code></pre>
+<ul>
+<li>Cmd/Ctrl+Shift+C、右键菜单「段落 &gt; 居中」或格式辅助栏的「段落与标题 &gt; 居中」：给光标所在的段落（或选中的几段）加上这两行，再按一次去掉。在引用和 callout 里也能用。</li>
+<li>实时预览里光标不在标签那一行时，标签显示成小小的「居中」「居中结束」。</li>
+<li>导出 PDF 时同样居中，导出 LaTeX 时是 <code>center</code> 环境。<code>&lt;p align=&quot;center&quot;&gt;</code>、<code>&lt;div style=&quot;text-align: center&quot;&gt;</code> 和 <code>&lt;center&gt;</code> 也认。</li>
+</ul>
+<h2 id="粘贴网址变成链接" data-translation="pasting-a-web-address-makes-a-link">粘贴网址变成链接</h2>
+<p>选中笔记里的文字再粘贴一个网址（<code>https://</code>、<code>http://</code> 或 <code>mailto:</code> 开头），文字变成 <code>[文字](网址)</code> 链接。没有选中文字、选中的本身就是网址，或者在代码和公式里时，照常粘贴。</p>
+<h2 id="括号和引号" data-translation="brackets-and-quotes">括号和引号</h2>
+<p>在笔记里敲 <code>(</code>、<code>[</code>、<code>{</code> 时自动补上右括号。引号不一样：</p>
+<ul>
+<li>文字里敲 <code>'</code> 或 <code>&quot;</code> 默认不补右引号，因为文字里的 <code>'</code> 多半是撇号（如 don't）。想要自动补，在「设置 &gt; 编辑器」里打开「文字里自动补右引号」；打开后，紧跟在公式后面（如 <code>$U$'s</code>）仍然不补。</li>
+<li>公式里从不补，<code>'</code> 是导数的撇号，<code>f''</code> 照打就行；LaTeX 文件里也不补。</li>
+<li>代码块和行内代码照代码的习惯补引号。</li>
+</ul>
+<h2 id="多光标和列选择" data-translation="several-cursors-and-column-selection">多光标和列选择</h2>
+<ul>
+<li>按住 Opt（Windows 和 Linux 是 Alt）拖动：选出一个矩形，每行一个光标或一段选区。改矩阵、<code>align</code> 里同一列的内容，或者给几行开头同时加字，都很方便。按住 Opt 时，鼠标指针会变成十字（+），提示可以拖动选列。单按 Opt 或同时按住 Cmd 和 Opt 都不会增加光标。</li>
+<li>Cmd+Opt+Up / Cmd+Opt+Down（Windows 和 Linux 是 Ctrl+Alt+上下键）：在上一行或下一行同样的位置再加一个光标。</li>
+<li>Cmd+D 选中下一个相同的文字，再按一次再加一个。</li>
+<li>有几个光标时，状态栏显示光标数；按 Esc 回到一个光标。</li>
+</ul>
+<h2 id="表格" data-translation="tables">表格</h2>
+<p>表格在实时预览里显示成网格，可以直接在格子里改，像 Obsidian 一样：点一个格子，它变成一个小编辑框，别的格子保持排版结果。</p>
+<ul>
+<li>新建表格时，输入 <code>| 物理量 | 单位 |</code> 这样的表头，在行末按 Enter。Stemma 会补上分隔行和一行空白单元格，光标停在第一个数据格。引用和 callout 里也一样，新行会保留 <code>&gt;</code> 前缀。</li>
+<li>格子里的公式、链接、粗体等照常显示，光标移进去时显示源码；snippet、补全、格式栏、公式库、右键菜单在格子里都能用。</li>
+<li>改的内容马上写进笔记，Cmd+Z 撤销和笔记里一样。</li>
+<li>Tab 跳到下一格（选中格子里的字），同时各列自动对齐；Shift+Tab 回到上一格。在最后一格按 Tab 新加一行。</li>
+<li>Enter 跳到下面一格，在最后一行按 Enter 新加一行；Shift+Enter 在格子里换行（写成 <code>&lt;br&gt;</code>）。</li>
+<li>方向键在格子的头尾移到相邻的格子，上下键移到上下一格；从表格第一行往上、最后一行往下就离开表格。Esc 也离开表格，光标到表格下面一行。</li>
+<li>同一引用或 callout 里的两张表只隔一行空引用时，方向键从表格边缘直接进入相邻表。想在中间写字，在上表按 Esc。</li>
+<li>在表格上面一行按 ↓ 或在该行行末按 →，进入左上角的格子。</li>
+<li>在表格下面一行按 ↑，进入最后一行的第一格。在该行行首按 ←，进入右下角的格子。</li>
+<li>在格子里打的 <code>|</code> 会写成 <code>\|</code>，免得把格子分开；公式里的 <code>|</code> 不变。在单格内粘贴普通多行文字时，换行变成空格。</li>
+<li>想看表格的源码，切到源码模式（状态栏的编辑模式按钮）。光标用别的方式进到表格时（比如查找），也显示源码。</li>
+<li>「Markdown &gt; 表格」里可以增删行列、移动行列、设置对齐方式，在格子里用也行。</li>
+<li>表格里的 <code>$|x|$</code> 和 <code>[[笔记|别名]]</code> 中的竖线不会被当成分格。</li>
+<li>不想要自动对齐，在「设置 &gt; 编辑器」里关掉「表格自动对齐」。</li>
+</ul>
+<h3 id="多选与列对齐" data-translation="selecting-cells-and-aligning-columns">多选与列对齐</h3>
+<ul>
+<li>跨格拖动或按住 Shift 点击终点。按 Cmd（Windows 和 Linux 用 Ctrl）点选不相邻的格子。点上方或左侧短柄选整列或整行。已选区域可用 Shift + 方向键扩选，Esc 回到起始格编辑，再按一次离开表格。</li>
+<li>工具栏会标明对齐影响的整列，包括表头和选区外的格子。「默认」去掉分隔行里的冒号。「格式化表格源码」只整理空格。</li>
+<li>B、I、H 分别切换粗体、斜体和高亮。Delete 清空所选内容，保留行列。一次 Cmd+Z 撤销整次修改。</li>
+<li>复制、剪切和粘贴保留行列，可与 Excel 互传。把单个值粘到选区会填满选区。多格数据从矩形左上角向右下方覆盖，空间不够时加行列。覆盖选区外已有内容前会确认。右键可转置粘贴或复制为 Markdown 表格。</li>
+<li>在同一列拖选多格并复制，点目标列的起始格再粘贴。选区末尾的空白格也会清空目标列的对应格子。</li>
+</ul>
+<h3 id="填充排序与统计" data-translation="fill-sort-and-summarize">填充、排序与统计</h3>
+<ul>
+<li>点击右边或下方的 + 增加列或行。拖动行列短柄到目标位置可重新排序，表头行固定。选一列后点 ↑ 或 ↓，按这一列升序或降序排列整行。空值排在最后。</li>
+<li>选中一格，拖动右下角的蓝色方块往下或往右复制。选中两格或更多格再拖，数字、编号或日期会按固定间隔延续。间隔不一致时，重复所选内容。按住 Alt 拖动只复制。也可点「向下填充」填到表尾。</li>
+<li>在同一数据行横向选中多格时，工具栏旁显示一条行汇总。其他选区按列汇总，表头不计入。汇总包括非空、空白和去重数量。全为数值时还给出合计、平均、最小和最大值。点击结果即可复制。统计只在选中时显示。</li>
+</ul>
+<h3 id="实验数据分析与快速填充" data-translation="analyze-readings-and-use-flash-fill">实验数据分析与快速填充</h3>
+<ul>
+<li>选中一列或其中一段，点击「分析」。折线按非空数据的行顺序绘制，虚线为平均值。点击统计结果复制。单位写在表头括号或数值后面，例如「周期（s）」「2520 ms」。统计和排序统一换算到表头单位，表头没写时取首个读数的单位。不同量纲、未知单位或没有表头单位的混合有单位和无单位读数不作数值统计。</li>
+<li>点左侧短柄选中一行，或横向选中同一数据行里的多个格子，点击「按行分析」。图表从左到右排列，用列号标出读数，跳过空格。首列是文字时作为行名，首列是数字时照常计入选区。没有写单位的读数先看各自列标题中的单位，再看行名里的单位，如「周期（s）」。单位不相容时只显示计数。</li>
+<li>中位数、样本方差和样本标准差用于比较离散程度。独立重复测量的均值的 A 类标准不确定度为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0503em;vertical-align:-0.25em;"></span><span class="mord mathnormal">s</span><span class="mord">/</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span></span></span></span>，其中样本标准差 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span></span></span></span> 使用 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 作分母。只有一个读数时不显示方差、标准差和不确定度。</li>
+<li>条件格式可预览最大、最小、高于平均或重复的数值。点击「写入高亮」才会用 <code>==…==</code> 标记当前匹配的格子。标记是静态的。图表、条件和统计不会写入笔记。</li>
+<li>带单位的原数据列可用「快速填充」拆出数值和单位。按原单位拆分，不改变精度。也可在相邻的右侧列先填提取出的数字或分隔字段，选中该目标列，点击「分析」预览其余空格。核对后点「确认填充」，已有内容不会被覆盖。</li>
+</ul>
+<h2 id="查找和替换" data-translation="find-and-replace">查找和替换</h2>
+<p>Cmd/Ctrl+F 在当前文件里查找，查找栏里可以切换区分大小写、整词、正则表达式，也可以替换。在多个文件里搜索见<a href="16-organizing.html#搜索">整理笔记</a>，在多个文件里替换见<a href="16-organizing.html#在文件中替换">在文件中替换</a>。</p>
+<h2 id="中英文之间加空格" data-translation="spaces-between-chinese-and-english">中英文之间加空格</h2>
+<p>「编辑 &gt; 中英文之间加空格」（Markdown 菜单里也有）在中文和英文字母、数字之间加一个空格：「用Python算3次」变成「用 Python 算 3 次」。</p>
+<ul>
+<li>选中了文字就只改选中的部分，没选就改整篇笔记。选中文字后右键也有这一项（只在选中部分缺空格时出现）。</li>
+<li><code>100%</code>、<code>C++</code>、<code>C#</code> 这样的写法算一个词，空格加在它们后面。</li>
+<li>加粗、斜体、高亮、删除线的标记会被跳过，空格加在标记外面：「这是<strong>bold</strong>文字」变成「这是 <strong>bold</strong> 文字」。</li>
+<li>代码、公式（<code>$...$</code>、<code>$$...$$</code>）、链接地址、双链、标签、HTML 标签、注释和开头的属性（front matter）都不动。</li>
+<li>一次 Cmd/Ctrl+Z 就能全部撤销。</li>
+<li>想每次保存时自动加，在「设置 &gt; 通用 &gt; 保存」里打开「按保存时在中英文之间加空格」。只有按 Cmd/Ctrl+S 时才加，打字后的自动保存不会改你的字。</li>
+</ul>
+<h2 id="标题路径" data-translation="heading-path">标题路径</h2>
+<p>笔记和 LaTeX 文件往下滚动后，编辑器顶部会出现一条，显示最上面那一行所在的各级标题，比如「第 2 章 › 受力分析 › 摩擦力」。标题里的公式照样排版。点其中一个标题就跳到那里。还在标题附近、标题本身看得见时不显示。不想要的话在「设置 &gt; 编辑器」里关掉「滚动时显示标题路径」。</p>
+<h2 id="专注模式" data-translation="focus-mode">专注模式</h2>
+<p>写长文时，只让正在写的那部分保持原样，文件其余部分变暗，眼睛不被别处分散。</p>
+<ul>
+<li>开关：菜单「视图 &gt; 专注模式」，或 Cmd+Opt+F。打开后状态栏会显示「专注：块」这样的提示。</li>
+<li>专注范围有三档，Cmd+Opt+Shift+F 依次切换（专注模式关着时，这个键先把它打开），点状态栏的提示也一样；菜单「视图 &gt; 专注范围」可以直接选：
+<ul>
+<li><strong>行</strong>：只亮光标所在的一行。</li>
+<li><strong>块</strong>（默认）：一段文字、一个标题、一块公式（<code>$$ … $$</code>）、一个代码块、一张表格、一整个 callout 或引用；列表里是光标所在的那一项，连同它下面缩进的子项。</li>
+<li><strong>节</strong>：当前标题下的全部内容，连同下面更小的标题；第一个标题之前的文字自成一节。</li>
+</ul>
+</li>
+<li>LaTeX 文件里，块是一个段落（空行隔开），段落里开始或结束了环境（如 <code>\begin{equation}</code>）时会扩到整个环境；节按 <code>\section</code>、<code>\subsection</code> 等划分。</li>
+<li>Python、Java、C 和 C++ 文件里，块是光标所在的函数或类（最内层，连同装饰器、<code>template</code> 行），节是最外层的类或函数。不在任何函数里时，块是不隔空行的那几行，节是前后两个定义之间的代码。</li>
+<li><strong>打字机滚动</strong>：在菜单「视图 &gt; 打字机滚动」或设置里打开后，专注模式下正在输入的那一行保持在编辑器中间。用鼠标点别处时文字不跟着跳。</li>
+<li>这三项都在「设置 &gt; 编辑器 &gt; 专注模式」里，所有窗口和标签页共用。Notebook、链接悬浮预览和草稿栏不变暗。</li>
+</ul>
+<h2 id="保存" data-translation="saving">保存</h2>
+<p>默认不自动保存：改了没存的文件，标签页上的 × 变成圆点，状态栏左边显示「有未保存的更改」。用 Cmd/Ctrl+S 保存当前文件，「文件 &gt; 全部保存」保存所有打开的文件。</p>
+<ul>
+<li>关掉有未保存更改的标签页时，会问要不要保存：「保存」「不保存」或「取消」。同一个文件在另一个视图里还开着的话不问，更改留在那个视图里。</li>
+<li>关窗口、退出 Stemma、打开别的文件夹时也一样，一次列出所有没存的文件。</li>
+<li>点链接想在当前标签页打开别的文件时，如果当前文件没存，就在新标签页打开，不替你保存。</li>
+<li>运行代码、编译 LaTeX、导出 PDF 之前会先保存要用到的文件。</li>
+<li>想边写边存，在「设置 &gt; 通用 &gt; 保存」里打开「自动保存」：停止输入片刻后自动保存，状态栏显示「已保存」或「正在保存…」；关掉标签页、窗口时直接保存，不再询问。打开开关时还没存的更改会马上存上。</li>
+<li>画板、结构式和 PDF 批注不管这个开关，始终随改随存；悬浮预览里的编辑也在关掉预览时存回。</li>
+</ul>
+<p>文件在别处被改了，Stemma 会重新读入；你也改了的话会提示「磁盘上的文件已变化」。保存过的旧版本可以在<a href="16-organizing.html#文件历史">文件历史</a>里找回。</p>
+<h3 id="闪退后恢复" data-translation="recovering-after-a-crash">闪退后恢复</h3>
+<p>没保存的修改每隔两秒会另外留一份在 Stemma 自己的数据里（不碰你的文件），不管开没开自动保存。Stemma 闪退、被强制退出或者断电后，下次打开这个文件夹会问：</p>
+<ul>
+<li><strong>恢复</strong>：这些文件在标签页里打开，修改放回去，但还没保存（标签页上是圆点）。看过没问题再按 Cmd/Ctrl+S（开了自动保存的话会照常自动存上）。文件在闪退之后被别的程序改过的话，标签页顶上会显示「这个文件在 Stemma 之外被修改了」，不会自动存，由你选「保留我的版本」还是「从磁盘重新加载」；文件已经不在了，就按留下的修改重新写出来。</li>
+<li><strong>丢弃修改</strong>：留下的修改删掉，文件保持原样。</li>
+<li><strong>以后再说</strong>：先不管，下次打开这个文件夹再问。</li>
+</ul>
+<p>正常关窗口、退出或换文件夹时，没存的修改已经按你的选择存了或不要了，留的那份也一起删掉，不会再问。测试沙盒里的修改不留。一个月没回来恢复的会自动删掉。</p>
+<h2 id="查词典和同义词" data-translation="dictionary-and-synonyms">查词典和同义词</h2>
+<p>光标放在英文单词上（或选中一个词、一个短语），按 Ctrl+Cmd+D（Windows 和 Linux：Alt+Shift+D），或点「编辑 &gt; 查词典」、右键「查词典：“…”」：</p>
+<ul>
+<li>macOS 上打开系统自带的词典（和在别的 App 里三指轻点一样），英汉、英英词典都能用，看你在「词典」App 里勾了哪些。</li>
+<li>Windows 和 Linux 上在单词下面弹出一张释义卡片，内容来自 WordNet 3.1（普林斯顿大学的英文词库，随应用离线带着，不用联网）。</li>
+</ul>
+<p>按 Ctrl+Cmd+T（Windows 和 Linux：Alt+Shift+T）或点「编辑 &gt; 同义词」，所有系统都弹出这张卡片：按词性列出每个义项的释义、例句和同义词，常用的义项排在前面，「更多」看全部。点一个同义词就替换光标处的词，大小写跟原词一样（<code>Quickly</code> 换成 <code>Rapidly</code>）。变形会自动还原：<code>running</code> 查的是 <code>run</code>，<code>mice</code> 查的是 <code>mouse</code>，卡片上会注明。Mac 上卡片底部还有「在 macOS 词典里打开」。</p>
+<p>改文字、光标离开这个词或按 Esc，卡片就关掉。</p>
+<h2 id="朗读校对" data-translation="reading-aloud-to-proofread">朗读校对</h2>
+<p>按 Ctrl+Cmd+R（Windows 和 Linux：Alt+Shift+R）或点「编辑 &gt; 朗读」，从光标处往下读；有选区时只读选中的部分。读到哪一句，那一句会淡淡地标出来，正在读的词再深一点，方便边听边看，找出漏字、重复和读起来别扭的句子。</p>
+<ul>
+<li>只读正文：标题、段落、列表、表格的格子。公式、代码块、front matter、注释、HTML 都跳过，行内公式和行内代码也不读。</li>
+<li>再按一次、点状态栏上的「朗读中」，或者改文字，就停下。</li>
+<li>中文句子用系统的中文声音，英文句子用英文声音。语速和英文用哪个声音在「设置 &gt; 拼写和语法 &gt; 朗读校对」里改，旁边有「试听」。</li>
+<li>声音来自系统：macOS 和 Windows 自带；Linux 要装 speech-dispatcher 之类的语音引擎，没有时会提示没找到声音。</li>
+</ul>
+<h2 id="字数统计" data-translation="word-count">字数统计</h2>
+<p>状态栏右边显示笔记的字数（中文按字计，英文按词计），鼠标停上去显示字符数，选中文字时显示选中部分的字数。可以在「设置 &gt; 编辑器」里关掉。「从1949年到今天」和「从 1949 年到今天」都计作 6，数字或英文紧贴汉字也按相同规则计数。</p>
+<p>打开字数统计后，下面多出「字数统计不计」：公式、代码、引用块、参考文献一节（标题叫 References、Works Cited、Bibliography 或「参考文献」的那一节），勾上的就不算进字数。写论文时常常要求正文字数不含参考文献。</p>
+<h3 id="字数目标" data-translation="word-goals">字数目标</h3>
+<p>在笔记的 front matter 里写目标，状态栏就显示进度，下面有一条细进度条：</p>
+<pre><code class="language-yaml">---
+word-goal: 1500          # 目标字数
+word-limit: 1800         # 上限，超过变红
+---
+</code></pre>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>写法</th>
+<th>状态栏</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>word-goal: 1500</code></td>
+<td><code>820 / 1500 字</code>，到了变绿</td>
+</tr>
+<tr>
+<td><code>word-goal: 1000-1200</code></td>
+<td><code>820 / 1000–1200 字</code>，在范围里变绿，超过变红</td>
+</tr>
+<tr>
+<td><code>word-limit: 500</code></td>
+<td><code>420 / 上限 500 字</code>，超过变红</td>
+</tr>
+<tr>
+<td><code>page-goal: 4</code></td>
+<td><code>约 3 / 4 页</code>，按每页 275 词估算，<code>words-per-page: 300</code> 可以改</td>
+</tr>
+<tr>
+<td><code>word-count-skip: [math, code, quotes, references]</code></td>
+<td>这篇笔记不计哪些，盖过设置里的勾选</td>
+</tr>
+</tbody>
+</table></div>
+<p>中文键名也行：<code>目标字数</code>、<code>字数上限</code>、<code>目标页数</code>、<code>每页字数</code>、<code>字数不计</code>。数字里的千分位逗号（<code>1,500</code>）会被忽略。鼠标停在状态栏的字数上，会说明目标来自哪里、哪些没算。选中文字时仍然显示选中部分的字数。</p>
+</div>
+        <nav class="pager"><a href="01-getting-started.html"><small>← 上一章</small>入门</a><a href="03-math.html"><small>下一章 →</small>公式与 snippet</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/02-editing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#编辑和阅读模式">编辑和阅读模式</a><a class="level-2" href="#标题和属性">标题和属性</a><a class="level-2" href="#拖动移动块">拖动移动块</a><a class="level-2" href="#格式辅助栏">格式辅助栏</a><a class="level-3" href="#自定义格式栏">自定义格式栏</a><a class="level-2" href="#markdown-菜单">Markdown 菜单</a><a class="level-2" href="#右键菜单">右键菜单</a><a class="level-2" href="#文字颜色">文字颜色</a><a class="level-2" href="#居中">居中</a><a class="level-2" href="#粘贴网址变成链接">粘贴网址变成链接</a><a class="level-2" href="#括号和引号">括号和引号</a><a class="level-2" href="#多光标和列选择">多光标和列选择</a><a class="level-2" href="#表格">表格</a><a class="level-3" href="#多选与列对齐">多选与列对齐</a><a class="level-3" href="#填充排序与统计">填充、排序与统计</a><a class="level-3" href="#实验数据分析与快速填充">实验数据分析与快速填充</a><a class="level-2" href="#查找和替换">查找和替换</a><a class="level-2" href="#中英文之间加空格">中英文之间加空格</a><a class="level-2" href="#标题路径">标题路径</a><a class="level-2" href="#专注模式">专注模式</a><a class="level-2" href="#保存">保存</a><a class="level-3" href="#闪退后恢复">闪退后恢复</a><a class="level-2" href="#查词典和同义词">查词典和同义词</a><a class="level-2" href="#朗读校对">朗读校对</a><a class="level-2" href="#字数统计">字数统计</a><a class="level-3" href="#字数目标">字数目标</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timer · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Timer · Opening it / They keep running / Stopwatch / Countdown / Pomodoro / The focus forest / Chime and notifications">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/24-timer.html">
+<meta property="og:title" content="Timer · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Timer · Opening it / They keep running / Stopwatch / Countdown / Pomodoro / The focus forest / Chime and notifications">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/24-timer.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" aria-current="page"><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　24</div><h1>Timer</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#they-keep-running">They keep running</a><a class="level-2" href="#stopwatch">Stopwatch</a><a class="level-2" href="#countdown">Countdown</a><a class="level-2" href="#pomodoro">Pomodoro</a><a class="level-3" href="#the-focus-forest">The focus forest</a><a class="level-2" href="#chime-and-notifications">Chime and notifications</a></div></details>
+        <div class="prose"><p>The Timer tab of the right sidebar has three timers: a stopwatch, a countdown and a pomodoro timer, for timing homework, working against the clock or studying in pomodoros. Each goes on its own, and they can run at the same time.</p>
+<h2 id="opening-it" data-translation="打开">Opening it</h2>
+<ul>
+<li>Choose View &gt; Timer, or click the Timer tab of the right sidebar (the clock, after Problems). The tab can be dragged to the left sidebar or hidden from its context menu; see <a href="01-getting-started.html#arranging-the-sidebar-tabs">arranging the sidebar tabs</a>.</li>
+<li>The three tabs with icons at the top, Stopwatch, Countdown and Pomodoro, switch between the three. While a timer runs on another page, its icon has a small blinking dot.</li>
+<li>Each page has a ring with the time in the middle and three round buttons below it. The big one in the middle starts and pauses, the one on the left resets, and the one on the right does that timer's own thing: Lap, Add a minute or Skip. Hover over a button to see its name.</li>
+<li>While any timer runs, the Timer tab has a dot too; once a countdown has run out the dot turns red until you start or reset it.</li>
+</ul>
+<h2 id="they-keep-running" data-translation="一直在跑">They keep running</h2>
+<ul>
+<li>Stemma itself keeps the time, not a window: switching tabs, hiding the sidebar or closing the window does not stop a timer, and every window shows the same timers.</li>
+<li>After quitting and opening Stemma again, the stopwatch goes on counting real time. A countdown or pomodoro phase that ended meanwhile shows as ended, without a chime.</li>
+<li>The <strong>status bar</strong>, right after Manual, shows the timers that run: a stopwatch icon and &quot;12:34&quot; for the stopwatch, an hourglass for the countdown, and for the pomodoro a brain while you focus or a coffee cup, in green, during a break; a countdown that has run out shows &quot;Time's up&quot; in red. Click one to open the Timer tab on that timer.</li>
+</ul>
+<h2 id="stopwatch" data-translation="正计时">Stopwatch</h2>
+<ul>
+<li>The big button starts, pauses and resumes; the left one sets it back to zero. By default the ring goes round once an hour, like a clock's minute hand.</li>
+<li>&quot;Ring and clock&quot;, below, sets how long the ring takes to go round: 1, 5, 15 or 30 minutes, 1 or 2 hours, or Custom, where you type a time as you would a countdown's length (<code>45</code> for 45 minutes, <code>1h 30m</code>, <code>2 h</code>), in whole minutes and up to a day. Its switch &quot;Show tenths of a second&quot; decides whether the clock, and the lap list, show tenths; with it off the clock shows whole seconds and is calmer to look at. The stopwatch in the status bar always shows whole seconds.</li>
+<li>The flag on the right, Lap, notes the time. The list below shows each lap, newest first, with its split and the total; the lap under way is grey. From three laps on, the fastest is green and the slowest red. Handy for how long each problem took.</li>
+<li>With the panel clicked, the keyboard works too: Space starts and pauses, L takes a lap, R resets (not while typing in a field).</li>
+</ul>
+<h2 id="countdown" data-translation="倒计时">Countdown</h2>
+<ul>
+<li>
+<p>Pick a length below the buttons (1, 3, 5, 10, 15, 25, 30 or 45 minutes, an hour or 90 minutes), or <strong>click the time in the ring</strong>, which turns into a field, and type one:</p>
+<ul>
+<li>a number alone is minutes: <code>25</code>, <code>2.5</code></li>
+<li>a clock time: <code>1:30</code> (a minute and a half), <code>1:00:00</code> (an hour)</li>
+<li>amounts with units: <code>1h 20m</code>, <code>90s</code>, <code>2 min 30 sec</code>, <code>1 hour and 5 minutes</code></li>
+</ul>
+<p>From a second up to a day. Return starts it and Escape leaves the length as it was; clicking elsewhere without typing changes nothing either.</p>
+</li>
+<li>
+<p>The ring shrinks as the time runs out, with the length under the clock. &quot;+1&quot; on the right adds a minute to a running countdown; once it has run out, it counts down one more minute, like a snooze.</p>
+</li>
+<li>
+<p>When the time is up, it chimes three times and a notice at the bottom right says &quot;Countdown finished: 25 min is up.&quot;; with Stemma in the background, the system shows a notification as well, which brings the timer back when clicked.</p>
+</li>
+</ul>
+<h2 id="pomodoro" data-translation="番茄钟">Pomodoro</h2>
+<p>A pomodoro timer takes turns between focus and breaks: by default 25 minutes of focus, a 5-minute short break, and after every 4 focus sessions a 15-minute long break.</p>
+<ul>
+<li>The big button starts the phase shown; when it ends, it chimes and says what comes next. By default the next phase waits for you to start it; turn on &quot;Start the next phase by itself&quot; to have it follow on its own.</li>
+<li>Focus, Short break and Long break at the top switch the phase, starting it from the top. Focus is blue and the breaks green, and the ring and the button take the color.</li>
+<li>The dots under the time are this round's focus sessions: filled when done, half filled for the one under way.</li>
+<li>Skip, on the right, ends the phase now and goes on to the next; a focus session skipped is not counted.</li>
+<li>Reset, on the left, starts the phase over; pressed again before the phase has started, it goes back to the round's first focus session.</li>
+<li>Under the buttons, how many focus sessions you finished today and for how many minutes, by the date each ended; the count starts again each day.</li>
+<li>&quot;Lengths and rounds&quot; shows only &quot;25 / 5 / 15 min&quot; until it is opened. Opened, − and + set the minutes of focus, short and long breaks (focus and long breaks by 5 minutes, and from 5 down to 1) and how often the long break comes, with the switch for starting the next phase by itself at the bottom. A change counts at once, also for the phase under way.</li>
+</ul>
+<h3 id="the-focus-forest" data-translation="专注小树林">The focus forest</h3>
+<p>Above today's count is a small picture of your focus, which you can fold away with the arrow by its title:</p>
+<ul>
+<li><strong>Today</strong> grows a seed into a sprout and then a tree as you focus. Each finished session leaves one tree. Longer sessions grow bigger trees. When the row fills up, the newest trees stand in front.</li>
+<li><strong>Week</strong> groups the trees of the last seven days by day, with today on the right. Point at a day to see how many sessions and minutes it had.</li>
+<li><strong>20 weeks</strong>: a square for each day, darker the more minutes of focus it had, like a year of contributions on GitHub. Point at a square for its day.</li>
+</ul>
+<p>In the Fireflies dark look, little lights appear among the trees in Today and twinkle during long breaks. Under <a href="19-settings.html#motion">Motion</a>, Reduced keeps the lights still and Off hides them.</p>
+<p>While a timer's ring is going round, a few small specks drift off its end. Settings &gt; Appearance &gt; Motion picks the forest, the squares alone, or nothing for this picture, and turns the specks off with the rest of the <a href="19-settings.html#motion">motion</a>. The days are kept with the timers, for the last 380 days, up to 200 sessions per day.</p>
+<h2 id="chime-and-notifications" data-translation="响铃和通知">Chime and notifications</h2>
+<p>Chime and Notify, the two small buttons at the bottom of the panel, turn these on and off for all three timers; when off, their icon is struck through and they fade:</p>
+<ul>
+<li><strong>Chime</strong>: three soft tones, in the window in front. Falling when focus ends, rising when a break ends, one note for a countdown, so you can tell them apart by ear.</li>
+<li><strong>Notify</strong>: with Stemma in front, only the notice in the window tells you; with another app in front, the system shows a notification. On macOS you may have to allow Stemma's notifications in System Settings &gt; Notifications the first time.</li>
+</ul>
+</div>
+        <nav class="pager"><a href="23-exercises.html"><small>← Previous</small>Exercises and the welcome guide</a><a href="25-tasks.html"><small>Next →</small>To-do list</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/24-timer.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#they-keep-running">They keep running</a><a class="level-2" href="#stopwatch">Stopwatch</a><a class="level-2" href="#countdown">Countdown</a><a class="level-2" href="#pomodoro">Pomodoro</a><a class="level-3" href="#the-focus-forest">The focus forest</a><a class="level-2" href="#chime-and-notifications">Chime and notifications</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

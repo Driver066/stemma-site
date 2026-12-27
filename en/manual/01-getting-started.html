@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Getting started · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Getting started · Opening a folder / The window / The status bar / Notifications / The command palette / Arranging the sidebar tabs / Tabs / The sam">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/01-getting-started.html">
+<meta property="og:title" content="Getting started · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Getting started · Opening a folder / The window / The status bar / Notifications / The command palette / Arranging the sidebar tabs / Tabs / The sam">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/01-getting-started.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" aria-current="page"><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　01</div><h1>Getting started</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#opening-a-folder">Opening a folder</a><a class="level-2" href="#the-window">The window</a><a class="level-2" href="#the-status-bar">The status bar</a><a class="level-2" href="#notifications">Notifications</a><a class="level-2" href="#the-command-palette">The command palette</a><a class="level-2" href="#arranging-the-sidebar-tabs">Arranging the sidebar tabs</a><a class="level-2" href="#tabs">Tabs</a><a class="level-2" href="#the-same-file-side-by-side">The same file side by side</a><a class="level-2" href="#the-sandbox">The sandbox</a><a class="level-2" href="#checking-what-is-installed">Checking what is installed</a><a class="level-2" href="#language-and-appearance">Language and appearance</a></div></details>
+        <div class="prose"><p>Stemma is an editor for math, physics and programming homework: notes are Markdown with LaTeX math, and code runs where you write it. It reads and writes plain files in ordinary folders, so it can open an Obsidian vault as it is.</p>
+<div class="callout callout-blue" data-callout="tip">
+<div class="callout-title"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 11V7 M8 4v.5 M15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>This manual</span></div>
+<p>Manual at the left end of the status bar opens this manual at any time, and so do Help &gt; Stemma Manual and F1. The search box on the left searches every chapter. To try things out, use File &gt; Open Sandbox: it has samples you can change and run for every feature.</p>
+</div>
+<p>On Windows and Linux, <strong>File</strong>, <strong>Edit</strong> and <strong>View</strong> are at the top left of the window. If a menu is missing, look under <strong>…</strong> at the end of the row. Press F10 to open the first menu, use the arrow keys to move, Enter to choose and Esc to return to your work. On macOS, use the menu bar at the top of the screen.</p>
+<h2 id="opening-a-folder" data-translation="打开文件夹">Opening a folder</h2>
+<p>Stemma works on a folder. Until one is open, the welcome page has a <a href="23-exercises.html#the-welcome-guide">getting-started guide</a> that helps you choose the language and look, check what is installed and start the sandbox. Choose a folder with File &gt; Open Folder… (Cmd/Ctrl+O), and the file tree on the left lists its files. The next start opens the last folder again, and its tabs and splits are kept for each folder.</p>
+<ul>
+<li>
+<p>Recent folders: File &gt; Open Recent lists them, and so does the welcome page while no folder is open; click one to open it. On a Mac, right-click Stemma in the Dock to open one in a new window. A folder that is gone is taken off the list when you click it; hover over a row and click its × to take it off, or empty the list with File &gt; Open Recent &gt; Clear Recently Opened.</p>
+</li>
+<li>
+<p>Several windows: File &gt; New Window (Cmd/Ctrl+Shift+N) opens another window, and each window opens a folder of its own, such as math homework in one and physics notes in another. On the welcome page, Cmd/Ctrl-click a recent folder, or click the window icon at its right, to open it in a new window. A folder opens in one window only: if another window shows it already, that window comes to the front. The windows open when you quit open again at the next start.</p>
+</li>
+<li>
+<p>An Obsidian vault opens as it is: the attachment folder, the templates folder and the Callout Manager plugin's settings are read from <code>.obsidian/</code>.</p>
+</li>
+<li>
+<p>Click a file in the file tree to open it in the current tab, in place of the file there (as in Obsidian); Cmd/Ctrl-click it, click it with the middle button, or right-click &gt; Open in New Tab to open it in a new tab. A file already open in another tab is brought to the front.</p>
+</li>
+<li>
+<p>Hold Cmd/Ctrl and hover over a file in the tree to <a href="05-links.html#previews-on-hover">preview its contents</a> beside the file name. Keep the key down and move between files to preview each in turn. Clicking the preview title opens the file just like clicking its name.</p>
+</li>
+<li>
+<p>To select a range, click the first file or folder, then Shift-click the last. Only visible rows count. Shift-click another row or press Shift+↑/↓ to adjust the range from the same starting point. Esc keeps just the focused row.</p>
+</li>
+<li>
+<p>Drag the selection to a folder in the tree to move it, or right-click a selected row to copy paths (one per line) or move the selection to the Trash. A selected folder takes its contents with it. If the selection contains only files, you can also open them in separate tabs.</p>
+</li>
+<li>
+<p>New file: Cmd/Ctrl+N, or right-click in the file tree. A name without an extension makes a note (<code>.md</code>).</p>
+</li>
+<li>
+<p>The icon before each file tells its type: notes, LaTeX, Python, Java, C/C++, notebooks, Mathematica notebooks, chemical structures, data, pictures and so on. A gray TeX icon is a file a LaTeX build leaves beside the <code>.tex</code> file (<code>.aux</code>, <code>.toc</code>, <code>.synctex.gz</code>…).</p>
+</li>
+<li>
+<p>Drag a file from the file tree to the center of a pane. When the whole pane lights up, drop it to open a tab there. Move toward the top, bottom, left or right edge to highlight just that half. Drop there to split only that pane and open the file on the highlighted side.</p>
+</li>
+<li>
+<p>If the file already has a tab in that pane, dropping it in the center brings the tab forward. Drop the same note or code file at an edge to see two places at once. Edits appear in both views.</p>
+</li>
+<li>
+<p>To insert links by dragging, turn off <strong>Drag files to open tabs and splits</strong> under Settings &gt; General &gt; Files and links. Drop a file from the tree into the text of a note to link it. Pictures and other embeddable files appear in the note.</p>
+</li>
+<li>
+<p>With either setting, drop a file on the tab bar to choose its place in the row. If the file is already open, its tab moves there.</p>
+</li>
+<li>
+<p>In the file tree you can drag files and folders, and right-click to rename, delete, reveal them in Finder (on Windows and Linux, the file manager) or copy their path. When a note moves or is renamed, the links to it change with it (see <a href="05-links.html">Links and pictures</a>).</p>
+</li>
+</ul>
+<h2 id="the-window" data-translation="界面">The window</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Title bar</td>
+<td>The folder's name, the search box in the middle (Cmd/Ctrl+P), the left sidebar switch, the right sidebar switch and the settings button</td>
+</tr>
+<tr>
+<td>Left sidebar</td>
+<td>The tabs for finding your way: Files, Outline and Links. Cmd/Ctrl+\ shows or hides it; drag its right edge to widen it</td>
+</tr>
+<tr>
+<td>Tabs</td>
+<td>Notes, code, PDFs, pictures, web pages and the settings open in tabs. Drag a tab to one side to see two side by side</td>
+</tr>
+<tr>
+<td>Right sidebar</td>
+<td>Formulas, Constants, Chemistry, Functions, Variables and Assumptions, <a href="08-checking.html#the-problems-panel">Problems</a>, <a href="24-timer.html">Timer</a> (stopwatch, countdown, pomodoro), <a href="25-tasks.html">To-Do</a>, <a href="17-browser.html#the-web-panel-of-the-side-bars">Web Page</a> and <a href="11-running-code.html#check-an-assignment-with-samples">Samples</a> for checking programs. The <a href="21-scratchpad.html">scratchpad</a> tabs after them keep plots, calculations, structures, code and Markdown across restarts. Cmd/Ctrl+Opt/Alt+\ shows or hides the sidebar. Drag its left edge to widen it</td>
+</tr>
+<tr>
+<td>Output panel</td>
+<td>Program output, sample comparisons, terminals and LaTeX messages. Cmd/Ctrl+J shows or hides it</td>
+</tr>
+<tr>
+<td>Status bar</td>
+<td>On the left, Manual and whether the file is saved; on the right, what there is to know about the file in front: errors and warnings, the word count, the cursor's place, the kind of file and more, depending on the kind of file (see <a href="01-getting-started.html#the-status-bar">The status bar</a> below)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Click the kind of file at the right of the status bar (such as Python or Markdown) for that language's menu, the same as the one in the menu bar.</p>
+<h2 id="the-status-bar" data-translation="状态栏">The status bar</h2>
+<p>The strip at the bottom of the window. On the left, Manual, the <a href="24-timer.html#they-keep-running">timers</a> that run and whether the file is saved; on the right, what there is to know about the tab in front. When the window is too narrow for all of it, the items on the left go first.</p>
+<ul>
+<li><strong>Notes, code, LaTeX and plain text</strong>: the errors and warnings (only when there are any; click to open the problems panel), the word count (notes and plain text), and the line and column of the cursor. With text selected, the position says &quot;(120 selected)&quot;, or &quot;(120 selected, 3 lines)&quot; over several lines; with several cursors, &quot;3 cursors&quot; appears. <strong>Click the position to go to a line</strong>: type its number, or line:column (such as <code>42:7</code>), and press Return. Hovering over the position shows how many lines the file has.
+<ul>
+<li>The line ending: <code>LF</code> (as on macOS and Linux) or <code>CRLF</code> (a file from Windows), kept as it is when saving.</li>
+<li>A LaTeX file also shows the engine it is built with (pdfLaTeX, XeLaTeX or LuaLaTeX): the one <code>% !TeX program = …</code> at its top asks for, or else the one in the settings. With Tectonic chosen in the settings it shows Tectonic, which uses its own XeTeX. A part of a larger document, with <code>% !TeX root = main.tex</code> at its top, shows &quot;Main file: main.tex&quot;.</li>
+<li>Just before the bell, the kind of file; click it for that language's menu.</li>
+</ul>
+</li>
+<li><strong>Jupyter notebooks</strong>: see <a href="12-notebooks.html#the-status-bar">the status bar of a notebook</a>, with the cell you are in, edit or command mode, the kernel and more.</li>
+<li><strong>PDFs</strong>: the zoom and &quot;Page 3 of 12&quot;; click the page to type one to go to.</li>
+<li><strong>Pictures</strong>: width × height in pixels.</li>
+</ul>
+<h2 id="notifications" data-translation="通知">Notifications</h2>
+<p>Click the bell at the right end of the status bar to review the last 30 notifications in this window, including hints beside formulas. A dot marks new messages. The list lasts until you switch folders or close the window.</p>
+<ul>
+<li>Confirmations at the bottom right stay for three seconds and reminders for five. Rest the pointer on one to read it. Moving away starts the full time again. A repeat while the card is visible adds one to its count and restarts the timer. Once the card disappears, the next one starts at one with no count shown.</li>
+<li>Only adjacent matching entries combine in the list. If “Draft cleared” appears twice, then five more times after the card disappears, the list shows ×7 unless another message came between them. Each row shows the latest occurrence in local time, with the date for earlier days.</li>
+<li>Click × on a row to remove that entry alone. Clear history keeps alerts that still need attention.</li>
+<li>Press Esc while writing to dismiss a message. A completion list or dialog gets Esc first. A hint beside a formula also disappears when you type or move the cursor.</li>
+<li>If saving fails or the file changes on disk, the message stays in its editor. After dismissing it with ×, click the red save status to bring the actions back. Dismissing it preserves your edits.</li>
+</ul>
+<h2 id="the-command-palette" data-translation="命令面板">The command palette</h2>
+<p>When you cannot remember which menu has a command or what its keys are, press Cmd/Ctrl+Shift+P (or View &gt; Command Palette…) and type its name.</p>
+<ul>
+<li>You can search for menu commands, settings pages and sections of this manual. Commands include those in the current file's Python, Java, C, C++, Jupyter, Markdown or LaTeX menu, as well as recent folders, sidebar tabs and drafts.</li>
+<li>How it searches: best first, a name equal to what you typed, then one that starts with it, one with a word that starts with it, and one that contains it. You can type just the first letters of the words (<code>wkout</code> finds Work Out Result). With the interface in Chinese, names also match the first letters of their pinyin, or the whole syllables. With words separated by spaces, each has to match, either the name or the menus above it: <code>symbolic simp</code> finds Edit &gt; Symbolic Math &gt; Simplify.</li>
+<li>Each row shows the menus it is under and, if it has some, its keys, so you pick them up as you go.</li>
+<li>Arrow keys choose, Return runs, Esc closes. With nothing typed, the commands you used last come first.</li>
+<li>Among equally good matches, commands come before settings pages, and those before manual sections.</li>
+<li>A character typed first makes it find something else:
+<ul>
+<li><code>&gt;</code> or nothing: commands.</li>
+<li><code>#</code>: the tags of all the notes in the folder (<code>#tag</code> in the text and <code>tags</code> in the properties), each with how often it is used. Return lists where a tag is used (tags under it, as <code>#tag/sub</code>, included), and Return again goes there; after the tag, a space and some text narrow the list by file. Folders left out of search under Settings &gt; General are left out here too.</li>
+<li><code>:</code>: a line of the file in front, <code>:42</code> for line 42 and <code>:42:5</code> for its fifth column. The editor scrolls there and selects the line as you type; Return stays, Esc goes back to where you were.</li>
+</ul>
+</li>
+<li>In Cmd/Ctrl+P, which finds files, <code>name:line</code> (as <code>notes:42</code>) opens the file at that line, and <code>&gt;</code>, <code>#</code> or <code>:</code> typed first switch to the command palette.</li>
+</ul>
+<h2 id="arranging-the-sidebar-tabs" data-translation="整理侧栏页签">Arranging the sidebar tabs</h2>
+<p>Click <strong>ⓘ</strong> beside a panel title for help, even when the panel already has content. Press Esc, click outside the popover or use its close button to dismiss it.</p>
+<p>Each icon at the top of a sidebar is a tab. In View, Ctrl+Cmd+1–9 (Ctrl+Shift+1–9 on Windows and Linux) open Files, Outline, Links, Formulas, Constants, Chemistry, Functions, Variables and Assumptions, and Problems on whichever side they are on. Open Timer, To-Do, Web Page and Samples from the View menu.</p>
+<p>Both sidebars keep their icons on one line. When space runs out, click <strong>…</strong> at the end of the row to see the remaining tabs in order. Choosing one keeps the order. If it is still in the list, <strong>…</strong> lights up and hovering over it shows the tab's name. Widen the sidebar to bring more icons back. Tabs you hide stay out of this list.</p>
+<ul>
+<li><strong>Reorder</strong> by dragging a tab along its row. A blue line shows where it will go. Drop a tab on <strong>…</strong> to send it to the end. You can also drag a tab straight from the list onto either row, or right-click it in the list.</li>
+<li><strong>Move to the other side:</strong> drag the tab onto the other sidebar's row of icons, or right-click it and choose Move to Right Sidebar or Move to Left Sidebar.</li>
+<li><strong>Hide:</strong> right-click the tab and choose Hide This Tab. Right-click any tab, or the empty part of a row, for the Tabs submenu: it lists every tab, checked when it shows; click one to show or hide it. Opening a hidden tab with its keys shows it again.</li>
+<li><strong>Start over:</strong> Restore Default Layout in the same menu, or Settings &gt; Appearance &gt; Sidebar tabs, where you can also choose each tab's side and whether it shows.</li>
+<li>The arrangement is the same in every window and stays after a restart. A thin line separates tabs of different kinds (finding your way, resources, drafts).</li>
+</ul>
+<h2 id="tabs" data-translation="标签页">Tabs</h2>
+<p>Hold Cmd (Ctrl on Windows and Linux) and hover over a file tab at the top to <a href="05-links.html#previews-on-hover">preview the file</a>. Keep the key down and move along the tabs to preview each file in turn. Click the preview title to switch to that tab. Turning off link previews also turns off tab previews.</p>
+<p>Right-click a tab:</p>
+<ul>
+<li>Close, Close Other Tabs, Close Tabs to the Right and Close All Tabs act on the tabs of that one split.</li>
+<li>Split Right moves the tab into a new split on the right (when its split has more than one tab).</li>
+<li>Open Another View on the Right shows the same file again in a new split on the right, see <a href="01-getting-started.html#the-same-file-side-by-side">The same file side by side</a> below.</li>
+<li>A file's tab also has Rename… (type the new name in the tab itself, Enter to keep it, Esc to give up; links to the file change with it), Show in File Sidebar (opens the sidebar and the folders above the file, and selects it), Reveal in Finder, Copy Path, Copy Relative Path and Move to Trash.</li>
+<li>Right-click a file tab or a single file in the tree to see its <a href="16-organizing.html#file-history">history</a>, copy a wiki link (an embed link for pictures, drawings, structures and PDFs), or choose Duplicate Saved File. The copy goes beside the original. Stemma adds a number if the name is taken. Choose Save first to include pending edits.</li>
+<li>Export a note as PDF, LaTeX, LaTeX with a PDF build, or a Mathematica notebook. Run or check a program, run it in a terminal, build a LaTeX file, view build messages or export a notebook as a Python or JShell script.</li>
+<li>Open a PDF or supported picture in the PDF toolbox, or recognize math in a local picture.</li>
+<li>Right-click a web page's tab to reload, mute, clip the page to a note or copy its address.</li>
+</ul>
+<p>Right-click empty space on the tab bar or the empty workspace after closing the last tab to create a file, open a browser tab or reopen a closed file or page. Right-click a folder in the file tree to search that folder and its subfolders or start a terminal there.</p>
+<p>A middle click on a tab closes it too.</p>
+<h2 id="the-same-file-side-by-side" data-translation="同一文件并排看">The same file side by side</h2>
+<p>When you are reading the end of a file and want to look at a place near its start, open a second view of the same file on the right:</p>
+<ul>
+<li>Right-click its tab and choose Open Another View on the Right, or choose View &gt; Open Another View on the Right (Cmd+Opt+S). The new view starts where the tab was; each view scrolls on its own and has a cursor of its own.</li>
+<li>In the <a href="16-organizing.html#outline">outline</a>, click a heading with Opt held (Alt on Windows and Linux), or right-click it and choose Open Beside: the view beside goes straight to that section. If a view of the file is already beside, that one is used rather than a new one.</li>
+</ul>
+<p>Both views can be edited. What you type in one shows in the other at once, and the file is saved once. Close either one and the other goes on editing and saving. Notes, code and LaTeX files can be opened twice like this; PDFs, pictures and notebooks cannot.</p>
+<h2 id="the-sandbox" data-translation="测试沙盒">The sandbox</h2>
+<p>File &gt; Open Sandbox puts a set of samples in a temporary folder and opens it, one folder for each feature: read its Guide, then do its Exercises, which check themselves and turn green when done. Its Learning path says which to do first; see <a href="23-exercises.html">Exercises and the welcome guide</a>. The sandbox is deleted when you press Leave in the title bar, open another folder or quit Stemma. It uses your own settings, so settings you change there stay changed.</p>
+<h2 id="checking-what-is-installed" data-translation="检查运行环境">Checking what is installed</h2>
+<p>Notes, math, plots and PDF export need nothing else installed. Running code, notebooks, symbolic math and building LaTeX use programs on your computer, and Stemma does not take for granted that they are there. Help &gt; Check Environment… (the same as Settings &gt; General &gt; Environment) checks each one:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>Running Python files and code blocks; the three items below are installed into this Python</td>
+</tr>
+<tr>
+<td>Jupyter kernel (ipykernel)</td>
+<td>Python notebooks</td>
+</tr>
+<tr>
+<td>SymPy</td>
+<td><a href="09-symbolic.html">Symbolic math</a>, and Work Out Result for what numbers cannot do</td>
+</tr>
+<tr>
+<td>Matplotlib and NumPy</td>
+<td>Pictures in notebooks and Python code (optional)</td>
+</tr>
+<tr>
+<td>JDK</td>
+<td>Compiling and running Java assignments, JShell and Java notebooks (JDK 17+)</td>
+</tr>
+<tr>
+<td>C++ compiler, C compiler</td>
+<td>Running C++ and C (clang on a Mac, gcc on Windows and Linux)</td>
+</tr>
+<tr>
+<td>LaTeX</td>
+<td>Building <code>.tex</code> files to PDF (with latexmk or Tectonic, as chosen under Settings &gt; LaTeX)</td>
+</tr>
+<tr>
+<td>clangd</td>
+<td>Completions and errors as you type in C and C++ (optional)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>What is found shows its version or path; what is not is red. Open How to install for the steps on this computer (macOS, Windows or Linux): commands have a copy button, and web pages open in the system's browser.</li>
+<li>Commands that install Python packages name the full path of the Python chosen under Settings &gt; Run, so that the packages go where Stemma looks. If pip says the environment is externally managed (Homebrew's Python, or a recent Linux's own), make a virtual environment as shown, and choose it in the settings.</li>
+<li>Press Check Again once something is installed. A newly installed compiler or LaTeX is sometimes found only after quitting and opening Stemma again.</li>
+<li>Which Python and compilers are used is chosen under Settings &gt; Run; see <a href="11-running-code.html">Running code</a>.</li>
+</ul>
+<h2 id="language-and-appearance" data-translation="语言和外观">Language and appearance</h2>
+<ul>
+<li>Choose the interface language under Settings &gt; General (follow the system, 中文 or English); it changes at once. This manual, the sandbox and the offline documentation follow the interface language.</li>
+<li>With a folder open, click the palette to the left of the gear in the title bar to choose System, Light or Dark and pick a color theme. Settings &gt; Appearance also has the text size and note width.</li>
+<li>Every setting is in <a href="19-settings.html">Settings</a>, and the keys are in <a href="20-shortcuts.html">Keyboard shortcuts</a>.</li>
+</ul>
+</div>
+        <nav class="pager"><span></span><a href="02-editing.html"><small>Next →</small>Editing notes</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/01-getting-started.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#opening-a-folder">Opening a folder</a><a class="level-2" href="#the-window">The window</a><a class="level-2" href="#the-status-bar">The status bar</a><a class="level-2" href="#notifications">Notifications</a><a class="level-2" href="#the-command-palette">The command palette</a><a class="level-2" href="#arranging-the-sidebar-tabs">Arranging the sidebar tabs</a><a class="level-2" href="#tabs">Tabs</a><a class="level-2" href="#the-same-file-side-by-side">The same file side by side</a><a class="level-2" href="#the-sandbox">The sandbox</a><a class="level-2" href="#checking-what-is-installed">Checking what is installed</a><a class="level-2" href="#language-and-appearance">Language and appearance</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

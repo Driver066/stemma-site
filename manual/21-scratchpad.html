@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>草稿栏 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 草稿栏 · 打开 / 草稿会一直留着 / 清空 / 另存为文档 / 画图 / 计算器 / 结构式 / 代码 / Markdown / 画板">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/21-scratchpad.html">
+<meta property="og:title" content="草稿栏 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 草稿栏 · 打开 / 草稿会一直留着 / 清空 / 另存为文档 / 画图 / 计算器 / 结构式 / 代码 / Markdown / 画板">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/21-scratchpad.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" aria-current="page"><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　21</div><h1>草稿栏</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#草稿会一直留着">草稿会一直留着</a><a class="level-2" href="#清空">清空</a><a class="level-2" href="#另存为文档">另存为文档</a><a class="level-2" href="#画图">画图</a><a class="level-2" href="#计算器">计算器</a><a class="level-2" href="#结构式">结构式</a><a class="level-2" href="#代码">代码</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#画板">画板</a></div></details>
+        <div class="prose"><p>草稿是右侧栏里的几个页签，放用完就丢的东西：随手画的图、算一下的数、一个结构式、想试试的一段代码、随手的草图，或者拷到旁边的题干。它不属于哪篇笔记，打开别的文件夹也还在。所有窗口共用同一个草稿栏：在一个窗口里算完的数、画的结构式，到另一个窗口打开草稿栏就能接着用，改动会马上同步过去。</p>
+<h2 id="打开" data-translation="opening-it">打开</h2>
+<ul>
+<li>点标题栏右上角、设置按钮左边的右侧栏按钮，或者按 Cmd+Opt+\，或者用菜单「视图 &gt; 显示或隐藏右侧栏」。草稿页签默认排在细竖线后面，放不下的可以点行尾的 <strong>…</strong> 找到。草稿页签也可以拖到左侧栏，见<a href="01-getting-started.html#整理侧栏页签">整理侧栏页签</a>。</li>
+<li>每个页签有自己的键：Ctrl+Opt+1 画图、2 计算器、3 结构式、4 代码、5 Markdown、6 画板（Windows 和 Linux：Ctrl+Alt+Shift+1–6）。页签已经在前面时再按一次，草稿栏就收起来。</li>
+<li>拖动右侧栏左边的边可以调宽，双击这条边回到默认宽度。每个页签的宽度分别记住。</li>
+</ul>
+<h2 id="草稿会一直留着" data-translation="drafts-stay">草稿会一直留着</h2>
+<ul>
+<li>草稿边写边存进 Stemma 自己的数据文件夹，退出、重启，甚至应用崩溃，下次打开都还在。</li>
+<li>有内容的页签图标右上角有一个小圆点。</li>
+</ul>
+<h2 id="清空" data-translation="clearing">清空</h2>
+<ul>
+<li>草稿名字右边的垃圾桶按钮清空当前页签。草稿是空的时候它是灰的，有内容时变成红色。</li>
+<li>要在一秒多一点之内连点两下才会清空：点第一下按钮变成实心红色，提示「再点一下清空」，过一会儿不点就恢复原样，所以不会误删。</li>
+<li>清空只清当前页签，别的页签不动。</li>
+</ul>
+<h2 id="另存为文档" data-translation="saving-as-a-document">另存为文档</h2>
+<p>垃圾桶左边的保存按钮把当前草稿另存为一份完整的文件，默认放在打开的文件夹里，存进文件夹的话会在标签页打开：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>页签</th>
+<th>存成</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>画图</td>
+<td>带 <code>plot</code> 块的笔记（<code>.md</code>）</td>
+</tr>
+<tr>
+<td>计算器</td>
+<td>每条算式一个公式块的笔记（<code>.md</code>）</td>
+</tr>
+<tr>
+<td>结构式</td>
+<td>Ketcher 文件（<code>.ket</code>），孤对电子和箭头也在里面</td>
+</tr>
+<tr>
+<td>代码</td>
+<td>Notebook 时存成 <code>.ipynb</code>；程序时按语言存成 <code>.py</code>、<code>.java</code>、<code>.cpp</code> 或 <code>.c</code></td>
+</tr>
+<tr>
+<td>Markdown</td>
+<td>笔记（<code>.md</code>）</td>
+</tr>
+<tr>
+<td>画板</td>
+<td>画板文件（<code>.excalidraw</code>）</td>
+</tr>
+</tbody>
+</table></div>
+<p>另存之后草稿还在，用完再清空。</p>
+<h2 id="画图" data-translation="plot">画图</h2>
+<p>照 plot 块的写法，每行写一个要画的东西（见<a href="10-plotting.html">画图</a>），图就画在下面，滑块、鼠标取点、拖动和缩放都和笔记里一样。「插入笔记」把它作为 <code>plot</code> 代码块放到当前笔记的光标处；图上的 <strong>Mathematica</strong> 按钮把它复制成 Wolfram 语言代码。</p>
+<h2 id="计算器" data-translation="calculator">计算器</h2>
+<p>科学计算器：打算式按 Enter 算出，也能换算单位（<code>65 mph to m/s</code>、<code>350 °F to °C</code>）。历史里的算式连同结果可以作为公式插进当前笔记，赋过值的变量也随草稿保留。用法见<a href="07-formulas.html#科学计算器">科学计算器</a>。</p>
+<h2 id="结构式" data-translation="structure">结构式</h2>
+<p>和打开结构式文件时一样是 Ketcher 编辑器，ChemDraw 的快捷键和<a href="18-chemistry.html">孤对电子、箭头工具</a>都能用。上方的「插入笔记」把画好的结构作为 <code>smiles</code> 代码块放到当前笔记的光标处（只带结构本身，不带电子标注）。深色主题下这一页也是深色，工具栏里半黑半白的圆形按钮切换浅色或深色（见<a href="18-chemistry.html#深色和浅色">化学</a>）。</p>
+<h2 id="代码" data-translation="code">代码</h2>
+<ul>
+<li><strong>Notebook</strong>：可选 Python、Java (JShell) 或已安装的 C、C++ 内核，另存为笔记本时保留所选标准。各单元格共用一个内核，用法和<a href="12-notebooks.html">Notebook</a>一样，Shift+Enter 运行并到下一格。内核在打开的文件夹里启动，可以直接读那里的文件。清空草稿时内核也会重启。</li>
+<li>Java 程序可以只写 <code>System.out.println(42);</code>。另存为文档时会在 <code>StemmaDraft.java</code> 里补上主程序，草稿原文保持不变。写了公开类时，建议的文件名跟随类名。</li>
+<li><strong>程序</strong>：一段 Python、Java、C 或 C++，按「运行」或 Cmd/Ctrl+Enter 运行，输出在下方的输出面板，有输入时也在那里输入。同样在打开的文件夹里运行。</li>
+</ul>
+<h2 id="markdown" data-translation="markdown">Markdown</h2>
+<p>放在旁边的一篇笔记，编辑起来和笔记一样：公式、snippet、callout、表格、链接都能用，编辑模式按设置里选的。</p>
+<ul>
+<li><strong>把题干放在旁边</strong>：在笔记里选中题干，右键选「复制到 Markdown 草稿」。它接在草稿末尾，草稿栏同时打开，往下写答案时题干一直在旁边。里面的链接和图片还指向原来的文件。</li>
+<li><strong>在旁边演算</strong>：<a href="07-formulas.html#算出结果">算出结果</a>（Cmd/Ctrl+Shift+E）、<a href="09-symbolic.html">符号计算</a>和公式的「画图」在草稿有焦点时作用于草稿，用的是草稿里前面给过的值，草算不会弄乱笔记。草稿的右键菜单里也有这些，<a href="08-checking.html">核对推导</a>也照样标出错的步骤。</li>
+<li>「插入笔记」把选中的部分（没选时是整份草稿）放到当前笔记的光标处。</li>
+<li>草稿里的链接按放在打开的文件夹最上层的笔记来读。</li>
+</ul>
+<h2 id="画板" data-translation="drawing-board">画板</h2>
+<p>和打开<a href="22-drawing.html">画板</a>文件时一样的 Excalidraw 白板，画不需要单独存成文件的草图。「插入笔记」把它存成当前笔记附件文件夹里的 <code>.excalidraw</code> 文件，并嵌入到光标处。</p>
+</div>
+        <nav class="pager"><a href="20-shortcuts.html"><small>← 上一章</small>快捷键</a><a href="22-drawing.html"><small>下一章 →</small>画板</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/21-scratchpad.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#草稿会一直留着">草稿会一直留着</a><a class="level-2" href="#清空">清空</a><a class="level-2" href="#另存为文档">另存为文档</a><a class="level-2" href="#画图">画图</a><a class="level-2" href="#计算器">计算器</a><a class="level-2" href="#结构式">结构式</a><a class="level-2" href="#代码">代码</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#画板">画板</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

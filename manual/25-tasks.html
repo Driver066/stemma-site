@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>待办 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 待办 · 打开 / 添加任务 / 处理任务 / 分组 / 快速记录">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/25-tasks.html">
+<meta property="og:title" content="待办 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 待办 · 打开 / 添加任务 / 处理任务 / 分组 / 快速记录">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/25-tasks.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" aria-current="page"><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　25</div><h1>待办</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#添加任务">添加任务</a><a class="level-2" href="#处理任务">处理任务</a><a class="level-2" href="#分组">分组</a><a class="level-2" href="#快速记录">快速记录</a></div></details>
+        <div class="prose"><p>右侧栏的「待办」页签是一个小的待办清单，作业、阅读和杂事不用另开一个应用。任务分组放，比如一门课一组；收件箱总在最前面。</p>
+<h2 id="打开" data-translation="opening-it">打开</h2>
+<ul>
+<li>「视图 &gt; 待办」，或者点计时器后面那个带勾的清单图标。和别的页签一样，可以拖到左侧栏或者隐藏，见<a href="01-getting-started.html#整理侧栏页签">整理侧栏页签</a>。</li>
+<li>页签上的数字是今天到期和已经过期的任务数。</li>
+<li>待办是 Stemma 的，不属于哪个文件夹：所有窗口、所有文件夹看到的是同一份，退出后也还在。</li>
+</ul>
+<h2 id="添加任务" data-translation="adding-tasks">添加任务</h2>
+<p>点「待办」旁的 <strong>ⓘ</strong> 查看分组、截止日期的写法和当前的快速记录快捷键。关闭了快捷键时，这里会告诉你怎样从菜单打开快速记录。</p>
+<ul>
+<li>
+<p>在顶部的输入框里写，按回车：任务进收件箱。</p>
+</li>
+<li>
+<p>有两种词会被识别并从文字里拿掉：</p>
+<ul>
+<li><code>#名字</code> 放进这个分组，名字去掉空格写（CHEM 1210 写 <code>#chem1210</code>），或者写开头，只要只有一个分组是这样开头（<code>#chem</code>）。</li>
+<li><code>@日期</code> 设截止日期：<code>@今天</code>、<code>@明天</code>、<code>@后天</code>、星期几如 <code>@周五</code>（下一个周五）、日期如 <code>@12月20日</code>、<code>@12/20</code>、<code>@2027-01-15</code>。英文也行：<code>@today</code>、<code>@tomorrow</code>、<code>@fri</code>。</li>
+</ul>
+<p>对不上分组或日期的词（比如邮箱地址）原样留在文字里。</p>
+</li>
+<li>
+<p>写 <code>#</code> 时输入框下面会列出可能的分组：↑ ↓ 选，回车或 Tab（或者点一下）填进去（自动去掉空格），Esc 收起列表。已经写全了分组名时不用选，直接回车就加上任务。中文输入法打出的全角 ＃ 和 ＠ 也认。</p>
+</li>
+<li>
+<p>分组名旁边的 + 往这个分组里加任务；按回车后输入框还开着，可以接着写下一条，按 Esc 收起。</p>
+</li>
+</ul>
+<h2 id="处理任务" data-translation="working-through-them">处理任务</h2>
+<ul>
+<li>点圆圈完成任务：圆圈填上分组的颜色、文字划上一道线，稍等一下任务收进这个分组底部的「已完成」，默认折叠。点「已完成（n）」展开，再点那里的圆圈可以恢复成未完成。</li>
+<li>双击任务，或者选中后按回车，修改文字；改成空的就删掉。</li>
+<li>截止日期显示在右边：「今天」是橙色，过期的是红色，然后是「明天」、一周内的星期几或者日期。点它，或者鼠标停在任务上时出现的日历图标，选别的日子。</li>
+<li>右键任务：编辑、标为完成、截止日期（今天、明天、下周一、选择日期、不设日期）、移到别的分组、删除。</li>
+<li>选中任务时：空格完成，回车编辑，Delete 删除。</li>
+<li>把任务拖到另一条前面调整顺序，拖到分组名上移到那个分组。</li>
+</ul>
+<h2 id="分组" data-translation="groups">分组</h2>
+<ul>
+<li>面板顶部带 + 的文件夹图标新建分组，写名字按回车。</li>
+<li>每个分组按位置有一种颜色，用在名字前的小圆点和任务的圆圈上。点分组名折叠；旁边的数字是还剩几项，有今天到期或过期的时候是橙色。</li>
+<li>右键分组名（或者点旁边的 …）：添加任务、重命名（也可以双击名字）、清除已完成、删除分组。删除分组时，没做完的任务移到收件箱。</li>
+<li>拖分组名调整分组顺序；收件箱总在最前面。</li>
+</ul>
+<h2 id="快速记录" data-translation="quick-capture">快速记录</h2>
+<p>在任何应用里（Stemma 在后台也行）按 Cmd+Opt+Shift+T（Windows 和 Linux 上是 Ctrl+Alt+Shift+T，T 是 task），屏幕中间弹出一个只有一个输入框的小窗口：写下任务按回车，就记进收件箱，或者 <code>#名字</code> 指定的分组，<code>@日期</code> 也一样能用。输入框下面会显示要记到哪里。按 Esc 或者点别处就收起。</p>
+<p>菜单「文件 &gt; 快速记录…」也能打开。「设置 &gt; 通用 &gt; 待办」可以关掉这个快捷键或者换一个：点一下输入框再按键，至少带 Cmd/Ctrl、Alt、Shift 中的一个。如果按了没反应，可能被别的应用占用了。</p>
+</div>
+        <nav class="pager"><a href="24-timer.html"><small>← 上一章</small>计时器</a><a href="26-labs.html"><small>下一章 →</small>虚拟实验</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/25-tasks.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#添加任务">添加任务</a><a class="level-2" href="#处理任务">处理任务</a><a class="level-2" href="#分组">分组</a><a class="level-2" href="#快速记录">快速记录</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

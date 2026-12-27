@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · PDF · Reading PDFs / Marking PDFs / Exporting a Word document / Exporting a note to PDF / Handing in homework / The PDF toolbox">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/15-pdf.html">
+<meta property="og:title" content="PDF · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · PDF · Reading PDFs / Marking PDFs / Exporting a Word document / Exporting a note to PDF / Handing in homework / The PDF toolbox">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/15-pdf.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" aria-current="page"><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　15</div><h1>PDF</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#reading-pdfs">Reading PDFs</a><a class="level-2" href="#marking-pdfs">Marking PDFs</a><a class="level-2" href="#exporting-a-word-document">Exporting a Word document</a><a class="level-2" href="#exporting-a-note-to-pdf">Exporting a note to PDF</a><a class="level-2" href="#handing-in-homework">Handing in homework</a><a class="level-2" href="#the-pdf-toolbox">The PDF toolbox</a></div></details>
+        <div class="prose"><h2 id="reading-pdfs" data-translation="阅读-pdf">Reading PDFs</h2>
+<p>Click a PDF in the file tree to open it in a tab.</p>
+<ul>
+<li>Cmd/Ctrl+F searches its text.</li>
+<li>Type a page number in the toolbar to go there; the toolbar zooms too. The status bar at the bottom also shows the page and the zoom; click &quot;Page 3 of 12&quot; there to type a page to go to as well.</li>
+<li>Web links in the PDF open in the built-in browser; links inside the document (such as its contents) go to their page.</li>
+<li>Drag a PDF from the file tree to the right edge of a note. Drop it when the right half lights up to write on the left and read on the right. If the PDF is open, you can also drag its tab.</li>
+<li>The PDF's bookmarks show in the Outline view of the left sidebar, with their pages: click one to go there, see <a href="16-organizing.html#notebooks-and-pdfs">Outline</a>. You can add, rename, move and delete bookmarks there and save them into the PDF, see <a href="16-organizing.html#editing-a-pdfs-bookmarks">Editing a PDF's bookmarks</a>.</li>
+<li>The half-dark Invert colors button at the right of the toolbar turns white paper dark and black text light, colors keeping their hue. Only what is shown changes: marks work as before, exports and printing are not affected, and previews of PDF pages from links follow the setting below. With &quot;Invert PDFs in the dark look&quot; on under Settings &gt; Appearance, PDFs open inverted while the app is dark.</li>
+<li>Click Read math in the toolbar and draw a box around one formula or a paragraph. Stemma redraws the selection at high resolution for <a href="03-math.html#recognizing-math-in-pictures">recognition as LaTeX or Markdown</a>. Press Esc to cancel the selection.</li>
+</ul>
+<h2 id="marking-pdfs" data-translation="标记-pdf">Marking PDFs</h2>
+<p>Pick a tool in the toolbar. Press Esc or click the active tool again to return to reading.</p>
+<ul>
+<li><strong>Pen and Highlighter</strong> let you keep drawing, even when you start on an existing mark. Each stroke ends when you lift the pen, without opening a selection frame. Drag the highlighter over text to highlight the words.</li>
+<li><strong>Eraser</strong> removes a whole stroke or highlight with a click. Drag across several marks to erase them together. If an older PDF groups several strokes into one mark, they erase together.</li>
+<li><strong>Select</strong> lets you drag a single stroke. Click a mark to change its color or delete it with the bin. Click × or a blank area outside the frame to deselect.</li>
+<li><strong>Lasso several strokes</strong> with Select. Start on blank paper and draw a loop. When you release, the loop closes and selects pen strokes fully inside it on that page. Highlights and strokes crossing the boundary stay in place. Drag anywhere inside the frame to move the strokes together. Click the bin or press Delete or Backspace to delete them together.</li>
+</ul>
+<p>Stemma saves your changes in the PDF so other PDF readers can show them.</p>
+<h2 id="exporting-a-word-document" data-translation="导出-word-文档">Exporting a Word document</h2>
+<p>Open a Markdown note and choose File &gt; Export Word document (.docx)…. Paper, orientation, margins, font, size and line spacing start with the last PDF settings. Adjust them for this manuscript, then choose Export… and a destination.</p>
+<p>The document includes headings, paragraphs, lists, quotations, tables, web links, code, bold, italics, underline, strikethrough, supported local images and native Word footnotes. Common fractions, roots and scripts stay editable as equations. When a formula needs more complex notation, its LaTeX source is kept. Remote or unreadable images leave their description in the text. A notice reports these substitutions so you can check them. Front matter and hidden comments stay out of the manuscript.</p>
+<h2 id="exporting-a-note-to-pdf" data-translation="把笔记导出为-pdf">Exporting a note to PDF</h2>
+<p>Open a note and choose File &gt; Export to PDF…. The options are in sections listed down the left of the dialog, each with what it is set to under its name; the preview on the right shows the pages as you change them:</p>
+<ul>
+<li>Homework: homework mode, a page per problem, see <a href="15-pdf.html#handing-in-homework">Handing in homework</a>.</li>
+<li>Page: paper size, orientation, scale and margins.</li>
+<li>Text: font, text size and line spacing; whether the file name is the title, whether the properties show below it, and PDF bookmarks from the headings. &quot;Labels in English&quot; prints callout titles (Problem, Solution, Proof…) and the other words the app adds in English even when the app is in Chinese, for a class taught in English.</li>
+<li>Footnotes appear at the bottom of the page that cites them, once per page. To use endnotes, turn on Collect footnotes at the end of the document under Text.</li>
+<li>Header and footer: <code>{title}</code> the file name, <code>{page}</code> the page, <code>{pages}</code> the number of pages, <code>{date}</code> the date, split into left, middle and right by <code>|</code>.</li>
+<li>Page breaks: before each <code>#</code> or <code>##</code> heading, and at <code>---</code> rules. A line with only <code>\newpage</code> or <code>\pagebreak</code> always starts a new page. In Live Preview, move the cursor off the line to see a small “Page break” label. Click the label to edit the mark.</li>
+<li>Extra CSS: CSS of your own.</li>
+</ul>
+<p>Click Export…, choose a location and save. Saving the PDF either inside or outside the sandbox completes the &quot;Export a note&quot; exercise. PDFs saved inside the sandbox are deleted along with the samples when you leave.</p>
+<p>The options are remembered for next time. When the step, unit, chemistry or code checks still find errors or warnings in the note, the dialog says so at the top; Show Problems opens the <a href="08-checking.html#the-problems-panel">problems panel</a>, or export it as it is. Math, callouts, footnotes, pictures and plots are typeset in the PDF, and <code>%%comments%%</code> are left out.</p>
+<p>For a PDF typeset by LaTeX, use <a href="14-latex.html#exporting-a-note-to-latex">Export to LaTeX and Build PDF</a>.</p>
+<h2 id="handing-in-homework" data-translation="交作业">Handing in homework</h2>
+<p>Turn on &quot;Homework mode&quot; in the Homework section of the Export to PDF dialog to make a PDF for Gradescope:</p>
+<ul>
+<li>Each problem starts a page. &quot;A problem starts at&quot; chooses how problems are found: automatically (by <code>##</code> headings if the note has them, else by <code>[!problem]</code> and <code>[!exercise]</code> callouts), each <code>##</code> heading, each problem callout, or each <code>#</code> heading. A heading right above a problem callout goes onto the callout's page. The first problem stays on page 1 when only the title and the cover come before it.</li>
+<li>&quot;Name and course&quot; prints the name, course, assignment and date at the top of page 1, on a cover page of their own, or not at all. They are read from the front matter: <code>name</code> (or <code>student</code>, <code>author</code>), <code>course</code> (or <code>class</code>), <code>assignment</code> (or <code>homework</code>, <code>hw</code>), <code>due</code> (or <code>date</code>); without an assignment, the file name is used. When the front matter gives no name, type it in the dialog once and it is remembered. The printed labels are in English.</li>
+<li>Above the preview, a table shows the pages of each problem as they come out. After the export, the same table comes up: Gradescope asks you to select the pages of each question once the PDF is uploaded, so select them as it says. Copy puts the table on the clipboard as text.</li>
+</ul>
+<p>To find the pages, the export puts an invisible link at the start of each problem, reads where Chromium printed it, and takes it out again before the PDF is saved: the PDF handed in has none of them.</p>
+<h2 id="the-pdf-toolbox" data-translation="pdf-工具箱">The PDF toolbox</h2>
+<p>The toolbox puts pages of PDFs and pictures together, in a tab of its own. Open it with File &gt; PDF Toolbox…, the Edit pages button in a PDF's toolbar (with that PDF in it), or Open in PDF Toolbox when you right-click a PDF or a picture in the file tree.</p>
+<ul>
+<li>Add files: Add files…, or drag PDFs and pictures from the file tree or the desktop to where they should go among the pages.</li>
+<li>Choose pages by clicking; Shift-click chooses a run, Cmd/Ctrl-click adds or takes away one; Cmd/Ctrl+A chooses all. The arrow keys go from page to page, and Alt+arrow moves the chosen pages along.</li>
+<li>Drag pages into order. Turn left and Turn right turn the chosen pages; the bin or Delete deletes them; Blank page puts a blank page of the same size after them. The undo button or Cmd/Ctrl+Z takes back a step.</li>
+<li>Save as PDF… writes all the pages as one PDF: merging is adding files and saving. Save chosen… writes only the chosen pages. Split… writes a file per page, per so many pages, or per range such as <code>1-3, 4-6, 7-</code> into a folder you pick; a name that is taken there gets a number, so nothing is replaced.</li>
+<li>Suggest from PDF checks each file’s first page against the source PDF’s bookmarks, then contents entries in the first ten pages (internal links or dotted lines), then prominent text on that page. Review the sources and uncheck guesses before applying. Manual names are kept. This uses local text, with no OCR for pictures.</li>
+<li>Use Naming rule to combine a prefix or suffix with page numbers or a sequence. Choose the starting number, minimum digits and separator, then Apply. Manual names are kept by default. Paste names takes one line per file. Blank or missing lines preserve their names. Remove extra lines before applying.</li>
+<li>In Split…, edit the file names before saving. Click a thumbnail to check the pages. Tab or Enter moves to the next name. Leave off .pdf. Fix any highlighted names or choose Number duplicates. You can check any changes for existing files before saving.</li>
+<li>Pictures, such as photos of handwritten work from a phone, are turned upright by the orientation the camera wrote, made smaller if very large, and put on Letter or A4 with a small margin, or on a page of their own shape (Pictures on). Scan look makes them grey with whiter paper and darker writing. iPhone HEIC photos are converted on macOS; on Windows and Linux, export them as JPEG first.</li>
+<li>The files you started from are never changed, unless you save over one yourself. An encrypted PDF cannot be added; save a copy without the password first.</li>
+</ul>
+</div>
+        <nav class="pager"><a href="14-latex.html"><small>← Previous</small>LaTeX</a><a href="16-organizing.html"><small>Next →</small>Organizing notes</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/15-pdf.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#reading-pdfs">Reading PDFs</a><a class="level-2" href="#marking-pdfs">Marking PDFs</a><a class="level-2" href="#exporting-a-word-document">Exporting a Word document</a><a class="level-2" href="#exporting-a-note-to-pdf">Exporting a note to PDF</a><a class="level-2" href="#handing-in-homework">Handing in homework</a><a class="level-2" href="#the-pdf-toolbox">The PDF toolbox</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

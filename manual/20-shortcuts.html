@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>快捷键 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 快捷键 · 文件和窗口 / 编辑 / 公式 / 运行 / LaTeX / Notebook / 浏览器 / 结构编辑器">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/20-shortcuts.html">
+<meta property="og:title" content="快捷键 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 快捷键 · 文件和窗口 / 编辑 / 公式 / 运行 / LaTeX / Notebook / 浏览器 / 结构编辑器">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/20-shortcuts.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" aria-current="page"><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　20</div><h1>快捷键</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#文件和窗口">文件和窗口</a><a class="level-2" href="#编辑">编辑</a><a class="level-2" href="#公式">公式</a><a class="level-2" href="#运行">运行</a><a class="level-2" href="#latex">LaTeX</a><a class="level-2" href="#notebook">Notebook</a><a class="level-2" href="#浏览器">浏览器</a><a class="level-2" href="#结构编辑器">结构编辑器</a></div></details>
+        <div class="prose"><p>Windows 和 Linux 上把 Cmd 换成 Ctrl，Opt 换成 Alt；它们用别的键时，表里另外写出来。「设置 &gt; 快捷键」里有一份按你的系统写好的速查表。</p>
+<h2 id="文件和窗口" data-translation="files-and-the-window">文件和窗口</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F10（Windows 和 Linux）</td>
+<td>打开菜单栏。方向键移动，回车选择，Esc 关闭</td>
+</tr>
+<tr>
+<td>Cmd+N</td>
+<td>新建文件</td>
+</tr>
+<tr>
+<td>文件树中 Shift+单击或 Shift+↑/↓</td>
+<td>连选可见的文件和文件夹。按 Esc 只保留焦点所在行。</td>
+</tr>
+<tr>
+<td>Cmd+Shift+N</td>
+<td>新建窗口</td>
+</tr>
+<tr>
+<td>Cmd+Opt+Shift+T（Windows 和 Linux：Ctrl+Alt+Shift+T）</td>
+<td><a href="25-tasks.html#快速记录">快速记录</a>待办，在任何应用里都能用；可以在「设置 &gt; 通用」里换键</td>
+</tr>
+<tr>
+<td>Cmd+O</td>
+<td>打开文件夹</td>
+</tr>
+<tr>
+<td>Cmd+Shift+P</td>
+<td><a href="01-getting-started.html#命令面板">命令面板</a>：按名字找任何命令、设置页和手册章节，可打拼音首字母</td>
+</tr>
+<tr>
+<td>Cmd+P</td>
+<td>转到文件，按文件名和内容搜索</td>
+</tr>
+<tr>
+<td>Cmd+Shift+F</td>
+<td>只搜所有文件的内容</td>
+</tr>
+<tr>
+<td>Cmd+Shift+H</td>
+<td><a href="16-organizing.html#在文件中替换">在文件中替换</a></td>
+</tr>
+<tr>
+<td>Cmd+S</td>
+<td>保存</td>
+</tr>
+<tr>
+<td>Cmd+,</td>
+<td>设置</td>
+</tr>
+<tr>
+<td>Cmd+\</td>
+<td>显示或隐藏左侧栏</td>
+</tr>
+<tr>
+<td>Ctrl+Cmd+1–9（Windows 和 Linux：Ctrl+Shift+1–9）</td>
+<td>依次打开文件、大纲、链接、公式、常数、化学、函数、变量、问题所在的页签。<a href="24-timer.html">计时器</a>、<a href="25-tasks.html">待办</a>、<a href="17-browser.html#侧栏的网页页签">网页</a>和<a href="11-running-code.html#用样例核对作业">样例</a>可从「视图」菜单打开</td>
+</tr>
+<tr>
+<td>Cmd+Opt+\</td>
+<td>显示或隐藏右侧栏</td>
+</tr>
+<tr>
+<td>Cmd+Opt+S</td>
+<td>在右侧再开一个视图，<a href="01-getting-started.html#同一文件并排看">并排看同一个文件</a></td>
+</tr>
+<tr>
+<td>Ctrl+Opt+1–6（Windows 和 Linux：Ctrl+Alt+Shift+1–6）</td>
+<td><a href="21-scratchpad.html">草稿</a>：画图、计算器、结构式、代码、Markdown、画板；再按一次隐藏</td>
+</tr>
+<tr>
+<td>Cmd+Shift+M</td>
+<td>搜索公式库</td>
+</tr>
+<tr>
+<td>Cmd+Shift+D</td>
+<td>离线文档</td>
+</tr>
+<tr>
+<td>Cmd+T</td>
+<td>新建浏览器标签页</td>
+</tr>
+<tr>
+<td>F1</td>
+<td>使用手册</td>
+</tr>
+<tr>
+<td>Cmd+Opt+Left / Cmd+Opt+Right</td>
+<td><a href="05-links.html#打开链接前进和后退">后退 / 前进</a>：回到点链接、跳到定义之前的位置</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="编辑" data-translation="editing">编辑</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd+F</td>
+<td>在当前文件里查找和替换</td>
+</tr>
+<tr>
+<td>Cmd+Z / Cmd+Shift+Z</td>
+<td>撤销 / 重做</td>
+</tr>
+<tr>
+<td>Cmd+B / Cmd+I</td>
+<td>加粗 / 斜体，笔记和 LaTeX 里都能用</td>
+</tr>
+<tr>
+<td>Cmd+Opt+1–6</td>
+<td>笔记里的 1–6 级标题</td>
+</tr>
+<tr>
+<td>Cmd+Shift+C</td>
+<td>让笔记里的段落或图片居中，再按一次取消</td>
+</tr>
+<tr>
+<td>Cmd+/</td>
+<td>注释或取消注释，用于代码和 LaTeX</td>
+</tr>
+<tr>
+<td>Cmd+Opt+F</td>
+<td><a href="02-editing.html#专注模式">专注模式</a>：开或关，其余文字变暗</td>
+</tr>
+<tr>
+<td>Cmd+Opt+Shift+F</td>
+<td>切换专注范围：行、块、节</td>
+</tr>
+<tr>
+<td>Opt+Shift+F</td>
+<td><a href="11-running-code.html#格式化代码">格式化</a> Python、Java、C 或 C++ 文件，或笔记里光标所在的代码块</td>
+</tr>
+<tr>
+<td>Opt+拖动</td>
+<td><a href="02-editing.html#多光标和列选择">选一列</a>：每行一个光标，改矩阵的一列很方便</td>
+</tr>
+<tr>
+<td>Cmd+Opt+Up / Cmd+Opt+Down</td>
+<td>在上一行 / 下一行加光标</td>
+</tr>
+<tr>
+<td>Ctrl+Cmd+D（Windows 和 Linux：Alt+Shift+D）</td>
+<td><a href="02-editing.html#查词典和同义词">查词典</a>：macOS 打开系统词典，其他系统显示 WordNet 释义卡片</td>
+</tr>
+<tr>
+<td>Ctrl+Cmd+T（Windows 和 Linux：Alt+Shift+T）</td>
+<td><a href="02-editing.html#查词典和同义词">同义词</a>：光标处单词的释义和同义词，点一个就替换</td>
+</tr>
+<tr>
+<td>Ctrl+Cmd+R（Windows 和 Linux：Alt+Shift+R）</td>
+<td><a href="02-editing.html#朗读校对">朗读</a>：从光标处或读选中的文字，再按一次停下</td>
+</tr>
+<tr>
+<td>Cmd+Opt+[（Windows 和 Linux：Ctrl+Shift+[）</td>
+<td>折叠代码</td>
+</tr>
+<tr>
+<td>Tab / Shift+Tab</td>
+<td>snippet 和公式库插入的下一个 / 上一个空；表格的下一格 / 上一格</td>
+</tr>
+<tr>
+<td>表格格子里 Enter / Shift+Enter / Esc</td>
+<td><a href="02-editing.html#表格">下面一格</a>，最后一行时新加一行 / 格子里换行 / 离开表格</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="公式" data-translation="math">公式</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd+Shift+E</td>
+<td>算出结果：算光标前的式子</td>
+</tr>
+<tr>
+<td>Cmd+Opt+E</td>
+<td>化简（符号计算）</td>
+</tr>
+<tr>
+<td>Cmd+Opt+P</td>
+<td>画图</td>
+</tr>
+<tr>
+<td>Cmd+Opt+O</td>
+<td>截图识别公式或文字与公式</td>
+</tr>
+<tr>
+<td>Esc</td>
+<td>跳过剩余符号，把光标移到从公式库插入的公式后</td>
+</tr>
+<tr>
+<td>矩阵里 Tab / Enter / Shift+Enter</td>
+<td>先跳出括号或跳进空的 <code>{}</code>，没有再到下一格 / 换行 / 跳出环境</td>
+</tr>
+<tr>
+<td>在公式里选中后按 <code>U</code> <code>O</code> <code>B</code> <code>C</code> <code>S</code></td>
+<td>包起来：下大括号、上大括号、下方加字、删除线、根号</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="运行" data-translation="running">运行</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd+Enter 或 F5</td>
+<td>运行当前文件或代码块</td>
+</tr>
+<tr>
+<td>Cmd+Shift+Enter 或 F6</td>
+<td>只检查，不运行</td>
+</tr>
+<tr>
+<td>Shift+F5</td>
+<td>停止</td>
+</tr>
+<tr>
+<td>Cmd+J</td>
+<td>显示或隐藏输出面板</td>
+</tr>
+<tr>
+<td>Ctrl+`</td>
+<td>显示或隐藏终端</td>
+</tr>
+<tr>
+<td>Ctrl+Shift+`</td>
+<td>新建终端</td>
+</tr>
+<tr>
+<td>F12 或 Cmd+点击</td>
+<td>跳到代码里名字的定义</td>
+</tr>
+<tr>
+<td>Cmd+Shift+Space</td>
+<td>显示正在写的调用的参数</td>
+</tr>
+</tbody>
+</table></div>
+<p>「运行」菜单会随当前文件变化。Python 的 F5 和 F6 是「运行文件」和「检查语法」，Java 是「编译并运行」和「仅编译」，C 和 C++ 是「编译并运行」和「检查错误」。在笔记里按 F5 运行当前代码块，在 LaTeX 里按 F5 编译 PDF。</p>
+<p>在<a href="11-running-code.html#给程序输入数据">输出面板</a>里，Shift+Enter 换行，Enter 发送，Ctrl+D 结束输入。</p>
+<h2 id="latex" data-translation="latex">LaTeX</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd+Enter</td>
+<td>编译</td>
+</tr>
+<tr>
+<td>Cmd+Opt+J</td>
+<td>在 PDF 里显示光标所在的位置</td>
+</tr>
+<tr>
+<td>Cmd+点击 PDF</td>
+<td>跳回源码</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="notebook" data-translation="notebooks">Notebook</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shift+Enter</td>
+<td>运行并跳到下一格</td>
+</tr>
+<tr>
+<td>Cmd+Enter</td>
+<td>运行并留在这一格</td>
+</tr>
+<tr>
+<td>Opt+Enter</td>
+<td>运行并在下面加一格</td>
+</tr>
+<tr>
+<td>Esc，然后 <code>A</code> / <code>B</code> / <code>M</code> / <code>Y</code> / <code>R</code> / <code>DD</code></td>
+<td>命令模式：上加一格 / 下加一格 / 改 Markdown / 改代码 / 改原始（Raw） / 删除</td>
+</tr>
+<tr>
+<td>Cmd+Z / Cmd+Shift+Z</td>
+<td>撤销 / 重做新增空单元格</td>
+</tr>
+<tr>
+<td>Esc，然后 <code>Z</code> / <code>Shift+M</code></td>
+<td>命令模式：撤销删除 / 和下一格合并</td>
+</tr>
+<tr>
+<td>Esc，然后 <code>II</code> / <code>00</code></td>
+<td>命令模式：中断内核 / 重启内核</td>
+</tr>
+<tr>
+<td>Ctrl+Shift+-</td>
+<td>在光标处拆分这一格（Mac 上也是 Ctrl）</td>
+</tr>
+<tr>
+<td>F5 / Shift+F5</td>
+<td>运行选中的格 / 中断内核</td>
+</tr>
+</tbody>
+</table></div>
+<p>其余操作（运行到当前格、运行以下全部、重启并运行全部、清空输出、导出 .py 等）在菜单栏的 <strong>Jupyter</strong> 菜单里，见 <a href="12-notebooks.html#jupyter-菜单">Notebook</a>。</p>
+<h2 id="浏览器" data-translation="browser">浏览器</h2>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd+L</td>
+<td>地址栏</td>
+</tr>
+<tr>
+<td>Cmd+F</td>
+<td>在网页里查找</td>
+</tr>
+<tr>
+<td>Cmd+R</td>
+<td>刷新</td>
+</tr>
+<tr>
+<td>Cmd+[ / Cmd+]（Windows 和 Linux 也可以用 Alt+Left / Alt+Right）</td>
+<td>后退 / 前进</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="结构编辑器" data-translation="structure-editor">结构编辑器</h2>
+<p>鼠标停在原子或键上时可以用 ChemDraw 的快捷键画图：<code>o</code> 是 OH，<code>n</code> 是 NH₂，<code>1</code> 加一根键，<code>2</code> 加 C=O，<code>3</code> 加苯基，<code>w</code> 变楔形键，等等。完整的表在<a href="18-chemistry.html#chemdraw-快捷键">化学</a>。</p>
+</div>
+        <nav class="pager"><a href="19-settings.html"><small>← 上一章</small>设置</a><a href="21-scratchpad.html"><small>下一章 →</small>草稿栏</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/20-shortcuts.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#文件和窗口">文件和窗口</a><a class="level-2" href="#编辑">编辑</a><a class="level-2" href="#公式">公式</a><a class="level-2" href="#运行">运行</a><a class="level-2" href="#latex">LaTeX</a><a class="level-2" href="#notebook">Notebook</a><a class="level-2" href="#浏览器">浏览器</a><a class="level-2" href="#结构编辑器">结构编辑器</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

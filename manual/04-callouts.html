@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Callout · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · Callout · 用法 / 种类 / 导出">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/04-callouts.html">
+<meta property="og:title" content="Callout · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · Callout · 用法 / 种类 / 导出">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/04-callouts.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" aria-current="page"><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　04</div><h1>Callout</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#用法">用法</a><a class="level-2" href="#种类">种类</a><a class="level-2" href="#导出">导出</a></div></details>
+        <div class="prose"><p>Callout 的写法和 Obsidian 一样：引用的第一行写 <code>&gt; [!种类] 标题</code>，内容写在后面的 <code>&gt;</code> 行里。</p>
+<pre><code>&gt; [!tip] 小提示
+&gt; 这里是内容，可以有公式 $E = mc^2$、列表、代码和表格。
+</code></pre>
+<h2 id="用法" data-translation="using-them">用法</h2>
+<ul>
+<li>在空行输入 <code>&gt; [!</code> 会弹出所有种类的补全。</li>
+<li><code>[!tip]-</code> 默认折叠，<code>[!tip]+</code> 默认展开。实时预览里点箭头切换，阅读模式里点标题行就行。查找命中折叠的内容时，callout 会自动展开。</li>
+<li>callout 里可以再套 callout。</li>
+<li>在 callout 里的代码块中按回车，新行会自动补上 <code>&gt;</code>。</li>
+<li>callout 里空一行再写 <code>---</code> 是一条分隔线。</li>
+</ul>
+<h2 id="种类" data-translation="kinds">种类</h2>
+<p>除了 Obsidian 自带的 note、abstract、info、todo、tip、success、question、warning、failure、danger、bug、example、quote，Stemma 还加了理科笔记用的：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>种类</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>theorem</code>、<code>lemma</code>、<code>proposition</code>、<code>corollary</code></td>
+<td>定理一类</td>
+</tr>
+<tr>
+<td><code>definition</code>、<code>proof</code>、<code>remark</code></td>
+<td>定义、证明、注记</td>
+</tr>
+<tr>
+<td><code>exercise</code>、<code>problem</code>、<code>solution</code></td>
+<td>题目和解答</td>
+</tr>
+<tr>
+<td><code>formula</code></td>
+<td>标记自己的公式，见<a href="07-formulas.html#自己的公式">公式库</a></td>
+</tr>
+<tr>
+<td><code>given</code></td>
+<td>推导的已知条件，见<a href="08-checking.html#已知和定义">核对推导</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><code>proof</code> callout 的最后一行右边会自动加上 ∎，和 LaTeX 的证明环境一样；已经以 <code>$\blacksquare$</code>、<code>$\square$</code>、<code>\qed</code> 或 ∎ 结尾的不再重复加。</p>
+<p>定理、引理、命题、推论和定义也会收进<a href="07-formulas.html#定理和定义">公式库</a>的「我的笔记」。</p>
+<p>在「设置 &gt; 编辑器」的 Callout 部分可以加自己的种类，选颜色和图标；库里有 Obsidian Callout Manager 插件的设置时也会读进来。</p>
+<h2 id="导出" data-translation="export">导出</h2>
+<p>导出 PDF 时 callout 印成带颜色的框；导出 LaTeX 时每种 callout 变成什么环境，可以在「设置 &gt; LaTeX」的导出方案里设。</p>
+</div>
+        <nav class="pager"><a href="03-math.html"><small>← 上一章</small>公式与 snippet</a><a href="05-links.html"><small>下一章 →</small>双链与图片</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/04-callouts.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#用法">用法</a><a class="level-2" href="#种类">种类</a><a class="level-2" href="#导出">导出</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

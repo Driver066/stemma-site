@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>To-do list · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · To-do list · Opening it / Adding tasks / Working through them / Groups / Quick capture">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/25-tasks.html">
+<meta property="og:title" content="To-do list · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · To-do list · Opening it / Adding tasks / Working through them / Groups / Quick capture">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/25-tasks.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" aria-current="page"><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　25</div><h1>To-do list</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#adding-tasks">Adding tasks</a><a class="level-2" href="#working-through-them">Working through them</a><a class="level-2" href="#groups">Groups</a><a class="level-2" href="#quick-capture">Quick capture</a></div></details>
+        <div class="prose"><p>The To-Do tab of the right sidebar is a small to-do list, so that homework, readings and errands need no app of their own. Tasks sit in groups, one per course for instance; the inbox comes first and is always there.</p>
+<h2 id="opening-it" data-translation="打开">Opening it</h2>
+<ul>
+<li>View &gt; To-Do, or the tab with a list and ticks, after the timer. Like any tab, it can be dragged to the left sidebar or hidden: see <a href="01-getting-started.html#arranging-the-sidebar-tabs">arranging the sidebar tabs</a>.</li>
+<li>The number on the tab is how many tasks are due today or late.</li>
+<li>The list is Stemma's, not a folder's: every window and every folder shows the same one, and it is kept after a quit.</li>
+</ul>
+<h2 id="adding-tasks" data-translation="添加任务">Adding tasks</h2>
+<p>Click <strong>ⓘ</strong> beside To-Do for the group and date notation and your current quick-capture shortcut. If the shortcut is off, the popover shows where to find Quick Capture in the menu.</p>
+<ul>
+<li>
+<p>Type in the field at the top and press Return: the task goes to the inbox.</p>
+</li>
+<li>
+<p>Two kinds of words are read and taken out of the text:</p>
+<ul>
+<li><code>#name</code> puts it in the group of that name, written without spaces (<code>#chem1210</code> for CHEM 1210), or in the one group whose name begins with it (<code>#chem</code>).</li>
+<li><code>@day</code> sets the day it is due: <code>@today</code>, <code>@tomorrow</code>, a weekday such as <code>@fri</code> (the next one), a date such as <code>@12/20</code>, or <code>@2027-01-15</code>. Chinese words work too: <code>@明天</code>, <code>@周五</code>, <code>@12月20日</code>.</li>
+</ul>
+<p>A word that names no group or day, such as an email address, stays in the text.</p>
+</li>
+<li>
+<p>While a <code>#word</code> is typed, the groups it may name show in a list under the field: ↑ and ↓ choose, Return or Tab (or a click) puts the group in, written without its spaces, and Esc puts the list away. A group's whole name typed already needs no pick: Return adds the task. The full-width ＃ and ＠ of a Chinese input method work as # and @.</p>
+</li>
+<li>
+<p>The + by a group's name adds a task to that group; after Return the field stays open for the next one, and Esc closes it.</p>
+</li>
+</ul>
+<h2 id="working-through-them" data-translation="处理任务">Working through them</h2>
+<ul>
+<li>Click the circle to tick a task off: the circle fills with the group's color, a line runs through the words, and a moment later the task goes under &quot;Done&quot; at the foot of its group, folded away. Click &quot;Done (n)&quot; to see them, and click a circle there to bring a task back.</li>
+<li>Double-click a task, or select it and press Return, to change its words; empty, it is deleted.</li>
+<li>The day due shows at the right: &quot;Today&quot; in orange, a day gone by in red, then &quot;Tomorrow&quot;, a weekday within the week, or the date. Click it, or the calendar that shows when the pointer is over a task, to pick another day.</li>
+<li>Right-click a task for: Edit, Mark as Done, Due (today, tomorrow, next Monday, pick a date, no date), Move To another group, and Delete.</li>
+<li>With a task selected: Space ticks it off, Return edits it, Delete removes it.</li>
+<li>Drag a task to put it before another, or onto a group's name to move it there.</li>
+</ul>
+<h2 id="groups" data-translation="分组">Groups</h2>
+<ul>
+<li>The folder with a + at the top of the panel makes a group; type its name and press Return.</li>
+<li>Each group has a color, by its place, for its dot and its circles. Click its name to fold it; the number beside it is how many tasks are left, in orange when some are due or late.</li>
+<li>Right-click a group's name (or click … beside it) to add a task, rename it (or double-click its name), clear its tasks done, or remove it. Removing a group moves its tasks still to do to the inbox.</li>
+<li>Drag a group's name to put it before another; the inbox stays first.</li>
+</ul>
+<h2 id="quick-capture" data-translation="快速记录">Quick capture</h2>
+<p>Cmd+Opt+Shift+T (Ctrl+Alt+Shift+T on Windows and Linux; T for task) opens a small window in the middle of the screen from any app, even with Stemma in the background, with one field: type the task and press Return, and it goes to the inbox, or to the group a <code>#name</code> names, with the day an <code>@day</code> sets. Under the field it shows where the task will go. Esc, or clicking elsewhere, puts it away.</p>
+<p>It is also in File &gt; Quick Capture…. Settings &gt; General &gt; To-do list turns the key off or sets another: click the field and press the keys, with at least one of Cmd/Ctrl, Alt or Shift. If nothing opens, another app may have taken the key.</p>
+</div>
+        <nav class="pager"><a href="24-timer.html"><small>← Previous</small>Timer</a><a href="26-labs.html"><small>Next →</small>Virtual lab</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/25-tasks.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#adding-tasks">Adding tasks</a><a class="level-2" href="#working-through-them">Working through them</a><a class="level-2" href="#groups">Groups</a><a class="level-2" href="#quick-capture">Quick capture</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

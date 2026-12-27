@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scratchpad · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Scratchpad · Opening it / Drafts stay / Clearing / Saving as a document / Plot / Calculator / Structure / Code / Markdown / Drawing board">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/21-scratchpad.html">
+<meta property="og:title" content="Scratchpad · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Scratchpad · Opening it / Drafts stay / Clearing / Saving as a document / Plot / Calculator / Structure / Code / Markdown / Drawing board">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/21-scratchpad.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" aria-current="page"><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　21</div><h1>Scratchpad</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#drafts-stay">Drafts stay</a><a class="level-2" href="#clearing">Clearing</a><a class="level-2" href="#saving-as-a-document">Saving as a document</a><a class="level-2" href="#plot">Plot</a><a class="level-2" href="#calculator">Calculator</a><a class="level-2" href="#structure">Structure</a><a class="level-2" href="#code">Code</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#drawing-board">Drawing board</a></div></details>
+        <div class="prose"><p>The scratchpad is the drafts: tabs of the right sidebar for what you use once and throw away: a quick plot, a sum, a structure, a bit of code to try, a sketch, or a problem copied beside your working. It belongs to no note, and stays when you open another folder. Every window shares the same scratchpad: a sum worked out or a structure drawn in one window is there to go on with in another, and changes show in the other windows as you make them.</p>
+<h2 id="opening-it" data-translation="打开">Opening it</h2>
+<ul>
+<li>Click the right sidebar button at the top right, left of the settings button, press Cmd+Opt+\, or choose View &gt; Toggle Right Sidebar. By default, drafts follow the thin line. Click <strong>…</strong> at the end of the row to find any that did not fit. You can also drag draft tabs to the left sidebar as described in <a href="01-getting-started.html#arranging-the-sidebar-tabs">Arranging the sidebar tabs</a>.</li>
+<li>Each tab has its own key: Ctrl+Opt+1 plot, 2 calculator, 3 structure, 4 code, 5 Markdown, 6 drawing board (Windows and Linux: Ctrl+Alt+Shift+1–6). Pressing the key of the tab in front hides its sidebar.</li>
+<li>Drag the right sidebar's left edge to make it wider; double-click the edge for the usual width. Each tab keeps its own width.</li>
+</ul>
+<h2 id="drafts-stay" data-translation="草稿会一直留着">Drafts stay</h2>
+<ul>
+<li>A draft is kept as you go in Stemma's own data folder: it is still there after you quit, restart, or even after a crash.</li>
+<li>A tab whose draft holds something has a small dot on its icon.</li>
+</ul>
+<h2 id="clearing" data-translation="清空">Clearing</h2>
+<ul>
+<li>The bin right of the draft's name clears the tab in front. It is gray while the draft is empty and red while it holds something.</li>
+<li>It takes two clicks within about a second: the first fills the button red and says &quot;Click again to clear&quot;; without a second click it goes back after a moment, so nothing is lost by accident.</li>
+<li>Only the tab in front is cleared.</li>
+</ul>
+<h2 id="saving-as-a-document" data-translation="另存为文档">Saving as a document</h2>
+<p>The save button, left of the bin, saves the draft as a file of its own, in the open folder unless you pick another place. A file saved in the folder opens in a tab:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>Saved as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plot</td>
+<td>A note with a <code>plot</code> block (<code>.md</code>)</td>
+</tr>
+<tr>
+<td>Calculator</td>
+<td>A note with a display formula for each calculation (<code>.md</code>)</td>
+</tr>
+<tr>
+<td>Structure</td>
+<td>A Ketcher file (<code>.ket</code>), with its lone pairs and arrows</td>
+</tr>
+<tr>
+<td>Code</td>
+<td>A notebook (<code>.ipynb</code>), or for a program a <code>.py</code>, <code>.java</code>, <code>.cpp</code> or <code>.c</code> file</td>
+</tr>
+<tr>
+<td>Markdown</td>
+<td>A note (<code>.md</code>)</td>
+</tr>
+<tr>
+<td>Drawing board</td>
+<td>A drawing (<code>.excalidraw</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The draft stays after it is saved; clear it when you are done.</p>
+<h2 id="plot" data-translation="画图">Plot</h2>
+<p>Write the lines of a plot block, one thing to draw on each line, as in a note (<a href="10-plotting.html">Plotting</a>): the picture follows below them, with its sliders, the points under the pointer, dragging and zooming. &quot;Insert into note&quot; puts it into the note in front as a <code>plot</code> block at the cursor, and <strong>Mathematica</strong> on the picture copies it as Wolfram Language.</p>
+<h2 id="calculator" data-translation="计算器">Calculator</h2>
+<p>A scientific calculator: type a calculation and press Enter; it converts units too (<code>65 mph to m/s</code>, <code>350 °F to °C</code>). A calculation and its result go into the note in front as math from the list, and the variables given values stay with the draft. See <a href="07-formulas.html#the-scientific-calculator">The scientific calculator</a>.</p>
+<h2 id="structure" data-translation="结构式">Structure</h2>
+<p>It is the Ketcher editor, as for a structure file, with ChemDraw's keys and the <a href="18-chemistry.html">lone pair and arrow tools</a>. &quot;Insert into note&quot; puts the structure into the note in front, as a <code>smiles</code> block at the cursor (the structure only, without the electrons drawn over it). In the dark theme this page is dark too; the half-filled circle in its toolbar switches it between light and dark (see <a href="18-chemistry.html#dark-and-light">Chemistry</a>).</p>
+<h2 id="code" data-translation="代码">Code</h2>
+<ul>
+<li><strong>Notebook</strong>: Choose Python, Java (JShell), or an installed C or C++ kernel. Saving the notebook retains the selected standard. The cells share one kernel, used as in <a href="12-notebooks.html">Notebooks</a>; Shift+Enter runs a cell and moves on. The kernel starts in the open folder, so it can read the files there. Clearing the draft restarts the kernel too.</li>
+<li>In a Java program, try <code>System.out.println(42);</code>. Saving as a document adds a main method in <code>StemmaDraft.java</code>, leaving the draft untouched. If you wrote a public class, the suggested file name matches it.</li>
+<li><strong>Program</strong>: a piece of Python, Java, C or C++. Run or Cmd/Ctrl+Enter runs it, and what it prints, and asks for, is in the output panel below. It also runs in the open folder.</li>
+</ul>
+<h2 id="markdown" data-translation="markdown">Markdown</h2>
+<p>A note of its own beside the one you are writing, edited as notes are: math, snippets, callouts, tables and links all work, in the editing mode chosen in the settings.</p>
+<ul>
+<li><strong>Keep a problem in sight</strong>: select it in a note, right-click and choose <strong>Copy to Markdown Draft</strong>. It goes to the end of the draft and the scratchpad opens on it, so the problem stays beside your answer however far down you scroll. Links and pictures in it still lead to the same files.</li>
+<li><strong>Work things out</strong>: <a href="07-formulas.html#work-out-result">Work Out Result</a> (Cmd/Ctrl+Shift+E), <a href="09-symbolic.html">symbolic math</a> and Plot Math act on the draft while it has the focus, with the values given earlier in the draft, so a rough calculation does not clutter the note. Its right-click menu has them too, and <a href="08-checking.html">step checking</a> marks wrong steps as in a note.</li>
+<li>&quot;Insert into note&quot; puts the selection, or the whole draft if nothing is selected, into the note in front at the cursor.</li>
+<li>Links in the draft are read as if it were a note at the top of the open folder.</li>
+</ul>
+<h2 id="drawing-board" data-translation="画板">Drawing board</h2>
+<p>An Excalidraw board, as in a <a href="22-drawing.html">drawing</a>'s tab, for a sketch that needs no file. &quot;Insert into note&quot; saves it as an <code>.excalidraw</code> file in the attachment folder of the note in front and embeds it at the cursor.</p>
+</div>
+        <nav class="pager"><a href="20-shortcuts.html"><small>← Previous</small>Keyboard shortcuts</a><a href="22-drawing.html"><small>Next →</small>Drawing</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/21-scratchpad.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#drafts-stay">Drafts stay</a><a class="level-2" href="#clearing">Clearing</a><a class="level-2" href="#saving-as-a-document">Saving as a document</a><a class="level-2" href="#plot">Plot</a><a class="level-2" href="#calculator">Calculator</a><a class="level-2" href="#structure">Structure</a><a class="level-2" href="#code">Code</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#drawing-board">Drawing board</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

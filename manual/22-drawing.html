@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画板 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 画板 · 画板文件 / 在白板上画 / 在笔记里 / Obsidian 的画板 / 画板上的公式 / 草稿栏里">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/22-drawing.html">
+<meta property="og:title" content="画板 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 画板 · 画板文件 / 在白板上画 / 在笔记里 / Obsidian 的画板 / 画板上的公式 / 草稿栏里">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/22-drawing.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" aria-current="page"><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　22</div><h1>画板</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#画板文件">画板文件</a><a class="level-2" href="#在白板上画">在白板上画</a><a class="level-2" href="#在笔记里">在笔记里</a><a class="level-2" href="#obsidian-的画板">Obsidian 的画板</a><a class="level-2" href="#画板上的公式">画板上的公式</a><a class="level-2" href="#草稿栏里">草稿栏里</a></div></details>
+        <div class="prose"><p>Stemma 内置了 Excalidraw：手绘风格的白板，画受力图、电路草图、思路框图，或者别的画比写快的东西。离线可用（字体也带在应用里），中文、英文都行。</p>
+<h2 id="画板文件" data-translation="drawing-files">画板文件</h2>
+<ul>
+<li>画板是单独的文件 <code>名字.excalidraw</code>，用的是 Excalidraw 自己的格式，excalidraw.com 和别的软件也能打开。</li>
+<li>新建：在文件树里右键选「新建画板」，输入名字；或者在笔记里用菜单「Markdown &gt; 代码块、表格、分割线、画板 &gt; 新建画板…」，它在附件文件夹里新建画板，嵌入到光标处，并在笔记旁边打开。</li>
+<li>在文件树里点画板，它在标签页里打开成白板。每次改动后一会儿就自动存回文件，不用手动保存。</li>
+<li>文件在别处被改了（比如在 Obsidian 或另一个窗口里），只要这个标签页没有还没存的改动，就会显示新版本。</li>
+</ul>
+<h2 id="在白板上画" data-translation="drawing-on-the-board">在白板上画</h2>
+<ul>
+<li>工具图标右下角标着快捷键。把鼠标停在图标上还能看到数字键，例如 A 和 5 都能画箭头。拖动画直线，逐点点击画折线，再按 A 切换箭头类型。按 V 或 1 回到选择，双击空白处可以写字。分屏或草稿栏太窄时，工具会自动换行。</li>
+<li>其他常用快捷键有 R 矩形、D 菱形、O 椭圆、L 直线、P 画笔、T 文字、9 图片和 E 橡皮。</li>
+<li>按住空格拖动，或者按住中键拖动，平移白板；Cmd/Ctrl+滚轮缩放。Cmd/Ctrl+Z 撤销，Cmd/Ctrl+Shift+Z 重做。</li>
+<li>图片可以粘贴或拖到白板上。点画板的 ☰ 菜单可以把画板导出成 PNG 或 SVG 图片、换背景色。书本图标是 Excalidraw 的素材库。</li>
+<li>元素可以带链接。照 Obsidian 的写法链接到笔记，比如 <code>[[牛顿定律]]</code>，点了就在 Stemma 里打开那篇笔记。</li>
+</ul>
+<h2 id="在笔记里" data-translation="in-notes">在笔记里</h2>
+<ul>
+<li><code>![[名字.excalidraw]]</code>（或 <code>![](名字.excalidraw)</code>）在写它的地方把画板显示成图，和图片文件一样。<code>![[名字.excalidraw|400]]</code> 把图限制在 400 像素宽。</li>
+<li>把鼠标移到图上点「编辑」，画板在笔记旁边打开。如果图比窗口大，打开时会自动缩小视图，方便看全图。缩放不改变图形的尺寸。画板一保存，笔记里的图马上跟着变。</li>
+<li>在「设置 &gt; 通用 &gt; 文件和链接」里关闭「拖动文件打开标签页或分屏」后，从文件树把画板拖到笔记正文就能嵌入。</li>
+<li>按住 Cmd/Ctrl 把鼠标移到指向画板的链接上，<a href="05-links.html">悬浮预览</a>显示整张图。</li>
+<li>深色主题下，白板和笔记里的图都用 Excalidraw 的深色配色。把笔记导出成 <a href="15-pdf.html">PDF</a> 时，图用浅色配色印在纸上。</li>
+<li>工具栏的太阳/月亮按钮把这块白板单独切换成浅色（白底）或深色，不用为了白底先把整个应用换成浅色主题。草稿栏的画板也有这个按钮。切换只管这个标签页，换主题后回到默认。想让深色主题下所有画板默认都是浅色，打开「设置 &gt; 外观 &gt; 深色主题下画板用浅色」。</li>
+</ul>
+<h2 id="obsidian-的画板" data-translation="obsidians-drawings">Obsidian 的画板</h2>
+<p>Obsidian 的 Excalidraw 插件画的画板是名为 <code>名字.excalidraw.md</code> 的笔记：画板上的文字写在「Text Elements」下面，画板本身（通常压缩过）存在后面。</p>
+<ul>
+<li>Stemma 把它们当画板打开，不当笔记，保存时也保持同样的格式：前面的属性、写在画板上方的笔记、元素的链接和压缩方式都保留，拿回 Obsidian 照样能开。</li>
+<li>笔记里照 Obsidian 的写法嵌入，不带 <code>.md</code>：<code>![[名字.excalidraw]]</code>。</li>
+<li>插件把画板上的图片存成库里的文件，列在「Embedded Files」下面。Stemma 会显示它们；你往这种画板上放的图片，也存进<a href="05-links.html">附件文件夹</a>并列在那里。指向别的笔记的条目会原样保留，但显示成空位；LaTeX 公式（<code>$$…$$</code>）照下面一节显示。</li>
+</ul>
+<h2 id="画板上的公式" data-translation="formulas-on-a-board">画板上的公式</h2>
+<ul>
+<li>工具栏的 Σ 按钮打开公式框：写 LaTeX（和 <code>$$</code> 与 <code>$$</code> 之间一样，<a href="03-math.html#自己的命令">自己的命令</a>也能用），下面随打随预览，Cmd/Ctrl+Enter 或「添加」把公式放到白板中间。公式是一张图，可以拖动、缩放、旋转。</li>
+<li>选中一个公式再点 Σ，框里是它的 LaTeX，改完点「修改」：公式在原地换掉。预览和画板使用同一张 MathJax 矢量图。遇到语法错误，输入框下会显示原因。修正后再提交，或按 Esc 取消，原图保持不变。</li>
+<li>如果旧公式被压扁或拉长，选中它，点 Σ，保留原文，点「恢复比例」。这会保持高度，按公式原来的宽高比调整宽度。只有未裁切且比例有偏差的公式才显示这个选项。</li>
+<li>公式用 MathJax 排成矢量图，和 Obsidian 的 Excalidraw 插件一样。Obsidian 画板里的公式（Embedded Files 下的 <code>$$…$$</code>）会显示出来；你往 Obsidian 画板上加的公式也照这个写法存，拿回 Obsidian 仍是可改的公式。<code>.excalidraw</code> 画板上的公式存成图片，LaTeX 记在元素里。</li>
+<li>笔记里嵌入的画板、悬浮预览和导出 PDF 都带着公式。深色白板上公式跟着变成浅色。</li>
+</ul>
+<h2 id="草稿栏里" data-translation="in-the-scratchpad">草稿栏里</h2>
+<p>草稿栏的「画板」页签（Ctrl+Opt+6，Windows 和 Linux：Ctrl+Alt+Shift+6）是不用存文件的白板，见<a href="21-scratchpad.html#画板">草稿栏</a>。</p>
+</div>
+        <nav class="pager"><a href="21-scratchpad.html"><small>← 上一章</small>草稿栏</a><a href="23-exercises.html"><small>下一章 →</small>练习和新手引导</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/22-drawing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#画板文件">画板文件</a><a class="level-2" href="#在白板上画">在白板上画</a><a class="level-2" href="#在笔记里">在笔记里</a><a class="level-2" href="#obsidian-的画板">Obsidian 的画板</a><a class="level-2" href="#画板上的公式">画板上的公式</a><a class="level-2" href="#草稿栏里">草稿栏里</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

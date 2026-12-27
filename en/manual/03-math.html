@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Math and snippets · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Math and snippets · Writing math / Snippets / Tab stops / Your own snippets / Numbered equations and references / Definitions in math / Your own comma">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/03-math.html">
+<meta property="og:title" content="Math and snippets · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Math and snippets · Writing math / Snippets / Tab stops / Your own snippets / Numbered equations and references / Definitions in math / Your own comma">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/03-math.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" aria-current="page"><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　03</div><h1>Math and snippets</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#writing-math">Writing math</a><a class="level-2" href="#snippets">Snippets</a><a class="level-2" href="#tab-stops">Tab stops</a><a class="level-2" href="#your-own-snippets">Your own snippets</a><a class="level-2" href="#numbered-equations-and-references">Numbered equations and references</a><a class="level-2" href="#definitions-in-math">Definitions in math</a><a class="level-2" href="#your-own-commands">Your own commands</a><a class="level-2" href="#commutative-diagrams">Commutative diagrams</a><a class="level-2" href="#recognizing-math-in-pictures">Recognizing math in pictures</a></div></details>
+        <div class="prose"><h2 id="writing-math" data-translation="写公式">Writing math</h2>
+<p><code>$...$</code> is inline math and <code>$$...$$</code> is display math on lines of its own, both typeset by KaTeX.</p>
+<ul>
+<li>In <code>The book costs $5. Find $x$.</code>, the price stays as text and <code>$x$</code> is a formula. To make a literal dollar sign unambiguous, write <code>\$5</code>. In a formula, write <code>$25\%$</code> for 25 percent.</li>
+<li>In Live Preview, math shows its source while the cursor is in it and the typeset result when the cursor leaves.</li>
+<li>With the cursor in inline math, a typeset preview floats above it; when editing display math in a callout, the preview is below.</li>
+<li>The source of math is colored by its structure: commands, brackets, sub- and superscripts and numbers each have a color, so unmatched brackets stand out.</li>
+<li>Rainbow brackets: brackets nested inside each other take a color for each level, so each pair of <code>{}</code> in <code>\frac{a}{\sqrt{b^{2}}}</code> has a color of its own. A <code>{</code> or <code>}</code> without its partner is red. With the cursor next to a bracket, it and its partner are outlined.
+<ul>
+<li>Round and square brackets pair with each other, so a half-open interval such as <code>[0, 1)</code> is no mistake; <code>\{ \}</code>, <code>\langle \rangle</code>, <code>\lvert \rvert</code>, <code>\lfloor \rfloor</code> and the like pair by name.</li>
+<li>A bracket with one side only, as in <code>\left\{ … \right.</code>, is not shown red.</li>
+<li>To do without the colors, turn off Rainbow brackets under Settings &gt; Math &gt; Typing math; a brace left alone is still red.</li>
+</ul>
+</li>
+<li>Typing <code>\</code> in math offers LaTeX commands; commands such as <code>\frac</code> come with their braces and Tab stops.
+<ul>
+<li>Each command is shown typeset beside its name, as <code>\omega</code> with ω and <code>\frac</code> with a fraction.</li>
+<li>Your own commands from Settings → Math are in the list too, marked <em>your command</em>.</li>
+<li>Letters in order find a command without typing all of it: <code>\lra</code> finds <code>\leftrightarrow</code>.</li>
+<li>Symbols with subscripts that the note already uses are offered, marked <em>in this note</em>: after <code>v_</code> the list has <code>v_{0}</code> and <code>v_{max}</code>, and after <code>\om</code> it has <code>\omega_{n}</code>.</li>
+</ul>
+</li>
+<li>Display math indented under a list item is shown indented with the item.</li>
+</ul>
+<h2 id="snippets" data-translation="snippet">Snippets</h2>
+<p>Snippets are abbreviations that expand as you type, as in Obsidian's LaTeX Suite plugin. Some common ones:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Type</th>
+<th>Get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Text</td>
+<td><code>mk</code></td>
+<td>Inline math <code>$□$</code>, with the box selected: type to replace it</td>
+</tr>
+<tr>
+<td>Text, on a line of its own</td>
+<td><code>dm</code></td>
+<td>Display math</td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>sr</code> / <code>cb</code></td>
+<td><code>^{2}</code> / <code>^{3}</code></td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>//</code></td>
+<td><code>\frac{}{}</code>; Tab goes from the numerator to the denominator</td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>a/</code></td>
+<td>The <code>a</code> before it as the numerator: <code>\frac{a}{}</code></td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>@a</code>, <code>@b</code>, <code>@t</code></td>
+<td><code>\alpha</code>, <code>\beta</code>, <code>\theta</code></td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>xvec</code>, <code>xhat</code>, <code>xdot</code></td>
+<td><code>\vec{x}</code>, <code>\hat{x}</code>, <code>\dot{x}</code></td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>sq</code></td>
+<td><code>\sqrt{}</code></td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>-&gt;</code>, <code>=&gt;</code>, <code>xx</code>, <code>ooo</code></td>
+<td><code>\to</code>, <code>\implies</code>, <code>\times</code>, <code>\infty</code></td>
+</tr>
+<tr>
+<td>Math</td>
+<td><code>RR</code>, <code>NN</code>, <code>ZZ</code></td>
+<td><code>\mathbb{R}</code> and so on</td>
+</tr>
+<tr>
+<td>Display math</td>
+<td><code>pmat</code>, <code>cases</code>, <code>align</code></td>
+<td>Matrices, cases, aligned equations</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every snippet is in the list under Settings &gt; Math, which you can search.</p>
+<h2 id="tab-stops" data-translation="tab-停靠点">Tab stops</h2>
+<ul>
+<li>Tab: on to the next blank of a snippet, or out of the brackets and the math.</li>
+<li>Shift+Tab: back to the blank before.</li>
+<li>When the next blank is outside some brackets, Tab leaves the brackets one at a time before going there.</li>
+<li>While you write an environment's name after <code>beg</code>, there is a cursor in both <code>\begin{}</code> and <code>\end{}</code>; Tab or Enter then goes into the environment, and moving away with the arrows, End or the mouse leaves one cursor too.</li>
+<li>In matrices and aligned environments (<code>align</code>, <code>cases</code>, <code>array</code> and the like): Tab first leaves the bracket the cursor is in (<code>\left( … \right)</code> too), or goes into an empty <code>{}</code> still ahead in the cell; only when there is neither does it start the next cell with <code>&amp;</code>. Enter for a new row, Shift+Enter out of the environment. <code>gather</code> has no cells, so there Tab leaves brackets and the formula as it does elsewhere.</li>
+<li>With part of the math selected, typing a character such as <code>/</code> or <code>(</code> wraps the selection.</li>
+</ul>
+<h2 id="your-own-snippets" data-translation="自己的-snippet">Your own snippets</h2>
+<p>Under Settings &gt; Math you can:</p>
+<ul>
+<li>write snippets of your own, in LaTeX Suite's format, with regular expressions and replacement functions;</li>
+<li>import them from Obsidian LaTeX Suite's <code>data.json</code>, with its switches (automatic fractions, automatic big brackets and so on);</li>
+<li>turn off Use the snippets that come with Stemma, to use only your own;</li>
+<li>turn off Use math snippets, to expand none.</li>
+</ul>
+<p>While editing your snippets, click Find and Replace above the box (or press Cmd/Ctrl+F inside it) for the same find bar as in notes: match case, whole word, regular expressions, replace one at a time or all at once. Replacements apply once you save. Drag the box's bottom-right corner to make it taller.</p>
+<h2 id="numbered-equations-and-references" data-translation="公式编号和引用">Numbered equations and references</h2>
+<p>Display math is numbered as LaTeX numbers it, with the number at the right of the formula:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Written</th>
+<th>Gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>\label{eq:newton}</code> in a display formula</td>
+<td>A number for the formula, as (1)</td>
+</tr>
+<tr>
+<td>The environments <code>equation</code>, <code>align</code>, <code>gather</code>, <code>alignat</code></td>
+<td>Numbered without <code>\label</code>; <code>align</code> and the like number each row</td>
+</tr>
+<tr>
+<td><code>\notag</code> or <code>\nonumber</code> at the end of a row</td>
+<td>No number for that row</td>
+</tr>
+<tr>
+<td><code>\tag{★}</code></td>
+<td>A text of its own for the number, which takes no number</td>
+</tr>
+<tr>
+<td>Starred environments, as <code>align*</code></td>
+<td>No numbers</td>
+</tr>
+<tr>
+<td><code>\eqref{eq:newton}</code> in the text or in math</td>
+<td>&quot;(1)&quot;</td>
+</tr>
+<tr>
+<td><code>\ref{eq:newton}</code></td>
+<td>&quot;1&quot;</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Formulas are numbered in the order of the note, and numbered again as formulas come and go.</li>
+<li>In Live Preview, a click on a number in the text goes to its formula. A name no formula has shows a red (??); a name two formulas share refers to the first. The <a href="08-checking.html#the-problems-panel">problems panel</a> lists both.</li>
+<li>Pointing at a number in the text, with Cmd (Ctrl on Windows and Linux) held, shows its formula in a small box, with the heading it is under, as a <a href="05-links.html">link's preview</a> does; the Preview links setting decides whether Cmd is needed. A click on the box's title goes to the formula.</li>
+<li>Inside <code>\eqref{}</code> or <code>\ref{}</code>, in the text or in math, the note's labels are suggested in the order of the note, each with the number it will show (a <code>\tag</code> of the formula's own too), and beside the one chosen, the formula and the headings it is under. Typing narrows them: any part of the label (<code>wo</code> finds <code>eq:work</code>), or the number. In the text, <code>\eq</code> suggests <code>\eqref</code> itself, which goes straight on to the labels.</li>
+<li>Settings &gt; Math &gt; Number display math: As in LaTeX (the table above, at first); All, for every display formula (but rows with <code>\notag</code>, starred environments and commutative diagrams); or None, not even <code>align</code>.</li>
+<li><a href="15-pdf.html#exporting-a-note-to-pdf">Exports to PDF</a> have the numbers and references as the editor shows them. <a href="14-latex.html#exporting-a-note-to-latex">Exports to LaTeX</a> keep <code>\label</code>, <code>\eqref</code> and <code>\ref</code>, and put a display formula with a <code>\label</code> in an <code>equation</code> environment, for LaTeX to number.</li>
+</ul>
+<h2 id="definitions-in-math" data-translation="公式里的定义">Definitions in math</h2>
+<p><code>:=</code> means a definition. It shows as ≔, also in exported PDF and LaTeX, and <a href="08-checking.html">Checking working</a> reads it.</p>
+<h2 id="your-own-commands" data-translation="自己的命令">Your own commands</h2>
+<p>Write the commands you use in every course once, under Your Own Math Commands in Settings &gt; Math, as you would in a LaTeX preamble:</p>
+<pre><code>\newcommand{\R}{\mathbb{R}}
+\newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator*{\argmax}{arg\,max}
+</code></pre>
+<p>Then <code>$\abs{z}$</code> and <code>$\Hom(V, W)$</code> typeset in every note. <code>\newcommand</code>, <code>\renewcommand</code>, <code>\providecommand</code>, <code>\def</code> and <code>\DeclareMathOperator</code> (with <code>*</code> for limits below) are read, with up to nine arguments; a line that cannot be read is shown in red under the box. <a href="08-checking.html">Checking working</a>, <a href="09-symbolic.html">Symbolic math</a> and the calculator see what the commands stand for, and <a href="14-latex.html#exporting-a-note-to-latex">an export to LaTeX</a> writes them in its preamble.</p>
+<p>Of <code>\operatorname{…}</code>, Stemma knows Re, Im, Arg, arg, Log, ln, exp and sgn when it works math out; a name it does not know stands for an unknown function, so that the same thing written on both sides of a step still checks.</p>
+<h2 id="commutative-diagrams" data-translation="交换图">Commutative diagrams</h2>
+<p>A <code>```tikzcd</code> block is a commutative diagram, written as for the tikz-cd package and drawn in place:</p>
+<pre><code>```tikzcd
+A \arrow[r, &quot;f&quot;] \arrow[d, &quot;g&quot;'] &amp; B \arrow[d, &quot;h&quot;] \\
+C \arrow[r, &quot;k&quot;'] &amp; D
+```
+</code></pre>
+<p>Cells are split by <code>&amp;</code> and rows by <code>\\</code>. <code>\arrow[r]</code> (or <code>\ar[r]</code>, <code>\rar</code>) points by letters: <code>r</code>, <code>l</code>, <code>u</code>, <code>d</code>, and <code>dr</code> and the like for diagonals. Labels are in quotes; <code>'</code> puts one on the other side, and <code>description</code> on the arrow. Arrows can be <code>hook</code>, <code>two heads</code>, <code>tail</code>, <code>mapsto</code>, <code>dashed</code>, <code>dotted</code>, <code>equal</code>, <code>Rightarrow</code>, <code>bend left</code> or <code>bend right</code> (with <code>=30</code> for an angle), and <code>shift left</code> or <code>shift right</code>; <code>phantom</code> draws no arrow and only its label, as for a pullback corner. <code>row sep</code> and <code>column sep</code> space it out. Clicking the diagram opens its source; while it is edited the drawing shows below, with anything it cannot read listed in red. It is printed and exported to PDF as drawn, and to LaTeX as <code>\begin{tikzcd}</code>.</p>
+<h2 id="recognizing-math-in-pictures" data-translation="识别图片里的公式">Recognizing math in pictures</h2>
+<p>Choose a mode in the recognizer. Switching modes reads the same picture again, so you only need to capture it once.</p>
+<ul>
+<li><strong>Math only</strong> (default) reads one formula as LaTeX. Keep surrounding text outside the box.</li>
+<li><strong>Text and math</strong> reads a paragraph as Markdown. Include the words around the formulas. Check the reading order and the boundaries of inline <code>$…$</code> and display <code>$$…$$</code> math, especially on pages with several columns.</li>
+</ul>
+<p>You can use either mode with any picture source.</p>
+<ul>
+<li>Screenshot: Cmd/Ctrl+Opt/Alt+O (Edit &gt; Recognize Math in a Picture &gt; From a Screenshot…), then draw a box round a formula or paragraph on screen.</li>
+<li>Clipboard: Edit &gt; Recognize Math in a Picture &gt; From the Picture on the Clipboard, or Cmd/Ctrl+V in the recognizer.</li>
+<li>Picture file: &quot;Picture file…&quot; in the recognizer, or drag a picture in from the file tree or the Finder.</li>
+<li>PDF: &quot;Read math&quot; in the toolbar, then drag a box on the page; see <a href="15-pdf.html#reading-pdfs">PDF</a>.</li>
+<li>In the built-in browser, right-click a picture and choose Recognize Math in Image.</li>
+</ul>
+<p>Edit the result and check the preview. Insert (Cmd/Ctrl+Enter) puts it at the cursor in the current note or <code>.tex</code> file. In a note, a single formula goes in as display math on an empty line or inline within a sentence. Text and math goes in as written, with no extra dollar signs. Copy works even without an open note.</p>
+<p>Under Settings &gt; Math &gt; Recognizing math in pictures, click Check to see which models your Python has. You can change Default recognition model and Default recognition mode after installation. Choose Pix2Text to use it for the next reading in either mode. Automatic prefers TexTeller for formulas alone and Pix2Text for text and math.</p>
+<p>Text and math works best on a single column. Install Pix2Text in the same Python to locate formulas and read the surrounding words. Your chosen model reads each formula, and Stemma puts the pieces back in order as Markdown. To use TexTeller or pix2tex for the formulas, install it alongside Pix2Text and select it explicitly. TexTeller alone can still use its own paragraph reader. Stemma also uses Tesseract for English text when the command and English data are available.</p>
+<p>If segmentation fails, Stemma tries padding and paragraph recognition. Automatic may also try another installed model. Check punctuation, short variables and formula boundaries before inserting.</p>
+<p>The math is read by a model on your own computer: pictures are not sent anywhere. The model runs in the Python of Settings &gt; Run, or in one of its own set under Settings &gt; Math &gt; Recognizing math in pictures (such as the Python of a virtual environment), where you also choose the model:</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Install</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TexTeller</td>
+<td><code>pip install texteller</code></td>
+<td>Larger, requires Python 3.10 or newer</td>
+</tr>
+<tr>
+<td>Pix2Text</td>
+<td><code>pip install pix2text</code></td>
+<td>Recommended for text and math</td>
+</tr>
+<tr>
+<td>pix2tex</td>
+<td><code>pip install pix2tex</code></td>
+<td>The original LaTeX-OCR, small</td>
+</tr>
+</tbody>
+</table></div>
+<p>For formulas alone, Automatic uses the first model installed in the order above. With none installed, the recognizer lists the commands to install one, to copy or to run at once in a terminal; they bring PyTorch, which is large. Once installed, the first picture downloads the model's files (a few hundred MB), and after that it works offline. Check tells you which ones that Python has.</p>
+<p>If Pix2Text reports a missing <code>resolve_model_key</code>, check RapidOCR in that Python. For CnOCR 2.3.3 and CnSTD 1.2.8, run <code>python -m pip install rapidocr==3.9.1</code> in the dedicated OCR environment and restart Stemma.</p>
+</div>
+        <nav class="pager"><a href="02-editing.html"><small>← Previous</small>Editing notes</a><a href="04-callouts.html"><small>Next →</small>Callouts</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/03-math.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#writing-math">Writing math</a><a class="level-2" href="#snippets">Snippets</a><a class="level-2" href="#tab-stops">Tab stops</a><a class="level-2" href="#your-own-snippets">Your own snippets</a><a class="level-2" href="#numbered-equations-and-references">Numbered equations and references</a><a class="level-2" href="#definitions-in-math">Definitions in math</a><a class="level-2" href="#your-own-commands">Your own commands</a><a class="level-2" href="#commutative-diagrams">Commutative diagrams</a><a class="level-2" href="#recognizing-math-in-pictures">Recognizing math in pictures</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

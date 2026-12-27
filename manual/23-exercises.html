@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>练习和新手引导 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 练习和新手引导 · 新手引导 / 沙盒里的练习 / 自己写练习">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/23-exercises.html">
+<meta property="og:title" content="练习和新手引导 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 练习和新手引导 · 新手引导 / 沙盒里的练习 / 自己写练习">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/23-exercises.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" aria-current="page"><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　23</div><h1>练习和新手引导</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#新手引导">新手引导</a><a class="level-2" href="#沙盒里的练习">沙盒里的练习</a><a class="level-2" href="#自己写练习">自己写练习</a></div></details>
+        <div class="prose"><p>Stemma 在两个地方教你用它：欢迎页第一次打开时帮你设置好，沙盒里的「练习」会核对你做的事，做对了就变绿。</p>
+<h2 id="新手引导" data-translation="the-welcome-guide">新手引导</h2>
+<p>没打开文件夹时，欢迎页在最近打开的文件夹上面有四步新手引导：</p>
+<ol>
+<li><strong>选好语言和外观</strong>：直接在这里选界面语言和主题，其余的点「全部设置…」。没打开文件夹也能开设置，点「← 返回」回来。</li>
+<li><strong>看看这台电脑装了什么</strong>：和「帮助 &gt; 检查运行环境…」是同一个检查（见<a href="01-getting-started.html#检查运行环境">检查运行环境</a>）。它告诉你是不是都装好了；展开「逐项查看」看每一项和安装方法。「选择 Python 和编译器…」打开「设置 &gt; 运行」，「选择 LaTeX…」打开「设置 &gt; LaTeX」。</li>
+<li><strong>在沙盒里边做边学</strong>：「从学习路线开始」打开沙盒里的学习路线。做过练习以后，这里会显示做了几道。</li>
+<li><strong>打开自己的文件夹</strong>：任何笔记文件夹，Obsidian 库也可以直接打开。</li>
+</ol>
+<p>点「隐藏」后引导就不再显示，原处换成「显示新手引导」，点它找回来。</p>
+<h2 id="沙盒里的练习" data-translation="exercises-in-the-sandbox">沙盒里的练习</h2>
+<p>沙盒的每个文件夹都有一篇「说明」用来读，一篇或多篇「练习」用来做。沙盒最上面的「学习路线」按推荐顺序列出所有练习，每篇后面都显示「已完成题数/当前总题数」。例如，一篇练习有 16 道题，第一次打开前就会显示 0/16。如果你做完了旧版的 12 道题，新版又加了 4 道，学习路线会直接显示 12/16。「24 快捷键」文件夹给<a href="20-shortcuts.html">快捷键</a>里的每一个快捷键都出了一道题，分成几组：学到哪个功能，就把那一组练了。</p>
+<ul>
+<li>每道题是一个框，标题旁写着「待做」。照着做，在题目下面改笔记或者在软件里操作：所有核对都满足时，框变绿，写着「✓ 完成」。</li>
+<li>要按键的题核对的是那个键按过了，题目写了文件名的，还要那个文件在前面。菜单的快捷键也算；题目要的是某个命令时，从菜单或命令面板执行也算。</li>
+<li>悬停预览里也能看到每道题的状态。预览只显示上次核对的结果，不会重新核对答案或记录进度。</li>
+<li>状态栏右边的「练习」显示当前笔记做了几道。点它跳到下一道没做的。</li>
+<li>做过的题 Stemma 会记住。沙盒每次打开都是新的，以前做过的题标成「做过」，再做一遍就变绿。「帮助 &gt; 重置练习进度…」全部忘掉。</li>
+<li>少数题下面折叠着「提示」，点一下展开。</li>
+</ul>
+<h2 id="自己写练习" data-translation="writing-your-own">自己写练习</h2>
+<p>练习就是种类为 <code>exercise</code> 的 callout，标题行上写一个或几个核对，每个放在一个 Obsidian 注释 <code>%%…%%</code> 里。任何笔记里都能用，不只是沙盒：</p>
+<pre><code class="language-markdown">&gt; [!exercise] 把一个词加粗 %%has **重要**%%
+&gt; 把下面这句话里的「重要」加粗。
+
+这句话很重要。
+</code></pre>
+<ul>
+<li>答题的地方是 callout 后面的文字，到下一道练习或下一个一级、二级标题为止。callout 和答案之间要空一行，否则答案会并进 callout。</li>
+<li>实时预览和悬停预览都会隐藏核对。要查看或修改核对，把光标放到题目标题行上。和别的注释一样，阅读视图和导出里都没有。</li>
+<li>正则表达式写在两个斜杠之间 <code>/…/</code>，后面可以加 <code>i</code> 表示不分大小写。</li>
+</ul>
+<p>题干里的公式只作说明。比如题干提到 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>，核对推导和计算时仍会考虑负数。要给出真正的条件，可以在题干里嵌套一个「已知」：</p>
+<pre><code class="language-markdown">&gt; [!exercise] 算出两倍 %%has 6%%
+&gt; 已知 $a$，求 $2a$。
+&gt;
+&gt; &gt; [!given]
+&gt; &gt; $a = 3$
+
+$2a =$
+</code></pre>
+<p>也可以在题干后空一行，单独写 <code>&gt; [!given]</code>。这个「已知」属于答题区，点「设为正数」时条件会写在这里。如果答题区还没有「已知」，Stemma 会新建一个。</p>
+<p>每道练习都有自己的取值范围。要让几道题共用条件，把「已知」写在本节第一道练习之前。题内的「已知」、定义、单位和推导只在本题生效。即使选择「整个文件」，也只会多用其他节的公共条件。要给另一组题设置公共条件，先写一个新的一级或二级标题。</p>
+<p>例如下面两题都能用 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span>。第一题给的 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 只在第一题生效，所以第二题的最后一步仍会标成橙色。</p>
+<pre><code class="language-markdown">## 两道练习
+
+&gt; [!given]
+&gt; $a = 3$
+
+&gt; [!exercise] 化简 %%has ax%%
+&gt; 化简下面的式子。
+&gt;
+&gt; &gt; [!given]
+&gt; &gt; $x &gt; 0$
+
+$a\sqrt{x^2} =$
+
+&gt; [!exercise] 改正最后一步 %%has |x|%%
+&gt; 这次 $x$ 可以是任意实数。
+
+$y = a\sqrt{x^2} = ax$
+</code></pre>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>核对</th>
+<th>满足的条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>has 文字</code></td>
+<td>答案里有这段文字（连续空白算一个空格）</td>
+</tr>
+<tr>
+<td><code>lacks 文字</code></td>
+<td>答案里没有这段文字</td>
+</tr>
+<tr>
+<td><code>re /模式/</code></td>
+<td>答案匹配这个正则表达式</td>
+</tr>
+<tr>
+<td><code>not-re /模式/</code></td>
+<td>答案不匹配</td>
+</tr>
+<tr>
+<td><code>step 等式开头</code></td>
+<td>答题区只写一个行内公式或块公式。保留给定的开头，接着写出新的等价表达式。续写的每一步都要通过核对</td>
+</tr>
+<tr>
+<td><code>note-has 文字</code>、<code>note-re /模式/</code></td>
+<td>同上，但看整篇笔记</td>
+</tr>
+<tr>
+<td><code>key 名字</code>、<code>key 名字 in 文件</code></td>
+<td>Stemma 快捷键表里这个名字的快捷键按过了；写了文件时，按的时候那个文件在前面</td>
+</tr>
+<tr>
+<td><code>did 命令</code>、<code>did 命令 in 文件</code></td>
+<td>菜单里的某个命令执行过，用快捷键、菜单、命令面板或右键菜单都行（<code>run</code> 和 <code>check</code> 点运行按钮也算）</td>
+</tr>
+<tr>
+<td><code>opened 文件</code></td>
+<td>打开过这个名字的文件</td>
+</tr>
+<tr>
+<td><code>event 名字</code></td>
+<td>发生过别的事：选了某个编辑模式（<code>mode:live</code>、<code>mode:source</code>…）、显示过链接预览（<code>link-preview</code>）、在大纲里预览过一节、Notebook 的单元格或 PDF 的一页（<code>outline-preview:note</code>、<code>outline-preview:notebook</code>、<code>outline-preview:pdf</code>）、侧栏某一页显示过（<code>panel:outline</code>…）、在 PDF 里搜过或做过标记（<code>pdf-find</code>、<code>pdf-marks</code>）、导出过 PDF（<code>pdf-exported</code>）、按题分页导出过作业（<code>homework-exported</code>）、在 PDF 工具箱里保存或拆分过 PDF（<code>pdf-tools-saved</code>、<code>pdf-tools-split</code>）、打开过网页（<code>browser-page</code>）、剪藏过网页或选中的一段（<code>web-clip</code>、<code>web-clip-selection</code>）、识别过图片（<code>formula-ocr</code>）、混合识别过文字与公式（<code>formula-ocr-mixed</code>）、插入过识别结果（<code>formula-ocr-insert</code>）、在 PDF 上框选过公式（<code>pdf-pick-formula</code>）</td>
+</tr>
+<tr>
+<td><code>file 路径</code>、<code>file 路径 has 文字</code>、<code>file 路径 re /模式/</code></td>
+<td>这个路径有文件。路径从笔记所在文件夹算起，以 <code>/</code> 开头时从工作区根目录算起（<code>*</code> 代表除 <code>/</code> 以外的任意字符），给了文字时文件里要有它</td>
+</tr>
+<tr>
+<td><code>no-file 路径</code></td>
+<td>这个路径没有文件，比如文件改名以后</td>
+</tr>
+<tr>
+<td><code>setting 键 = 值</code></td>
+<td>某个设置是这个值，按 JSON 写（<code>&quot;dark&quot;</code>、<code>true</code>、<code>16</code>）</td>
+</tr>
+<tr>
+<td><code>setting-has 键 文字</code></td>
+<td>写成文字或列表的设置里包含这段文字</td>
+</tr>
+</tbody>
+</table></div>
+<p>例如，<code>%%step a = (b + c)^2%%</code> 要求公式以 <code>a = (b + c)^2</code> 开头。在后面接上 <code>= b^2 + 2bc + c^2</code> 或 <code>= b^2 + c^2 + 2bc</code> 都能完成练习。Stemma 用<a href="08-checking.html">逐步核对</a>的代入法单独核对这个公式，不引用其他题的已知条件。只重复原式、删去最后一步，或写了无法核对的步骤，都不算完成。<code>step</code> 适合简单的代数运算。要有足够多的可靠代入结果，公式中的单位也要一致。它不支持求和、连乘、积分，也不能核对底数带单位、指数是变量的幂。</p>
+<p><code>has 6</code> 查找文字，所以 <code>16</code> 也能匹配。<code>step</code> 核对每步是否等值，允许不同写法。要给出数值或 <code>x &gt; 0</code> 这样的简单范围，可在题干中嵌套 <code>[!given]</code>，或写在本节或上级章节第一题之前。答题区只留一条公式。Stemma 还会尝试让新分母为零的取值，例如把 <code>x + 1</code> 改成 <code>(x^2 - 1)/(x - 1)</code> 会漏掉 <code>x = 1</code>。抽样仍无法证明所有取值都成立。</p>
+<p>从打开文件夹起，Stemma 就记录按键、命令、打开的文件和事件。不同练习可以共用记录，因此有些题会提前变绿。已知核对的参数或正则写错时，标题旁会提示。未知关键字按普通注释处理，只有这类注释的 callout 不计入练习。</p>
+<p>以下事件可以区分容易混淆的操作。</p>
+<ul>
+<li><code>event run:success primes.c</code> 核对在输出面板运行文件并以退出码 0 结束。<code>event run:with-input stats.cpp</code> 还要求同一次运行送出过非空白输入。这两项都不核对输出的内容。</li>
+<li><code>event run:location error_demo.py</code> 核对点击输出面板里的报错位置，跳到指定文件。</li>
+<li><code>event samples:passed sum_files.py</code> 核对指定文件的<a href="11-running-code.html#用样例核对作业">作业样例</a>在一次「运行全部」中全部通过。</li>
+<li><code>pdf-title-header</code> 核对成功导出的 PDF 页眉里是否用了 <code>{title}</code>。只改设置或把文件名放在页脚都不算。</li>
+<li><code>web-clip</code> 核对是否成功剪藏整篇网页，笔记可以保存在任意剪藏位置。<code>formula-ocr-screenshot</code> 核对截屏是否识别出了内容。</li>
+<li>在 Notebook 里撤销或重做插入单元格时，编辑模式和命令模式都算。</li>
+<li><code>key next-stop</code> 和 <code>key previous-stop</code> 核对占位符之间的跳转。<code>key next-cell</code>、<code>key next-row</code> 和 <code>key leave-environment</code> 核对公式里的换格、换行和跳出环境。正文里按 Tab 或回车不会完成这些练习。</li>
+<li><code>link:here 文件名</code>、<code>link:tab 文件名</code>、<code>link:backlink 文件名</code> 分别表示在当前标签、在新标签跟随双链、从反向链接定位。文件名带扩展名，如 <code>event link:tab 动量.md</code>。</li>
+<li><code>links:preview 文件名</code> 核对从链接面板预览指定文件的操作，例如 <code>event links:preview 动量.md</code>。</li>
+<li><code>tab:preview 文件名</code> 核对从顶部标签栏预览指定文件的操作，例如 <code>event tab:preview 动量.md</code>。</li>
+<li><code>tree:preview 文件名</code> 核对从文件树预览指定文件的操作，例如 <code>event tree:preview 动量.md</code>。</li>
+<li><code>link-preview:note</code>、<code>link-preview:footnote</code>、<code>link-preview:footnote-reference</code>、<code>link-preview:drawing</code> 分别核对笔记、脚注内容、脚注引用处、画板的预览。<code>link:web</code> 核对点击笔记里的网页链接，<code>browser-address</code> 核对在地址栏提交网址或搜索词。</li>
+<li><code>outline:pdf-bookmark</code> 核对点击 PDF 大纲书签，<code>tab:show-in-tree</code> 核对从标签页定位文件。</li>
+<li><code>settings:run</code>、<code>settings:latex</code> 核对进入对应设置页，<code>panel-hidden:functions</code> 核对从页签菜单隐藏函数，<code>panels:reset</code> 和 <code>format-bar:reset</code> 核对恢复侧栏布局和笔记格式栏按钮。</li>
+<li><code>panels:overflow</code> 核对从任一侧栏的 <strong>…</strong> 列表中选中页签。只展开列表或用快捷键切换页签都不计入。</li>
+</ul>
+</div>
+        <nav class="pager"><a href="22-drawing.html"><small>← 上一章</small>画板</a><a href="24-timer.html"><small>下一章 →</small>计时器</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/23-exercises.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#新手引导">新手引导</a><a class="level-2" href="#沙盒里的练习">沙盒里的练习</a><a class="level-2" href="#自己写练习">自己写练习</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

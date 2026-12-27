@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公式与 snippet · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 公式与 snippet · 写公式 / Snippet / Tab 停靠点 / 自己的 snippet / 公式编号和引用 / 公式里的定义 / 自己的命令 / 交换图 / 识别图片里的公式">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/03-math.html">
+<meta property="og:title" content="公式与 snippet · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 公式与 snippet · 写公式 / Snippet / Tab 停靠点 / 自己的 snippet / 公式编号和引用 / 公式里的定义 / 自己的命令 / 交换图 / 识别图片里的公式">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/03-math.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" aria-current="page"><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　03</div><h1>公式与 snippet</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#写公式">写公式</a><a class="level-2" href="#snippet">Snippet</a><a class="level-2" href="#tab-停靠点">Tab 停靠点</a><a class="level-2" href="#自己的-snippet">自己的 snippet</a><a class="level-2" href="#公式编号和引用">公式编号和引用</a><a class="level-2" href="#公式里的定义">公式里的定义</a><a class="level-2" href="#自己的命令">自己的命令</a><a class="level-2" href="#交换图">交换图</a><a class="level-2" href="#识别图片里的公式">识别图片里的公式</a></div></details>
+        <div class="prose"><h2 id="写公式" data-translation="writing-math">写公式</h2>
+<p><code>$...$</code> 是行内公式，<code>$$...$$</code> 是独立成行的块公式，都用 KaTeX 排版。</p>
+<ul>
+<li>写 <code>The book costs $5. Find $x$.</code> 时，价格保留为正文，只有 <code>$x$</code> 排成公式。需要明确写出美元符号时可以写 <code>\$5</code>。公式里的百分数写成 <code>$25\%$</code>。</li>
+<li>实时预览里，光标进入公式时显示源码，离开后显示排版结果。</li>
+<li>光标在行内公式里时，上方浮出排版预览；在 callout 里编辑块公式时，预览在下方。</li>
+<li>公式源码按结构上色：命令、括号、上下标、数字各有颜色，容易看出括号有没有配对。</li>
+<li>彩虹括号：套在一起的括号按层上不同的颜色，<code>\frac{a}{\sqrt{b^{2}}}</code> 里每一层的 <code>{}</code> 颜色都不一样。落单的 <code>{</code> 或 <code>}</code> 标红。光标挨着一个括号时，它和配对的那个一起框出来。
+<ul>
+<li>圆括号和方括号可以互相配对，所以 <code>[0, 1)</code> 这样的半开区间不算错；<code>\{ \}</code>、<code>\langle \rangle</code>、<code>\lvert \rvert</code>、<code>\lfloor \rfloor</code> 等按名字配对。</li>
+<li><code>\left\{ … \right.</code> 这种只有一边的括号不标红。</li>
+<li>不想要颜色，在「设置 &gt; 公式 &gt; 公式输入」里关掉「彩虹括号」；落单的花括号照样标红。</li>
+</ul>
+</li>
+<li>在公式里输入 <code>\</code> 会弹出命令补全，<code>\frac</code> 这类命令自带括号和 Tab 停靠点。
+<ul>
+<li>每个命令旁边显示排版后的样子，比如 <code>\omega</code> 旁边是 ω，<code>\frac</code> 旁边是一个分数。</li>
+<li>设置 → 公式里写的自定义命令也在列表里，标着“自定义命令”。</li>
+<li>按顺序打几个字母就能找到命令，不用打全：<code>\lra</code> 能找到 <code>\leftrightarrow</code>。</li>
+<li>笔记里已经用过的带下标符号也会列出来，标着“本笔记用过”：打 <code>v_</code> 后列表里有 <code>v_{0}</code>、<code>v_{max}</code>，打 <code>\om</code> 后有 <code>\omega_{n}</code>。</li>
+</ul>
+</li>
+<li>列表条目下面缩进的块公式会跟着条目缩进显示。</li>
+</ul>
+<h2 id="snippet" data-translation="snippets">Snippet</h2>
+<p>Snippet 是边打字边展开的缩写，用法和 Obsidian 的 LaTeX Suite 插件一样。常用的几个：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>在哪里打</th>
+<th>输入</th>
+<th>得到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正文</td>
+<td><code>mk</code></td>
+<td>行内公式 <code>$□$</code>，方框被选中，直接打字替换</td>
+</tr>
+<tr>
+<td>正文，单独一行</td>
+<td><code>dm</code></td>
+<td>块公式</td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>sr</code> / <code>cb</code></td>
+<td><code>^{2}</code> / <code>^{3}</code></td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>//</code></td>
+<td><code>\frac{}{}</code>，Tab 从分子跳到分母</td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>a/</code></td>
+<td>把前面的 <code>a</code> 当分子：<code>\frac{a}{}</code></td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>@a</code>、<code>@b</code>、<code>@t</code></td>
+<td><code>\alpha</code>、<code>\beta</code>、<code>\theta</code></td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>xvec</code>、<code>xhat</code>、<code>xdot</code></td>
+<td><code>\vec{x}</code>、<code>\hat{x}</code>、<code>\dot{x}</code></td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>sq</code></td>
+<td><code>\sqrt{}</code></td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>-&gt;</code>、<code>=&gt;</code>、<code>xx</code>、<code>ooo</code></td>
+<td><code>\to</code>、<code>\implies</code>、<code>\times</code>、<code>\infty</code></td>
+</tr>
+<tr>
+<td>公式里</td>
+<td><code>RR</code>、<code>NN</code>、<code>ZZ</code></td>
+<td><code>\mathbb{R}</code> 等</td>
+</tr>
+<tr>
+<td>块公式里</td>
+<td><code>pmat</code>、<code>cases</code>、<code>align</code></td>
+<td>矩阵、分段函数、对齐环境</td>
+</tr>
+</tbody>
+</table></div>
+<p>全部 snippet 在「设置 &gt; 公式」的速查表里，可以搜。</p>
+<h2 id="tab-停靠点" data-translation="tab-stops">Tab 停靠点</h2>
+<ul>
+<li>Tab：跳到 snippet 的下一个空，或者跳出括号和公式。</li>
+<li>Shift+Tab：回到上一个空。</li>
+<li>下一个空在几层括号外面时，Tab 先一层一层跳出括号，再到那个空。</li>
+<li><code>beg</code> 写环境名时 <code>\begin{}</code> 和 <code>\end{}</code> 里各有一个光标；写完按 Tab 或回车进到环境里面，用方向键、End 或鼠标离开时也只留下一个光标。</li>
+<li>矩阵和对齐环境里（<code>align</code>、<code>cases</code>、<code>array</code> 等）：Tab 先跳出光标所在的括号（包括 <code>\left( … \right)</code>），或者跳进这一格里还空着的 <code>{}</code>；没有可跳的才到下一格（插入 <code>&amp;</code>）。回车换行，Shift+回车跳出环境。<code>gather</code> 没有格，Tab 照公式里平常那样跳出括号和公式。</li>
+<li>在公式里选中一段再输入 <code>/</code>、<code>(</code> 这类字符，会把选中部分包起来。</li>
+</ul>
+<h2 id="自己的-snippet" data-translation="your-own-snippets">自己的 snippet</h2>
+<p>「设置 &gt; 公式」里可以：</p>
+<ul>
+<li>写自己的 snippet，格式和 LaTeX Suite 一样，支持正则和替换函数；</li>
+<li>从 Obsidian LaTeX Suite 的 <code>data.json</code> 导入，连它的开关（自动分式、自动放大括号等）一起带过来；</li>
+<li>关掉「同时使用内置 snippet」，只用自己的；</li>
+<li>关掉「启用公式 snippet」，完全不展开。</li>
+</ul>
+<p>编辑 snippet 时，点编辑框上方的「查找和替换」（或在编辑框里按 Cmd/Ctrl+F）打开和笔记里一样的查找栏：可以区分大小写、整词、用正则，逐个替换或全部替换，替换完按保存才生效。拖编辑框右下角可以把它拉高。</p>
+<h2 id="公式编号和引用" data-translation="numbered-equations-and-references">公式编号和引用</h2>
+<p>块公式照 LaTeX 的规矩编号，编号显示在公式右边：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>写法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>块公式里写 <code>\label{eq:newton}</code></td>
+<td>这个公式有了编号，如 (1)</td>
+</tr>
+<tr>
+<td><code>equation</code>、<code>align</code>、<code>gather</code>、<code>alignat</code> 环境</td>
+<td>不用 <code>\label</code> 也编号；<code>align</code> 等每行一个号</td>
+</tr>
+<tr>
+<td>一行末尾写 <code>\notag</code> 或 <code>\nonumber</code></td>
+<td>这一行不编号</td>
+</tr>
+<tr>
+<td><code>\tag{★}</code></td>
+<td>用自己的文字当编号，不占数字</td>
+</tr>
+<tr>
+<td><code>align*</code> 等带星号的环境</td>
+<td>不编号</td>
+</tr>
+<tr>
+<td>正文或公式里写 <code>\eqref{eq:newton}</code></td>
+<td>显示「(1)」</td>
+</tr>
+<tr>
+<td><code>\ref{eq:newton}</code></td>
+<td>显示「1」</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>编号按笔记里块公式的顺序数，增删公式后自动重排。</li>
+<li>实时预览里点正文中的编号会跳到那个公式。没有公式用这个名字时显示红色的 (??)；两个公式用了同一个名字时，引用指向前一个。这两种情况都会在<a href="08-checking.html#问题面板">问题面板</a>里列出。</li>
+<li>按住 Cmd（Windows 和 Linux 上是 Ctrl）把鼠标停在正文的编号上，会弹出小框显示那个公式和它所在的标题，和<a href="05-links.html">链接预览</a>一样；要不要按 Cmd 由设置里的「链接预览」决定。点小框的标题跳到公式。</li>
+<li>在 <code>\eqref{}</code> 或 <code>\ref{}</code> 的花括号里（正文或公式里都行），会按笔记里的顺序列出所有标签，右边是引用后显示的编号（公式自己的 <code>\tag</code> 也照样显示），选中的那条旁边显示公式和它所在的标题。接着打字会筛选：标签的任意一段（打 <code>wo</code> 找到 <code>eq:work</code>），或者编号。在正文里打 <code>\eq</code> 会补全 <code>\eqref</code> 本身，并直接列出标签。</li>
+<li>「设置 &gt; 公式 &gt; 块公式编号」：「照 LaTeX」（默认，见上表）；「全部」给每个块公式编号（<code>\notag</code>、带星号的环境、交换图除外）；「不编号」什么都不编，<code>align</code> 也不编。</li>
+<li><a href="15-pdf.html#把笔记导出为-pdf">导出 PDF</a> 时编号和引用和编辑器里一样。<a href="14-latex.html#把笔记导出为-latex">导出 LaTeX</a> 时保留 <code>\label</code>、<code>\eqref</code> 和 <code>\ref</code>，带 <code>\label</code> 的块公式写成 <code>equation</code> 环境，交给 LaTeX 自己编号。</li>
+</ul>
+<h2 id="公式里的定义" data-translation="definitions-in-math">公式里的定义</h2>
+<p><code>:=</code> 表示定义，显示成 ≔，导出 PDF 和 LaTeX 时也一样。它在<a href="08-checking.html">核对推导</a>里也有用。</p>
+<h2 id="自己的命令" data-translation="your-own-commands">自己的命令</h2>
+<p>每门课都要用的命令，在「设置 &gt; 公式」的「自定义数学命令」里写一次，写法和 LaTeX 导言区一样：</p>
+<pre><code>\newcommand{\R}{\mathbb{R}}
+\newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator*{\argmax}{arg\,max}
+</code></pre>
+<p>之后所有笔记里的 <code>$\abs{z}$</code>、<code>$\Hom(V, W)$</code> 都能正常显示。支持 <code>\newcommand</code>、<code>\renewcommand</code>、<code>\providecommand</code>、<code>\def</code> 和 <code>\DeclareMathOperator</code>（加 <code>*</code> 时上下标写在下面），最多九个参数；读不懂的行会在输入框下面用红字列出。<a href="08-checking.html">核对推导</a>、<a href="09-symbolic.html">符号计算</a>和计算器都按命令代表的内容来算，<a href="14-latex.html#把笔记导出为-latex">导出 LaTeX</a> 时会写进导言区。</p>
+<p><code>\operatorname{…}</code> 里，Stemma 算式子时认识 Re、Im、Arg、arg、Log、ln、exp 和 sgn；不认识的名字当作一个未知函数，所以两边写法相同的步骤照样能核对。</p>
+<h2 id="交换图" data-translation="commutative-diagrams">交换图</h2>
+<p><code>```tikzcd</code> 块是交换图，写法和 tikz-cd 宏包一样，就地画出来：</p>
+<pre><code>```tikzcd
+A \arrow[r, &quot;f&quot;] \arrow[d, &quot;g&quot;'] &amp; B \arrow[d, &quot;h&quot;] \\
+C \arrow[r, &quot;k&quot;'] &amp; D
+```
+</code></pre>
+<p>用 <code>&amp;</code> 分格、<code>\\</code> 分行。<code>\arrow[r]</code>（或 <code>\ar[r]</code>、<code>\rar</code>）用字母指方向：<code>r</code>、<code>l</code>、<code>u</code>、<code>d</code>，斜方向写 <code>dr</code> 这样。标签写在引号里；加 <code>'</code> 放到另一侧，<code>description</code> 放在箭头上。箭头可以是 <code>hook</code>、<code>two heads</code>、<code>tail</code>、<code>mapsto</code>、<code>dashed</code>、<code>dotted</code>、<code>equal</code>、<code>Rightarrow</code>、<code>bend left</code> 或 <code>bend right</code>（<code>=30</code> 指定角度），以及 <code>shift left</code> 或 <code>shift right</code>；<code>phantom</code> 不画箭头只放标签，比如拉回的角标。<code>row sep</code> 和 <code>column sep</code> 调间距。点图打开源码；编辑时图画在下面，看不懂的写法用红字列出。打印和导出 PDF 时照图输出，导出 LaTeX 时写成 <code>\begin{tikzcd}</code>。</p>
+<h2 id="识别图片里的公式" data-translation="recognizing-math-in-pictures">识别图片里的公式</h2>
+<p>在识别窗口里选模式。切换模式会重新识别同一张图，不用重新框选。</p>
+<ul>
+<li><strong>仅公式</strong>（默认）把一个公式识别为 LaTeX。尽量把旁边的文字留在框外。</li>
+<li><strong>文字与公式</strong>把整段识别为 Markdown。可以把正文和公式一起框进去。插入前检查文字顺序、行内公式 <code>$…$</code> 和块公式 <code>$$…$$</code> 的边界。遇到多栏排版，建议每次框一栏。</li>
+</ul>
+<p>以下来源都能用这两种模式。</p>
+<ul>
+<li>截屏：Cmd/Ctrl+Opt/Alt+O（「编辑 &gt; 识别图片中的公式 &gt; 截图识别…」），框住屏幕上的公式或段落。</li>
+<li>剪贴板：「编辑 &gt; 识别图片中的公式 &gt; 识别剪贴板里的图片」，或在识别窗口里按 Cmd/Ctrl+V。</li>
+<li>图片文件：在识别窗口里点「图片文件…」，或把图片从文件树、访达拖进去。</li>
+<li>PDF：工具栏的「框选公式」，在页面上拖一个框，见 <a href="15-pdf.html#阅读-pdf">PDF</a>。</li>
+<li>内置浏览器里右键图片，选「识别图片中的公式」。</li>
+</ul>
+<p>修改识别结果并查看预览。点「插入」（Cmd/Ctrl+Enter）放到当前笔记或 <code>.tex</code> 文件的光标处。在笔记里，「仅公式」在空行插入块公式，在句中插入行内公式。「文字与公式」按框里的内容直接插入，不再给整段加美元符号。没有打开笔记时也可以复制结果。</p>
+<p>在「设置 &gt; 公式 &gt; 识别图片中的公式」里点「检查」，确认当前 Python 里装了哪些模型。安装后随时可以改「默认识别模型」和「默认识别模式」。例如选 Pix2Text，下次识别就会用它，两种模式都生效。选「自动」可让「仅公式」优先用 TexTeller，「文字与公式」优先用 Pix2Text。</p>
+<p>「文字与公式」适合单栏段落。在同一个 Python 里装好 Pix2Text 后，它会定位公式并读取正文，所选模型逐个识别公式，再按原顺序拼成 Markdown。要用 TexTeller 或 pix2tex 读公式，请同时安装该模型并在设置中指定它。只装 TexTeller 也可以用它自带的段落识别。系统能找到带英语数据的 Tesseract 时，还会用它复核英文正文，无需为中文另装 Tesseract。</p>
+<p>分区失败时会尝试补白和段落识别。「自动」还可尝试其他已装模型。插入前请核对标点、短变量和公式边界。</p>
+<p>识别用的是装在自己电脑上的模型，图片不会传到网上。模型跑在「设置 &gt; 运行」的 Python 上，也可以在「设置 &gt; 公式 &gt; 识别图片中的公式」里给它单独指定一个（比如一个虚拟环境的 Python），并选用哪个模型：</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>安装</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TexTeller</td>
+<td><code>pip install texteller</code></td>
+<td>较大，需要 Python 3.10 以上</td>
+</tr>
+<tr>
+<td>Pix2Text</td>
+<td><code>pip install pix2text</code></td>
+<td>推荐用于文字与公式</td>
+</tr>
+<tr>
+<td>pix2tex</td>
+<td><code>pip install pix2tex</code></td>
+<td>原版 LaTeX-OCR，小</td>
+</tr>
+</tbody>
+</table></div>
+<p>「仅公式」选「自动」时按表中顺序使用第一个已安装的模型。一个都没装时，识别窗口会列出安装命令，可以复制，或点「在终端里运行」直接装；它们会带上 PyTorch，比较大。装好后第一次识别要下载模型文件（几百 MB），之后不联网也能用。「检查」按钮告诉你那个 Python 里装了哪些。</p>
+<p>如果 Pix2Text 启动时提示找不到 <code>resolve_model_key</code>，请检查这个 Python 里的 RapidOCR 版本。使用 CnOCR 2.3.3 和 CnSTD 1.2.8 时，可在识别专用的虚拟环境中运行 <code>python -m pip install rapidocr==3.9.1</code>，然后重启 Stemma。</p>
+</div>
+        <nav class="pager"><a href="02-editing.html"><small>← 上一章</small>编辑笔记</a><a href="04-callouts.html"><small>下一章 →</small>Callout</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/03-math.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#写公式">写公式</a><a class="level-2" href="#snippet">Snippet</a><a class="level-2" href="#tab-停靠点">Tab 停靠点</a><a class="level-2" href="#自己的-snippet">自己的 snippet</a><a class="level-2" href="#公式编号和引用">公式编号和引用</a><a class="level-2" href="#公式里的定义">公式里的定义</a><a class="level-2" href="#自己的命令">自己的命令</a><a class="level-2" href="#交换图">交换图</a><a class="level-2" href="#识别图片里的公式">识别图片里的公式</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

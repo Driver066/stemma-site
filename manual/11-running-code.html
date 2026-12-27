@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>运行代码与终端 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 运行代码与终端 · 一键运行 / 给程序输入数据 / 用样例核对作业 / 输入和答案在文件里 / 比对规则 / Java 课程作业 / 笔记里的代码块 / 选择解释器和编译器 / C 和 C++ 的编译与链接 / 格式化代码 / 补全和悬停 / 错误、定义和参数 / 终端 / 相">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/11-running-code.html">
+<meta property="og:title" content="运行代码与终端 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 运行代码与终端 · 一键运行 / 给程序输入数据 / 用样例核对作业 / 输入和答案在文件里 / 比对规则 / Java 课程作业 / 笔记里的代码块 / 选择解释器和编译器 / C 和 C++ 的编译与链接 / 格式化代码 / 补全和悬停 / 错误、定义和参数 / 终端 / 相">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
+<link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">跳到正文</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="主导航">
+<a href="../features.html" >功能</a><a href="../manual/01-getting-started.html" aria-current="page">使用手册</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../en/manual/11-running-code.html" hreflang="en" lang="en"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> English</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
+<button class="toggle" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" aria-current="page"><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">使用手册　 /　11</div><h1>运行代码与终端</h1>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#一键运行">一键运行</a><a class="level-2" href="#给程序输入数据">给程序输入数据</a><a class="level-2" href="#用样例核对作业">用样例核对作业</a><a class="level-3" href="#输入和答案在文件里">输入和答案在文件里</a><a class="level-3" href="#比对规则">比对规则</a><a class="level-2" href="#java-课程作业">Java 课程作业</a><a class="level-2" href="#笔记里的代码块">笔记里的代码块</a><a class="level-2" href="#选择解释器和编译器">选择解释器和编译器</a><a class="level-2" href="#c-和-c-的编译与链接">C 和 C++ 的编译与链接</a><a class="level-2" href="#格式化代码">格式化代码</a><a class="level-2" href="#补全和悬停">补全和悬停</a><a class="level-2" href="#错误定义和参数">错误、定义和参数</a><a class="level-2" href="#终端">终端</a><a class="level-2" href="#相关">相关</a><a class="level-3" href="#c-和-c-交互式终端">C 和 C++ 交互式终端</a></div></details>
+        <div class="prose"><h2 id="一键运行" data-translation="running-with-one-key">一键运行</h2>
+<p>打开 Python、Java、C 或 C++ 文件，点标签栏的运行按钮，或按 Cmd/Ctrl+Enter（也可以 F5）。程序的输出显示在下方的输出面板。</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd/Ctrl+Enter 或 F5</td>
+<td>运行</td>
+</tr>
+<tr>
+<td>Cmd/Ctrl+Shift+Enter 或 F6</td>
+<td>Python、C 和 C++ 检查语法，C 和 C++ 不链接。Java 只编译。均不运行</td>
+</tr>
+<tr>
+<td>Shift+F5</td>
+<td>停止</td>
+</tr>
+<tr>
+<td>Cmd/Ctrl+J</td>
+<td>显示或隐藏输出面板</td>
+</tr>
+</tbody>
+</table></div>
+<p>报错里的文件名和行号可以点，点了跳到那一行。</p>
+<h2 id="给程序输入数据" data-translation="giving-a-program-input">给程序输入数据</h2>
+<ul>
+<li>在输出面板里按 Enter 或点「发送」。用 Shift+Enter 换行，也可以直接粘贴多行，空行会保留。发送时，末尾没有换行就自动补一个。</li>
+<li>程序要读到文件结尾（EOF）才结束时，按 Ctrl+D 或点「结束输入」。框里剩下的文字会原样发出，末尾不补换行。</li>
+<li>编译时也可以先提交输入。等程序启动，排队的输入会按顺序送出。编译失败或停止运行后，下次运行要重新输入。</li>
+</ul>
+<h2 id="用样例核对作业" data-translation="check-an-assignment-with-samples">用样例核对作业</h2>
+<p>打开 Python、C 或 C++ 源文件，点运行按钮旁的「样例」，或打开右侧栏的「样例」页签。按 F5 仍是普通运行，适合边运行边输入。</p>
+<ol>
+<li>为题目给的每组数据添加一个样例，起个容易区分的名字。输入相近时，可以复制样例再改。</li>
+<li>把题目的输入粘贴到标准输入，填好期望的标准输出。程序会收到原文和输入结束信号（EOF），末尾不会自动补换行。</li>
+<li>先点「运行当前」，再点「运行全部」。点开失败的样例，在底部对照期望输出和实际输出，点行列号可跳到第一处差异。标准错误、编译信息与程序的答案分开显示。</li>
+<li>改完代码可以点「重跑失败项」。提交前再运行全部，确认原先通过的样例仍然通过。C 和 C++ 每批只编译一次当前源文件。</li>
+</ol>
+<p>每个源文件最多可以配 50 个样例。关闭工作区前，点「保存样例」把要保留的样例写入源码旁的文件。例如，<code>main.cpp</code> 的样例保存在 <code>main.cpp.samples.json</code>。下次打开该源文件的样例面板会自动读入。发给同学时，把这两个文件一起发出去。</p>
+<h3 id="输入和答案在文件里" data-translation="file-inputs-and-outputs">输入和答案在文件里</h3>
+<p>如果程序从 <code>data.in</code> 读入 <code>3 -2 1</code>，把绝对值之和写到 <code>sum.txt</code>，为这个样例添加内容为 <code>3 -2 1</code> 的预置文件 <code>data.in</code>，再添加期望文件 <code>sum.txt</code>，内容填 <code>6</code>。在沙盒「08 运行代码」里打开 <code>sum_files.py</code>，可以直接试这道题。</p>
+<ul>
+<li>题目只看文件时，关闭「核对标准输出」。打开核对并把期望值留空，表示程序连一个换行也不能打印。</li>
+<li>文件名用相对路径，如 <code>out/sum.txt</code>。用「导入文件」加载已有文件。期望文件可按「文本」或「二进制」核对内容，也可以选「只检查存在」。要核对程序对已有文件的修改，把同一路径同时加到预置文件和期望文件。</li>
+<li>在底部查看新建、修改和删除的文件。缺少指定文件会判错。默认只提示额外的文件变化，开启「有额外文件变化时判错」后，未声明的变化也会判错。</li>
+</ul>
+<p>每个样例都在新的临时文件夹中运行。上次生成的文件不会带进下一次。<strong>只运行可信的代码</strong>，临时工作目录无法限制程序访问电脑上的其他文件。</p>
+<h3 id="比对规则" data-translation="comparison-rules">比对规则</h3>
+<ul>
+<li>文本核对会统一换行符，允许非空答案末尾相差一个换行。空格和其他空行都算在内。</li>
+<li>数值题可在「核对设置」里填「数值绝对误差」。例如，设为 <code>0.001</code> 后，期望 <code>3.14</code>，实际 <code>3.1405</code> 也能通过。</li>
+<li>每例限时默认 5 秒，可设为 0.1 到 60 秒，整组共用这个设置。超时、异常退出和编译失败会单独标明。</li>
+<li>每份输入或文件最多 256 KiB，整组样例文件最多 2 MiB。</li>
+</ul>
+<h2 id="java-课程作业" data-translation="java-coursework">Java 课程作业</h2>
+<p>安装课程指定的 JDK（例如 17、21 或 25）。在「帮助 &gt; 检查运行环境…」中确认已找到 JDK，也可以在「设置 &gt; 运行」填写安装目录，在 Java 菜单中切换版本。附加类路径可以填课程 JAR 或类目录的绝对路径，多个路径在 Windows 用分号分隔，在 macOS 和 Linux 用冒号分隔。</p>
+<p>新建 <code>Main.java</code>，用 Java 菜单插入主程序，公开类名会跟随文件名。按 F5 编译运行，在输出面板输入数据。按 F6 只编译，适合检查没有 main 方法的工具类。多个类都有入口时可以选择要运行的类。按 Shift+F5 停止。也可从 Java 菜单在终端运行或修改命令。</p>
+<p>每次编译都使用独立的临时目录。无包名的作业各放一个文件夹，可以重复使用 <code>Main.java</code>。写了 <code>package lab;</code> 的文件应放在 <code>src/lab/</code>，同一作业的其他包放在 <code>src/</code> 下。程序从当前文件所在目录运行。点击编译错误或异常堆栈里的文件名和行号，可跳到相应源码。</p>
+<p>需要补全、诊断、F12 跳转、参数提示和格式化时，在「设置 &gt; 运行」选择「安装 Java 语言工具」。Stemma 会下载并校验 Eclipse JDT LS，必要时单独安装 Temurin 25 运行时。离线安装可以填写已解压的 JDT LS 目录和 Java 25 或更高版本的目录。课程 JDK 仍决定作业可用的 API。没有语言服务时也能编辑、编译和运行。</p>
+<p>输入 <code>ArrayLis</code> 并选中 <code>ArrayList</code>，可在设置里切换是否自动加入 <code>import java.util.ArrayList;</code>。各份作业按源码目录分开，按 F12 可以跳到当前作业的辅助类。</p>
+<p>选中一条语句、表达式或一个完整的方法，在「Java」菜单里选「在 JShell 中运行当前行或选区」。同一目录、JDK 和类路径会共用一个终端，用「打开 JShell」可以回到这个终端。输入 <code>/reset</code> 清空变量，输入 <code>/exit</code> 退出。多行定义要一起发送。</p>
+<h2 id="笔记里的代码块" data-translation="code-blocks-in-notes">笔记里的代码块</h2>
+<p>笔记里 <code>```python</code>、<code>```java</code>、<code>```c</code>、<code>```cpp</code> 代码块右上角有「单独运行」按钮。光标放在块里按 Cmd/Ctrl+Enter 也能运行。</p>
+<p>补全能找到前面代码块里的定义。Python、C 和 C++ 每次只执行当前块，需要的导入和定义都要放在这一块里。要在几段 Python 之间共享变量，可以用 <a href="12-notebooks.html">Notebook</a>。</p>
+<p>在上方增删文字后，点输出面板的「再运行一次」会用原来那一块的最新代码。找不到原块时，回到笔记，直接点要运行或检查的代码块上的按钮。</p>
+<p>标上 <code>java</code> 后，每个代码块都能有自己的 <code>public class Main</code>，也可只写 <code>System.out.println(6 * 7);</code> 这样的语句。导入会留在自动生成的入口外面。可以引用前面代码块中名字唯一且没有 main 的辅助类。其他程序和先前的语句不会跟着执行。在引用块中也可以点击异常行号跳回原文。</p>
+<h2 id="选择解释器和编译器" data-translation="choosing-python-and-the-compilers">选择解释器和编译器</h2>
+<p>在「设置 &gt; 运行」里选 Python 解释器、C 和 C++ 编译器及编译选项。列表里有 conda、pyenv 环境和文件夹里的虚拟环境（<code>.venv</code>）。点「刷新」重新查找。</p>
+<p>点状态栏的语言名打开当前文件的菜单，可以格式化代码、插入常用代码、查文档。</p>
+<ul>
+<li>在 <strong>Python</strong> 菜单里选「Python 解释器」切换环境。下次用「把选中代码或当前行发到 Python」时，代码会发到所选环境的交互终端。原来的终端还在，切回去可以接着用里面的变量。把鼠标移到 Python 终端标签上，可以查看解释器设置。</li>
+<li>写 <strong>C</strong> 程序时，在空白的 <code>.c</code> 文件里选「C &gt; 插入常用代码 &gt; 程序骨架」，按 F5 就能运行。还有读写整数、数组与指针的例子。「C &gt; C 标准」默认 C17，也可按编译器支持情况选 C99、C11 或 C23。C 程序自动链接数学库。</li>
+<li><strong>C++</strong> 的标准在「C++ &gt; C++ 标准」里单独选。头文件（包括 <code>.h</code>）也用 C++ 菜单。</li>
+</ul>
+<h2 id="c-和-c-的编译与链接" data-translation="compiling-and-linking-c-and-c">C 和 C++ 的编译与链接</h2>
+<p>F5 默认只编译当前源文件。如果 F6 检查通过，F5 却报 <code>undefined reference</code> 或 <code>undefined symbol</code>，请检查实现函数的源文件或库是否参与了链接。</p>
+<p>例如，<code>main.cpp</code> 包含了 <code>score.h</code>，函数实现在同目录的 <code>score.cpp</code> 里。打开 <code>main.cpp</code>，选「C++ &gt; 以命令运行…」，在编译命令里的 <code>main.cpp</code> 后加一个空格和 <code>score.cpp</code>，其余部分保留。确认后，命令在终端里运行。下次用「以命令运行…」可以再用这条命令。</p>
+<p>在 macOS 和 Linux 上，编译器支持时可选「带内存检查运行（Sanitizer）」查找越界访问等问题。Windows 上的「编译并运行调试版本」会加上 <code>-g -O0</code>，默认不开启内存检查。</p>
+<h2 id="格式化代码" data-translation="formatting-code">格式化代码</h2>
+<p>Opt+Shift+F（Windows 和 Linux：Alt+Shift+F），或「编辑 &gt; 格式化代码」、右键「格式化文件」，把代码按统一的风格重新排版：</p>
+<ul>
+<li>Java 使用 Eclipse JDT LS 格式化。</li>
+<li>Python 用 ruff，没装就用 black；C++ 和 C 用 clang-format。都没装时会提示安装（比如 <code>pip install ruff</code>、<code>brew install clang-format</code>）。「设置 &gt; 运行 &gt; Python」的「Python 格式化工具」可以指定只用 ruff 或只用 black。</li>
+<li>工具会读文件所在文件夹的设置：<code>pyproject.toml</code>、<code>ruff.toml</code>、<code>.clang-format</code>。</li>
+<li>笔记里光标在 <code>```python</code>、<code>```java</code>、<code>```cpp</code>、<code>```c</code> 代码块中时，格式化的是这个代码块；callout 或列表里的代码块，<code>&gt;</code> 和缩进会保留。</li>
+<li>格式化是一次普通的编辑，Cmd/Ctrl+Z 撤销。</li>
+<li>想按保存时自动格式化，在「设置 &gt; 通用 &gt; 保存」里打开「按保存时格式化代码」。只有按 Cmd/Ctrl+S 时才格式化，打字后的自动保存不会。</li>
+</ul>
+<h2 id="补全和悬停" data-translation="completion-and-hover">补全和悬停</h2>
+<p>函数文档里的公式会在悬停卡片里排版。用 <code>$...$</code> 写行内公式，<code>$$...$$</code> 写独立公式。Python 文档字符串里有反斜杠时，用原始字符串，例如 <code>r&quot;&quot;&quot;动能 $E_k = \frac{1}{2}mv^2$。&quot;&quot;&quot;</code>。</p>
+<ul>
+<li>Python 用应用自带的 pyright 补全：打 <code>math.sq</code> 提示 <code>sqrt</code>，打 <code>(</code> 后显示参数，鼠标停在名字上显示文档。装了的第三方库（如 numpy）也能补全。</li>
+<li>C/C++ 要装 clangd（Mac 上装 Xcode 命令行工具就有：<code>xcode-select --install</code>；Debian 或 Ubuntu 上运行 <code>sudo apt install clangd</code>）。</li>
+<li>按名字里各个词的开头匹配（<code>ke</code> 找到 <code>kinetic_energy</code>，<code>lsp</code> 找到 <code>linspace</code>），上次在同样几个字母后选过的排最前；列表旁边显示高亮那一项的签名和文档。按 Enter 或 Tab 收下，列表正在刷新时也一样。</li>
+<li>笔记里的代码块、<a href="12-notebooks.html">Notebook</a> 的单元格和草稿栏的代码也由同样的语言服务器读，所以也能补全库里的名字，后面的代码块或单元格认得前面定义的名字。</li>
+<li>选用还没导入的模块或头文件里的名字时，会自动在开头写上 <code>import</code> 或 <code>#include</code>（笔记里写在这个代码块开头）。「设置 &gt; 编辑器 &gt; 选用补全时自动导入」可以关掉。</li>
+<li>没有语言服务器时，补全内置名字、关键字和本文件里的名字。</li>
+<li>「设置 &gt; 编辑器」里可以关掉「输入时提示补全」。</li>
+</ul>
+<h2 id="错误定义和参数" data-translation="errors-definitions-and-parameters">错误、定义和参数</h2>
+<p>在代码文件里，以及笔记、Notebook、草稿栏的代码里：</p>
+<ul>
+<li>语言服务器发现的问题（比如没定义的名字、缺括号）会画波浪线，鼠标停上去看原因。<a href="08-checking.html#问题面板">问题面板</a>里也会列出来。</li>
+<li>鼠标停在函数名上看签名和文档，停在变量上看类型。点定义位置就能跳过去。卡片上有「详情」时，点开看完整声明或更多说明。内容较长时，在卡片里滚动查看。点原处的「收起」回到摘要。C/C++ 的静态分析值可能来自初始化表达式，运行时变量的值可能已经变了。</li>
+<li>F12 或 Cmd+点击名字，跳到它的定义：同一个文件、另一个单元格，或文件夹里的另一个文件。看完按 Cmd+Opt+← <a href="05-links.html#打开链接前进和后退">后退</a>回到原处。</li>
+<li>在调用里打 <code>(</code> 或 <code>,</code> 时显示参数，正在写的那个高亮；Cmd+Shift+Space 可以再次显示。</li>
+</ul>
+<p>把鼠标移进悬停卡片，可以选中文字复制。按 Esc 关闭卡片。定义位置可能稍晚于签名出现。分栏时，空间够用就会把卡片留在当前栏。</p>
+<h2 id="终端" data-translation="terminals">终端</h2>
+<p>Ctrl+` 在下方打开终端，当前目录是打开的文件夹；Ctrl+Shift+` 再开一个。可以开好几个，在终端里用的程序和颜色都和系统终端一样。</p>
+<h2 id="相关" data-translation="see-also">相关</h2>
+<ul>
+<li><code>.ipynb</code> 笔记本：<a href="12-notebooks.html">Notebook</a>。</li>
+<li>函数列表、用法卡片和离线文档：<a href="13-functions-and-docs.html">函数列表与文档</a>。</li>
+</ul>
+<h3 id="c-和-c-交互式终端" data-translation="interactive-c-and-c">C 和 C++ 交互式终端</h3>
+<p>打开 C 或 C++ 文件，在语言菜单中选择「打开交互式终端」。请在同一环境安装 Jupyter Console 和对应内核，见<a href="12-notebooks.html">笔记本</a>。有多个内核时可以选择标准。「在交互式终端运行当前行或选区」可以发送一行代码或整个多行函数，请选到结尾的右花括号。也可以在提示符后直接输入。</p>
+<p>「选择交互式终端内核」可以切换标准。回到已打开的终端时，变量仍在。不同目录、语言、环境和内核使用各自的终端，笔记本另有独立会话。「重启交互式终端」会关闭当前会话并清空变量。发送代码前，请先完成提示符后未输入完的内容。需要从标准输入读取数据的完整程序请用「在终端中运行」。</p>
+</div>
+        <nav class="pager"><a href="10-plotting.html"><small>← 上一章</small>画图</a><a href="12-notebooks.html"><small>下一章 →</small>Notebook</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/11-running-code.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#一键运行">一键运行</a><a class="level-2" href="#给程序输入数据">给程序输入数据</a><a class="level-2" href="#用样例核对作业">用样例核对作业</a><a class="level-3" href="#输入和答案在文件里">输入和答案在文件里</a><a class="level-3" href="#比对规则">比对规则</a><a class="level-2" href="#java-课程作业">Java 课程作业</a><a class="level-2" href="#笔记里的代码块">笔记里的代码块</a><a class="level-2" href="#选择解释器和编译器">选择解释器和编译器</a><a class="level-2" href="#c-和-c-的编译与链接">C 和 C++ 的编译与链接</a><a class="level-2" href="#格式化代码">格式化代码</a><a class="level-2" href="#补全和悬停">补全和悬停</a><a class="level-2" href="#错误定义和参数">错误、定义和参数</a><a class="level-2" href="#终端">终端</a><a class="level-2" href="#相关">相关</a><a class="level-3" href="#c-和-c-交互式终端">C 和 C++ 交互式终端</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

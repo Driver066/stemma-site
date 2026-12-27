@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editing notes · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Editing notes · Editing and reading modes / Title and properties / Dragging blocks / The format bar / Customizing the format bar / The Markdown me">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/02-editing.html">
+<meta property="og:title" content="Editing notes · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Editing notes · Editing and reading modes / Title and properties / Dragging blocks / The format bar / Customizing the format bar / The Markdown me">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/02-editing.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" aria-current="page"><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" ><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　02</div><h1>Editing notes</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#editing-and-reading-modes">Editing and reading modes</a><a class="level-2" href="#title-and-properties">Title and properties</a><a class="level-2" href="#dragging-blocks">Dragging blocks</a><a class="level-2" href="#the-format-bar">The format bar</a><a class="level-3" href="#customizing-the-format-bar">Customizing the format bar</a><a class="level-2" href="#the-markdown-menu">The Markdown menu</a><a class="level-2" href="#the-context-menu">The context menu</a><a class="level-2" href="#text-color">Text color</a><a class="level-2" href="#centering">Centering</a><a class="level-2" href="#pasting-a-web-address-makes-a-link">Pasting a web address makes a link</a><a class="level-2" href="#brackets-and-quotes">Brackets and quotes</a><a class="level-2" href="#several-cursors-and-column-selection">Several cursors and column selection</a><a class="level-2" href="#tables">Tables</a><a class="level-3" href="#selecting-cells-and-aligning-columns">Selecting cells and aligning columns</a><a class="level-3" href="#fill-sort-and-summarize">Fill, sort and summarize</a><a class="level-3" href="#analyze-readings-and-use-flash-fill">Analyze readings and use Flash fill</a><a class="level-2" href="#find-and-replace">Find and replace</a><a class="level-2" href="#spaces-between-chinese-and-english">Spaces between Chinese and English</a><a class="level-2" href="#heading-path">Heading path</a><a class="level-2" href="#focus-mode">Focus mode</a><a class="level-2" href="#saving">Saving</a><a class="level-3" href="#recovering-after-a-crash">Recovering after a crash</a><a class="level-2" href="#dictionary-and-synonyms">Dictionary and synonyms</a><a class="level-2" href="#reading-aloud-to-proofread">Reading aloud to proofread</a><a class="level-2" href="#word-count">Word count</a><a class="level-3" href="#word-goals">Word goals</a></div></details>
+        <div class="prose"><p>Notes are <code>.md</code> files, written as in Obsidian.</p>
+<h2 id="editing-and-reading-modes" data-translation="编辑和阅读模式">Editing and reading modes</h2>
+<p>The mode button at the top right of a note's tab bar switches that tab to another mode for now; which mode notes open in is chosen under Settings &gt; Editor.</p>
+<ol>
+<li><strong>Live Preview</strong>: formatted as you type; markers such as <code>**</code> and <code>#</code> hide when the cursor is elsewhere, math and tables show typeset, and tables are edited right in their cells.</li>
+<li><strong>Live Preview with Markers</strong>: formatted, with the markers always visible.</li>
+<li><strong>Source with Highlighting</strong>: the raw text with syntax colors.</li>
+<li><strong>Plain Source</strong>: the raw text with no styling.</li>
+</ol>
+<p>For reading, choose one of the three modes with a lock on the mode button.</p>
+<ul>
+<li><strong>Reading View</strong> uses the same layout as Live Preview. Selecting text keeps markers hidden and formulas and tables typeset. Click anywhere on a foldable callout's title line to open or close it. You can try a plot's sliders without saving the new values.</li>
+<li><strong>Read-Only Source with Highlighting</strong> shows the Markdown exactly as written, with syntax colors.</li>
+<li><strong>Read-Only Plain Source</strong> shows the same text without syntax colors.</li>
+</ul>
+<p>You can search, select and copy in all three. The title, task boxes and table cells stay read-only. The lock applies to this tab. Edits made in another view still appear here. To write again, choose an editing mode.</p>
+<p>Click a link to follow it in Live Preview or Reading View. In other modes hold Cmd/Ctrl and click.</p>
+<p>To show a literal backtick or asterisk in prose, put a backslash before it. For example, type <code>Ctrl+Shift+\`</code> so the shortcut’s backtick won’t pair with the one before a command. Live Preview shows the backslash when the cursor is next to the symbol and hides it when you move away. Backslashes in inline code and code blocks stay visible.</p>
+<h2 id="title-and-properties" data-translation="标题和属性">Title and properties</h2>
+<ul>
+<li>The big title above a note is its file name. Click into it and change it, and the file is renamed when you press Enter. To hide it, turn off Show the title above a note under Settings &gt; Editor.</li>
+<li>What is between the <code>---</code> lines at the start of a file is its properties (YAML), shown as a table in Live Preview.</li>
+</ul>
+<h2 id="dragging-blocks" data-translation="拖动移动块">Dragging blocks</h2>
+<p>In both live modes, point at a part of a note: a handle of six dots shows to its left. Drag it up or down; a blue line shows where it will go, and letting go moves it there.</p>
+<ul>
+<li>These move as one block: paragraphs, headings, whole lists, quotes and callouts, code blocks, display math and tables. A blank line is kept before and after them.</li>
+<li>An item of a list moves with the items indented under it, to a place between the items of any list, and takes the indentation of its new place. Where more than one depth is possible at one height (the end of a sublist and the next item of the list around it), where the pointer is from left to right picks the depth, and the blue line starts there.</li>
+<li>Numbered lists are numbered again from the number they started with, both the one an item left and the one it joined.</li>
+<li>Escape stops a drag. A move is one step to undo (Cmd/Ctrl+Z).</li>
+</ul>
+<h2 id="the-format-bar" data-translation="格式辅助栏">The format bar</h2>
+<p>The narrow bar to the right of a note has buttons for formatting, math, Greek letters, symbols and matrices. Select text and press Bold to make it bold; with the cursor in math, a Greek letter or a matrix goes into the math. <code>.tex</code> files have a set of buttons of their own. Turn off Show the format bar under Settings &gt; Editor if you do not want it.</p>
+<ul>
+<li>Select text and click Underline, or choose Text Superscript, Text Subscript, Small Text or Keyboard Key in More Formatting. Repeat to undo the style. With no selection, type between the tags and press Tab to leave them.</li>
+<li>For H₂O, select the 2 and choose More Formatting &gt; Text Subscript. In a formula use Common Math &gt; Subscript.</li>
+<li>Insert offers tables, code blocks, dividers, line breaks, footnotes, inline footnotes, block IDs and drawings. Lists offers bulleted, numbered and task lists.</li>
+<li>Choose Background Color from the context menu or Markdown &gt; Format, or add it to the bar in settings. Text and background colors can be changed or removed independently. More Formatting &gt; Clear Formatting removes both colors and text styles.</li>
+</ul>
+<h3 id="customizing-the-format-bar" data-translation="自定义格式栏">Customizing the format bar</h3>
+<p>Settings &gt; Editor &gt; Format bar &gt; Format bar buttons sets which buttons the bar has and in which order, one set for notes and one for LaTeX (switch at the top):</p>
+<ul>
+<li>To reorder, drag a row, or use the arrows at its right.</li>
+<li>To take a button off, press the × of its row, or right-click the button on the bar and choose Remove from the Format Bar.</li>
+<li>In Available buttons, choose a category or search for a name or syntax such as <code>&lt;sub&gt;</code> or <code>\alpha</code>. Click + to append a menu or an individual command. The choices include custom callouts, background colors and New Drawing.</li>
+<li>Add a divider line puts a line at the end; drag it where you want it.</li>
+<li>Restore the default buttons brings the bar back as it came. Right-click the bar and choose Customize the Format Bar… to come here.</li>
+</ul>
+<h2 id="the-markdown-menu" data-translation="markdown-菜单">The Markdown menu</h2>
+<p>While a note is in front, the menu bar has a Markdown menu (clicking Markdown in the status bar opens it too): heading levels, lists, quotes, callouts, code blocks, tables, math and the editing modes.</p>
+<h2 id="the-context-menu" data-translation="右键菜单">The context menu</h2>
+<ul>
+<li>Right-click a wiki link to copy it, open it beside the note or find its file in the sidebar. Right-click a local picture in a note to copy it, recognize math or open it in a new tab.</li>
+<li>Right-click math to copy LaTeX or an image, or send it to the calculator or plot draft. Check the calculator input before running it. Complex LaTeX may need editing. For chemistry, choose a molar mass to copy it or balance an unbalanced equation when a solution is available.</li>
+<li>Check a code block or send it to the code draft. Code in the same language goes after the existing code. Right-click the margin or open View to toggle focus mode and typewriter scrolling.</li>
+<li>Right-click a formula in the sidebar to calculate or plot it, a constant to copy its value with or without units, a variable to copy its definition or send it to the calculator, or a function to copy its signature, see its documentation or insert a call. Right-click a problem to jump to it, copy the message or ignore a grammar rule where available. Right-click a draft tab to save or clear it.</li>
+<li>Right-click a search result or an entry in the links panel to open it in a new tab, open it beside the current note or find its file in the sidebar.</li>
+</ul>
+<p>Right-click in the editor and the menu offers what fits the place you clicked: first what belongs to the spot (a link, math, a code block, a table, a name in code), then formatting, then Cut, Copy and Paste. A right-click outside the selection first moves the cursor there; a right-click inside the selection keeps it.</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Right-click on</th>
+<th>Adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Selected text</td>
+<td>Bold (Cmd/Ctrl+B), Italic (Cmd/Ctrl+I), Underline, More Formatting, Text Color, Background Color, Strikethrough, Highlight, Inline Code, Inline Math, Comment, Clear Formatting; Remove Bold when it is bold already</td>
+</tr>
+<tr>
+<td>A line of text</td>
+<td>Paragraph turns it into a heading, list, task or quote; Insert adds links, footnotes, tables, callouts, a divider, code and math blocks, templates</td>
+</tr>
+<tr>
+<td>Math</td>
+<td>Work Out Result, Significant Figures in This Note, Symbolic Math, Plot Math</td>
+</tr>
+<tr>
+<td>A table cell</td>
+<td>Table: insert, delete and move rows and columns, align them</td>
+</tr>
+<tr>
+<td>A code block</td>
+<td>Run Code Block; on a name, Look Up</td>
+</tr>
+<tr>
+<td>A wiki link</td>
+<td>Open Link</td>
+</tr>
+<tr>
+<td>An English word or English selected</td>
+<td>Look Up “…” and Synonyms of “…”; Read Aloud From Here, or Read Selection Aloud with a selection (see <a href="02-editing.html#dictionary-and-synonyms">Dictionary and synonyms</a> and <a href="02-editing.html#reading-aloud-to-proofread">Reading aloud to proofread</a>)</td>
+</tr>
+<tr>
+<td>An English word marked for spelling or grammar</td>
+<td>Its suggestions first, then Add &quot;…&quot; to Dictionary or Turn Off Suggestions Like This (see <a href="08-checking.html#english-spelling-and-grammar">English spelling and grammar</a>)</td>
+</tr>
+<tr>
+<td>The space beside the text</td>
+<td>Switch between Readable Line Length and the other width, change the editing mode, line numbers, the format bar</td>
+</tr>
+</tbody>
+</table></div>
+<p>At full width there is no space beside the text; the same choices are under View at the bottom of the text's menu.</p>
+<p>In Python, Java, C and C++ files, right-click to look up a name, run the file, toggle comments or format the file. Python also has Run Line in Python and Run Selection in Python. Look Up resolves Python aliases such as <code>np</code> to the module name <code>numpy</code>. In Java, send the line or selection to JShell. C and C++ have Switch Header/Source. In LaTeX files the menu has texdoc, Build PDF, Show Line in PDF, text formatting and Toggle Comment.</p>
+<h2 id="text-color" data-translation="文字颜色">Text color</h2>
+<p>Select text and pick a color with the Text Color button of the format bar, Text Color in the context menu, or Markdown &gt; Format &gt; Text Color: red, orange, yellow, green, blue, purple, pink or gray. The note holds <code>&lt;span style=&quot;color: var(--color-red)&quot;&gt;text&lt;/span&gt;</code>.</p>
+<ul>
+<li>The colors are variables with a shade for the light look and one for the dark, so they read well on both; exports to PDF and LaTeX take the light shades. Obsidian's themes use the same names.</li>
+<li>To take a color away, put the cursor in the colored text (nothing selected), or select the part to clear, and choose Remove Text Color in the context menu. It shows only where there is a color to remove; Remove Color in the Text Color submenu, the format bar and the Markdown menu does the same. With only part of a colored stretch selected, only that part loses its color and the rest keeps it.</li>
+<li>Clear Formatting takes away the colors of the selected text too.</li>
+<li>Picking the color text already has takes the color away as well; another color replaces it.</li>
+<li>With the cursor in colored text and nothing selected, the whole colored stretch changes.</li>
+</ul>
+<h2 id="centering" data-translation="居中">Centering</h2>
+<p>Markdown cannot center by itself. As on GitHub, Stemma centers what is between <code>&lt;div align=&quot;center&quot;&gt;</code> and <code>&lt;/div&gt;</code> on lines of their own, with Markdown as usual inside, such as pictures, math and bold:</p>
+<pre><code>&lt;div align=&quot;center&quot;&gt;
+
+![[picture.png]]
+
+&lt;/div&gt;
+</code></pre>
+<ul>
+<li>Cmd/Ctrl+Shift+C, Paragraph &gt; Center in the context menu, or Paragraph and Heading &gt; Center on the format bar puts the two tags around the paragraph the cursor is in, or the selected paragraphs; again takes them away. It works in quotes and callouts too.</li>
+<li>In live preview, a tag shows as a small &quot;Centered&quot; or &quot;End of centered&quot; while the cursor is not on its line.</li>
+<li>It is centered in an exported PDF as well, and exported to LaTeX as a <code>center</code> environment. <code>&lt;p align=&quot;center&quot;&gt;</code>, <code>&lt;div style=&quot;text-align: center&quot;&gt;</code> and <code>&lt;center&gt;</code> are read too.</li>
+</ul>
+<h2 id="pasting-a-web-address-makes-a-link" data-translation="粘贴网址变成链接">Pasting a web address makes a link</h2>
+<p>Select text in a note and paste a web address (starting with <code>https://</code>, <code>http://</code> or <code>mailto:</code>): the text becomes the link <code>[text](address)</code>. With nothing selected, over an address, or in code and math, it is pasted as it is.</p>
+<h2 id="brackets-and-quotes" data-translation="括号和引号">Brackets and quotes</h2>
+<p>Typing <code>(</code>, <code>[</code> or <code>{</code> in a note adds the closing bracket. Quotes are different:</p>
+<ul>
+<li>In text, <code>'</code> and <code>&quot;</code> come alone by default, since a <code>'</code> in prose is mostly an apostrophe, as in don't. To have the closing quote added, turn on Close quotes in text under Settings &gt; Editor; even then, a quote right after a formula, as in <code>$U$'s</code>, comes alone.</li>
+<li>In math they always come alone: <code>'</code> is a prime, so <code>f''</code> types as it reads. LaTeX files never close quotes either.</li>
+<li>Code blocks and inline code close quotes as code does.</li>
+</ul>
+<h2 id="several-cursors-and-column-selection" data-translation="多光标和列选择">Several cursors and column selection</h2>
+<ul>
+<li>Hold Opt (Alt on Windows and Linux) and drag: this selects a rectangle, a cursor or a selection on each line. It suits editing one column of a matrix or of <code>align</code>, or typing at the start of several lines at once. The crosshair (+) means you can drag to select a column. Holding Opt alone or with Cmd doesn’t add a cursor.</li>
+<li>Cmd+Opt+Up / Cmd+Opt+Down (Ctrl+Alt+Up and Down on Windows and Linux) adds a cursor at the same place on the line above or below.</li>
+<li>Cmd+D selects the next occurrence of the selected text, and again for the one after.</li>
+<li>With several cursors, the status bar shows how many; Esc goes back to one.</li>
+</ul>
+<h2 id="tables" data-translation="表格">Tables</h2>
+<p>Tables show as a grid in Live Preview, and you edit them right in their cells, as in Obsidian: click a cell and it becomes a small editor, while the other cells stay typeset.</p>
+<ul>
+<li>To start a table, type a header such as <code>| Quantity | Unit |</code> and press Enter at the end. Stemma adds the separator and an empty row, with the cursor in the first data cell. In a quote or callout, both new lines keep the <code>&gt;</code> prefix.</li>
+<li>Math, links and bold in the cell show as they do in the note, with their source while the cursor is in them; snippets, completion, the format bar, the formula library and the right-click menu all work in a cell.</li>
+<li>What you type goes into the note at once, and Cmd+Z undoes it as in the note.</li>
+<li>Tab moves to the next cell (selecting its text) and lines up the columns; Shift+Tab goes back a cell. Tab in the last cell adds a row.</li>
+<li>Enter moves to the cell below, and in the last row adds a row; Shift+Enter breaks the line within the cell (written <code>&lt;br&gt;</code>).</li>
+<li>The arrow keys move to the next cell at either end of a cell's text, and Up and Down to the cell above or below; going up from the first row or down from the last leaves the table. Esc leaves it too, for the line below.</li>
+<li>When one empty quoted line separates two tables in a quote or callout, arrows at the edge enter the adjacent table. Press Esc in the upper table to type between them.</li>
+<li>On the line above a table, press ↓ anywhere or → at the end of the line to enter the top-left cell.</li>
+<li>On the line below, press ↑ to enter the first cell of the last row. Press ← at the start of the line to enter the bottom-right cell.</li>
+<li>A <code>|</code> typed in a cell is written <code>\|</code>, so that it does not split the cell; a <code>|</code> in math stays as it is. Plain text lines pasted into one cell are joined with spaces.</li>
+<li>To see a table's source, switch to Source mode (the editing mode button in the status bar). When the cursor gets into a table some other way, as from a search, its source shows too.</li>
+<li>Markdown &gt; Table adds, deletes and moves rows and columns, and aligns them, also from inside a cell.</li>
+<li>The bar in <code>$|x|$</code> and in <code>[[note|alias]]</code> inside a table does not split the cell.</li>
+<li>Turn off Line up tables under Settings &gt; Editor if you do not want the columns lined up.</li>
+</ul>
+<h3 id="selecting-cells-and-aligning-columns" data-translation="多选与列对齐">Selecting cells and aligning columns</h3>
+<ul>
+<li>Drag across cells or Shift-click the opposite corner. Cmd-click (Ctrl-click on Windows and Linux) adds separate cells. Click a handle above or to the left for a column or row. Extend a range with Shift and the arrows. Esc edits the starting cell, then leaves the table.</li>
+<li>The toolbar names the columns that alignment affects, including headers and cells outside the selection. Reset removes the colons in the separator. Format Table Source only lines up spaces.</li>
+<li>B, I and H toggle bold, italic and highlighting. Delete clears contents without dropping rows or columns. Cmd+Z undoes the whole edit.</li>
+<li>Copy, cut and paste keep the grid shape when moving data to or from Excel. A single value fills the selection. Pasting several cells overwrites from the top left of one rectangle, adding rows and columns if needed. Stemma asks before replacing data outside your selection. Right-click to transpose on paste or copy as a Markdown table.</li>
+<li>To copy part of a column, drag over the cells, copy, then click the first destination cell and paste. An empty cell at the end clears the corresponding destination.</li>
+</ul>
+<h3 id="fill-sort-and-summarize" data-translation="填充排序与统计">Fill, sort and summarize</h3>
+<ul>
+<li>Click + at the right or bottom to add a column or row. Drag a handle to move a column or body row. Select a column and click ↑ or ↓ to sort whole rows, keeping the heading fixed and blanks last.</li>
+<li>Drag the blue square at the bottom right of a cell down or right to copy. Select two or more numbers, labels or dates with a constant step to continue the pattern. Uneven steps repeat the selected block. Alt-drag always copies. Fill down continues to the bottom.</li>
+<li>Select multiple cells in one data row to see a single summary for that row. Other selections are summarized by column, excluding the header. The summary counts filled, empty and distinct values. Numeric selections also show sum, mean, minimum and maximum. Click a result to copy it. Summaries are temporary.</li>
+</ul>
+<h3 id="analyze-readings-and-use-flash-fill" data-translation="实验数据分析与快速填充">Analyze readings and use Flash fill</h3>
+<ul>
+<li>Select one column or part of it and click Analyze. The plot follows nonblank readings in row order. The dashed line is the mean. Click a result to copy it. Put a unit in the header, as in Period (s), or after a reading, as in 2520 ms. Summaries and sorting use the header unit or the first reading’s unit. Unknown or incompatible units prevent numeric analysis, as do bare numbers mixed with units without a header unit.</li>
+<li>Click the handle on the left of a row or select several cells across one data row, then click Analyze row. The plot follows the column letters from left to right, skipping blanks. Text in the first column serves as a row label. A selected number in that column counts as a reading. Bare numbers use the units in their column headings first, then the unit in the row label, such as Period (s). Incompatible units give counts only.</li>
+<li>The panel gives the median, sample variance and sample standard deviation. For independent repeated measurements, the type A standard uncertainty of the mean is <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0503em;vertical-align:-0.25em;"></span><span class="mord mathnormal">s</span><span class="mord">/</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span></span></span></span>, with <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> in the denominator of the sample variance. Variance, deviation and uncertainty require two or more readings.</li>
+<li>Conditional formatting previews maxima, minima, above-mean values or duplicates. Highlight matches writes static <code>==…==</code> marks to the matching cells. Charts, rules and calculations stay out of the file.</li>
+<li>Flash fill splits measurements into their original values and units, preserving precision. To extract numbers or delimited fields, enter an example in the column immediately to the right, select that target column and click Analyze. Check the preview before applying. Existing values are preserved.</li>
+</ul>
+<h2 id="find-and-replace" data-translation="查找和替换">Find and replace</h2>
+<p>Cmd/Ctrl+F finds in the file in front. The find bar can match case, whole words or a regular expression, and replace. To search many files, see <a href="16-organizing.html#search">Organizing notes</a>; to replace in many files, see <a href="16-organizing.html#replace-in-files">Replace in files</a>.</p>
+<h2 id="spaces-between-chinese-and-english" data-translation="中英文之间加空格">Spaces between Chinese and English</h2>
+<p>Edit &gt; Add Spaces Between Chinese and English (also in the Markdown menu) puts a space between Chinese and Latin letters or digits: 用Python算3次 becomes 用 Python 算 3 次.</p>
+<ul>
+<li>With text selected, only the selection changes; otherwise the whole note does. Right-clicking selected text offers it too, when the selection lacks such spaces.</li>
+<li>Words such as <code>100%</code>, <code>C++</code> and <code>C#</code> stay whole, and the space comes after them.</li>
+<li>Marks of bold, italic, highlight and strikethrough are stepped over, and the space goes outside them: 这是<strong>bold</strong>文字 becomes 这是 <strong>bold</strong> 文字.</li>
+<li>Code, math (<code>$...$</code>, <code>$$...$$</code>), link addresses, wikilinks, tags, HTML tags, comments and the properties at the top (front matter) are left as they are.</li>
+<li>One Cmd/Ctrl+Z takes all of it back.</li>
+<li>To have it done each time you save, turn on Space Chinese and English when pressing Save in Settings &gt; General &gt; Saving. Only pressing Cmd/Ctrl+S does it; the saving that follows typing never changes your words.</li>
+</ul>
+<h2 id="heading-path" data-translation="标题路径">Heading path</h2>
+<p>Once a note or LaTeX file is scrolled, a strip at the top of the editor shows the headings the top line is under, such as Chapter 2 › Forces › Friction, with their math typeset. Click a heading to go to it. Near a heading, while it is still in sight, the strip does not show. To do without it, turn off Show the heading path while scrolling in Settings &gt; Editor.</p>
+<h2 id="focus-mode" data-translation="专注模式">Focus mode</h2>
+<p>For long writing, focus mode leaves the part you are writing as it is and dims the rest of the file, so that the eye stays on it.</p>
+<ul>
+<li>Turn it on and off with View &gt; Focus Mode, or Cmd+Opt+F. While it is on, the status bar says so, as in Focus: Block.</li>
+<li>It has three units. Cmd+Opt+Shift+F goes from one to the next (and turns focus mode on first if it is off), as does clicking the status bar; View &gt; Focus On picks one directly:
+<ul>
+<li><strong>Line</strong>: only the line of the cursor.</li>
+<li><strong>Block</strong> (the default): a paragraph, a heading, a block of math (<code>$$ … $$</code>), a code block, a table, a whole callout or quote; in a list, the item at the cursor with the items indented under it.</li>
+<li><strong>Section</strong>: everything under the cursor's heading, with the smaller headings below it; the text before the first heading is a section of its own.</li>
+</ul>
+</li>
+<li>In a LaTeX file a block is a paragraph (between blank lines), grown to hold the whole of any environment it starts or ends, such as <code>\begin{equation}</code>; sections follow <code>\section</code>, <code>\subsection</code> and the like.</li>
+<li>In a Python, Java, C or C++ file a block is the function or class the cursor is in (the innermost, with its decorators or <code>template</code> line), and a section the outermost class or function. Outside any, a block is the lines without a blank line between them, and a section the code between the definitions before and after it.</li>
+<li><strong>Typewriter scrolling</strong>: turned on in View &gt; Typewriter Scrolling or in the settings, it keeps the line you are typing on in the middle of the editor in focus mode. Clicking somewhere does not make the text jump.</li>
+<li>All three are in Settings &gt; Editor &gt; Focus mode, and every window and tab shares them. Notebooks, link previews and the scratchpad are not dimmed.</li>
+</ul>
+<h2 id="saving" data-translation="保存">Saving</h2>
+<p>Files are not saved by themselves unless you ask for it: a file with unsaved changes shows a dot in place of its tab's ×, and the left of the status bar says Unsaved changes. Cmd/Ctrl+S saves the file in front; File &gt; Save All saves every open file.</p>
+<ul>
+<li>Closing a tab with unsaved changes asks whether to save them: Save, Don’t Save or Cancel. If the file is still open in another view, it does not ask, and the changes stay in that view.</li>
+<li>Closing the window, quitting Stemma and opening another folder ask the same, once, for every unsaved file.</li>
+<li>A link that would open another file in the tab in front opens it in a new tab when the file in front is not saved, rather than saving it for you.</li>
+<li>Running code, building LaTeX and exporting a PDF save the files they use first.</li>
+<li>To save as you write, turn on Save automatically under Settings &gt; General &gt; Saving: edits are saved a moment after you stop typing, and the status bar says Saved or Saving…; closing a tab or window saves without asking. Changes not saved yet are saved as soon as you turn it on.</li>
+<li>Drawings, structures and marks on PDFs are saved as they change, whatever the setting; edits in a link preview are saved when the preview closes.</li>
+</ul>
+<p>When a file is changed somewhere else, Stemma reads it again, and if you changed it too it says Changed on disk. Earlier versions can be brought back from <a href="16-organizing.html#file-history">File history</a>.</p>
+<h3 id="recovering-after-a-crash" data-translation="闪退后恢复">Recovering after a crash</h3>
+<p>Every two seconds, Stemma keeps a copy of the changes you have not saved in its own data (your files are not touched), whether Save automatically is on or not. If Stemma crashes, is forced to quit or loses power, opening the folder again asks:</p>
+<ul>
+<li><strong>Restore</strong>: the files open in tabs with the changes put back, not saved yet (the tab shows a dot). Look them over, then press Cmd/Ctrl+S (with Save automatically on, they are saved as usual). If another program changed a file after the crash, its tab says This file was changed outside Stemma and nothing is saved until you choose Keep my version or Reload from disk; if the file is gone, it is written again from the changes kept.</li>
+<li><strong>Discard Changes</strong>: the kept changes are deleted and the files stay as they are.</li>
+<li><strong>Later</strong>: nothing happens now, and it asks again the next time the folder opens.</li>
+</ul>
+<p>Closing a window, quitting or opening another folder normally deletes the copy, since the changes were then saved or given up as you chose, so nothing is asked. Changes in the sandbox are not kept. Changes nobody came back for are deleted after a month.</p>
+<h2 id="dictionary-and-synonyms" data-translation="查词典和同义词">Dictionary and synonyms</h2>
+<p>Put the cursor on an English word (or select a word or a phrase) and press Ctrl+Cmd+D (Windows and Linux: Alt+Shift+D), or choose Edit &gt; Look Up in Dictionary, or right-click and choose Look Up “…”:</p>
+<ul>
+<li>On a Mac, the system dictionary opens, as with a three-finger tap in other apps, with whichever dictionaries you ticked in the Dictionary app.</li>
+<li>On Windows and Linux, a card opens under the word with its meanings from WordNet 3.1, Princeton's English lexical database. It comes with the app and works offline.</li>
+</ul>
+<p>Ctrl+Cmd+T (Windows and Linux: Alt+Shift+T), or Edit &gt; Synonyms, opens the same card on every system: each sense by part of speech, with its definition, an example and its synonyms, the common senses first; More shows them all. Click a synonym to put it in place of the word, in the same case (<code>Quickly</code> becomes <code>Rapidly</code>). Inflected words are looked up by their base form: <code>running</code> finds <code>run</code>, <code>mice</code> finds <code>mouse</code>, and the card says so. On a Mac the card also has Open in macOS Dictionary.</p>
+<p>Typing, moving the cursor off the word or pressing Esc closes the card.</p>
+<h2 id="reading-aloud-to-proofread" data-translation="朗读校对">Reading aloud to proofread</h2>
+<p>Press Ctrl+Cmd+R (Windows and Linux: Alt+Shift+R), or choose Edit &gt; Read Aloud, to hear the note from the cursor on; with a selection, only the selection is read. The sentence being read is shaded and the word being read a little more, so you can follow along and catch missing words, repeated words and sentences that sound wrong.</p>
+<ul>
+<li>Only the prose is read: headings, paragraphs, lists and table cells. Math, code blocks, front matter, comments and HTML are skipped, and so are inline math and inline code.</li>
+<li>Press the keys again, click Reading aloud in the status bar, or type, to stop.</li>
+<li>Chinese sentences are read with the system's Chinese voice, English ones with an English voice. The speed and the English voice are under Settings &gt; Spelling and Grammar &gt; Read aloud, with Try it beside them.</li>
+<li>The voices come from the system. macOS and Windows have them; Linux needs a speech engine such as speech-dispatcher, and without one you are told no voice was found.</li>
+</ul>
+<h2 id="word-count" data-translation="字数统计">Word count</h2>
+<p>The right of the status bar shows how many words the note has (Chinese is counted by character). Hover over it for the number of characters; with text selected it counts the selection. It can be turned off under Settings &gt; Editor. Both 从1949年到今天 and 从 1949 年到今天 count as six words. Letters and digits next to Chinese characters count the same with or without spaces.</p>
+<p>With the word count on, Leave out of the word count appears below it: math, code, block quotes and the references section (a section headed References, Works Cited, Bibliography or 参考文献). What you tick is not counted. Essays often have to give their length without the references.</p>
+<h3 id="word-goals" data-translation="字数目标">Word goals</h3>
+<p>Write a goal in the note's front matter and the status bar shows how far along you are, with a thin bar under the count:</p>
+<pre><code class="language-yaml">---
+word-goal: 1500          # the goal
+word-limit: 1800         # the most; red past it
+---
+</code></pre>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Write</th>
+<th>The status bar shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>word-goal: 1500</code></td>
+<td><code>820 / 1500 words</code>, green once reached</td>
+</tr>
+<tr>
+<td><code>word-goal: 1000-1200</code></td>
+<td><code>820 / 1000–1200 words</code>, green in the range, red past it</td>
+</tr>
+<tr>
+<td><code>word-limit: 500</code></td>
+<td><code>420 / 500 words at most</code>, red past it</td>
+</tr>
+<tr>
+<td><code>page-goal: 4</code></td>
+<td><code>about 3 / 4 pages</code>, at 275 words a page; <code>words-per-page: 300</code> changes that</td>
+</tr>
+<tr>
+<td><code>word-count-skip: [math, code, quotes, references]</code></td>
+<td>What this note leaves out, in place of the boxes ticked in Settings</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>wordGoal</code> and <code>word_goal</code> work too, and so do <code>max-words</code> for the limit and the Chinese keys <code>目标字数</code>, <code>字数上限</code>, <code>目标页数</code>, <code>每页字数</code> and <code>字数不计</code>. Thousands separators (<code>1,500</code>) are ignored. Hover over the count to see where the goal comes from and what was left out. With text selected, the count is still the selection's.</p>
+</div>
+        <nav class="pager"><a href="01-getting-started.html"><small>← Previous</small>Getting started</a><a href="03-math.html"><small>Next →</small>Math and snippets</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/02-editing.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#editing-and-reading-modes">Editing and reading modes</a><a class="level-2" href="#title-and-properties">Title and properties</a><a class="level-2" href="#dragging-blocks">Dragging blocks</a><a class="level-2" href="#the-format-bar">The format bar</a><a class="level-3" href="#customizing-the-format-bar">Customizing the format bar</a><a class="level-2" href="#the-markdown-menu">The Markdown menu</a><a class="level-2" href="#the-context-menu">The context menu</a><a class="level-2" href="#text-color">Text color</a><a class="level-2" href="#centering">Centering</a><a class="level-2" href="#pasting-a-web-address-makes-a-link">Pasting a web address makes a link</a><a class="level-2" href="#brackets-and-quotes">Brackets and quotes</a><a class="level-2" href="#several-cursors-and-column-selection">Several cursors and column selection</a><a class="level-2" href="#tables">Tables</a><a class="level-3" href="#selecting-cells-and-aligning-columns">Selecting cells and aligning columns</a><a class="level-3" href="#fill-sort-and-summarize">Fill, sort and summarize</a><a class="level-3" href="#analyze-readings-and-use-flash-fill">Analyze readings and use Flash fill</a><a class="level-2" href="#find-and-replace">Find and replace</a><a class="level-2" href="#spaces-between-chinese-and-english">Spaces between Chinese and English</a><a class="level-2" href="#heading-path">Heading path</a><a class="level-2" href="#focus-mode">Focus mode</a><a class="level-2" href="#saving">Saving</a><a class="level-3" href="#recovering-after-a-crash">Recovering after a crash</a><a class="level-2" href="#dictionary-and-synonyms">Dictionary and synonyms</a><a class="level-2" href="#reading-aloud-to-proofread">Reading aloud to proofread</a><a class="level-2" href="#word-count">Word count</a><a class="level-3" href="#word-goals">Word goals</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>

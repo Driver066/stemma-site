@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Running code and terminals · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Running code and terminals · Running with one key / Giving a program input / Check an assignment with samples / File inputs and outputs / Comparison rules / Ja">
+<link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/11-running-code.html">
+<meta property="og:title" content="Running code and terminals · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Running code and terminals · Running with one key / Giving a program input / Check an assignment with samples / File inputs and outputs / Comparison rules / Ja">
+<meta name="theme-color" content="#f9fbff">
+<link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
+<link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
+</head><body class="manual">
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap bar"><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="../features.html" >Features</a><a href="../manual/01-getting-started.html" aria-current="page">Manual</a>
+<a href="https://github.com/Driver066/stemma" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+<div class="actions"><a class="language" href="../../manual/11-running-code.html" hreflang="zh-CN" lang="zh-CN"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18"/></svg> 中文</a>
+<a class="btn compact" href="../download.html"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+<main id="content"><div class="docs-grid">
+      <aside class="library">
+        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+        <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
+        <div id="result" hidden aria-live="polite"></div>
+        <nav id="chapters" aria-label="Manual"><a href="01-getting-started.html" ><span>01</span>Getting started</a><a href="02-editing.html" ><span>02</span>Editing notes</a><a href="03-math.html" ><span>03</span>Math and snippets</a><a href="04-callouts.html" ><span>04</span>Callouts</a><a href="05-links.html" ><span>05</span>Links and pictures</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian syntax</a><a href="07-formulas.html" ><span>07</span>Formula library and calculation</a><a href="08-checking.html" ><span>08</span>Checking working</a><a href="09-symbolic.html" ><span>09</span>Symbolic math</a><a href="10-plotting.html" ><span>10</span>Plotting</a><a href="11-running-code.html" aria-current="page"><span>11</span>Running code and terminals</a><a href="12-notebooks.html" ><span>12</span>Notebooks</a><a href="13-functions-and-docs.html" ><span>13</span>Functions and documentation</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" ><span>16</span>Organizing notes</a><a href="17-browser.html" ><span>17</span>Browser</a><a href="18-chemistry.html" ><span>18</span>Chemistry</a><a href="19-settings.html" ><span>19</span>Settings</a><a href="20-shortcuts.html" ><span>20</span>Keyboard shortcuts</a><a href="21-scratchpad.html" ><span>21</span>Scratchpad</a><a href="22-drawing.html" ><span>22</span>Drawing</a><a href="23-exercises.html" ><span>23</span>Exercises and the welcome guide</a><a href="24-timer.html" ><span>24</span>Timer</a><a href="25-tasks.html" ><span>25</span>To-do list</a><a href="26-labs.html" ><span>26</span>Virtual lab</a></nav>
+      </aside>
+      <article class="reader"><div class="kicker">Manual　 /　11</div><h1>Running code and terminals</h1>
+        <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#running-with-one-key">Running with one key</a><a class="level-2" href="#giving-a-program-input">Giving a program input</a><a class="level-2" href="#check-an-assignment-with-samples">Check an assignment with samples</a><a class="level-3" href="#file-inputs-and-outputs">File inputs and outputs</a><a class="level-3" href="#comparison-rules">Comparison rules</a><a class="level-2" href="#java-coursework">Java coursework</a><a class="level-2" href="#code-blocks-in-notes">Code blocks in notes</a><a class="level-2" href="#choosing-python-and-the-compilers">Choosing Python and the compilers</a><a class="level-2" href="#compiling-and-linking-c-and-c">Compiling and linking C and C++</a><a class="level-2" href="#formatting-code">Formatting code</a><a class="level-2" href="#completion-and-hover">Completion and hover</a><a class="level-2" href="#errors-definitions-and-parameters">Errors, definitions and parameters</a><a class="level-2" href="#terminals">Terminals</a><a class="level-2" href="#see-also">See also</a><a class="level-3" href="#interactive-c-and-c">Interactive C and C++</a></div></details>
+        <div class="prose"><h2 id="running-with-one-key" data-translation="一键运行">Running with one key</h2>
+<p>Open a Python, Java, C or C++ file and press the run button in its tab bar, or Cmd/Ctrl+Enter (F5 works too). What the program prints shows in the output panel below.</p>
+<div class="scroll-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cmd/Ctrl+Enter or F5</td>
+<td>Run</td>
+</tr>
+<tr>
+<td>Cmd/Ctrl+Shift+Enter or F6</td>
+<td>Check syntax for Python, C and C++ or compile Java. C and C++ skip linking. The program does not run</td>
+</tr>
+<tr>
+<td>Shift+F5</td>
+<td>Stop</td>
+</tr>
+<tr>
+<td>Cmd/Ctrl+J</td>
+<td>Show or hide the output panel</td>
+</tr>
+</tbody>
+</table></div>
+<p>Click a file name and line number in an error message to jump to the line.</p>
+<h2 id="giving-a-program-input" data-translation="给程序输入数据">Giving a program input</h2>
+<ul>
+<li>In the output panel, press Enter or click <strong>Send</strong>. Use Shift+Enter to start another line, or paste several lines at once. Blank lines are preserved. Stemma adds a final newline if needed.</li>
+<li>If the program reads until the end of the file (EOF), press Ctrl+D or click <strong>End input</strong>. This sends any remaining text exactly as typed, without adding a newline, then ends the input.</li>
+<li>You can submit input while the compiler works. Stemma delivers it in order when the program starts. Queued input is discarded if compilation fails or you stop or restart the run.</li>
+</ul>
+<h2 id="check-an-assignment-with-samples" data-translation="用样例核对作业">Check an assignment with samples</h2>
+<p>Open a Python, C or C++ source file and click <strong>Samples</strong> beside Run, or open the Samples tab in the right sidebar. F5 still runs the program normally when you want to type input as it runs.</p>
+<ol>
+<li>Add a sample for each test case in the assignment. Give each one a short name. Duplicate a similar sample to save typing.</li>
+<li>Paste the input into standard input and fill in the expected standard output. The program receives the input exactly as written, followed by end of file (EOF). Stemma adds no final newline.</li>
+<li>Click <strong>Run selected</strong>, then <strong>Run all</strong>. Select a failed sample to compare the expected and actual results in the bottom panel. Click the line and column number to jump to the first difference. Standard error and compiler messages appear separately from the answer.</li>
+<li>After editing the code, click <strong>Rerun failed</strong> to check your changes. Run the whole set again before handing in your work to make sure earlier successes still pass. For C and C++, Stemma compiles the current source file once per batch.</li>
+</ol>
+<p>A set can contain up to 50 samples. Before closing the workspace, click <strong>Save samples</strong> to write the set beside the source file. For example, the samples for <code>main.cpp</code> go in <code>main.cpp.samples.json</code>. Stemma reads the set automatically the next time you open Samples for that file. Send both files to share the exercise.</p>
+<h3 id="file-inputs-and-outputs" data-translation="输入和答案在文件里">File inputs and outputs</h3>
+<p>Suppose your program reads <code>3 -2 1</code> from <code>data.in</code> and writes the sum of the absolute values to <code>sum.txt</code>. Add an input file named <code>data.in</code> containing <code>3 -2 1</code> and an expected file named <code>sum.txt</code> containing <code>6</code>. To try this exercise, open <code>sum_files.py</code> in the sandbox under <strong>08 Running code</strong>.</p>
+<ul>
+<li>If the assignment checks only files, turn off <strong>Check standard output</strong>. Leaving it on with an empty expected answer requires completely empty output. Even a newline would fail.</li>
+<li>Use relative paths such as <code>out/sum.txt</code>. Use <strong>Import file</strong> to load an existing file. For expected files choose <strong>Text</strong> or <strong>Binary</strong> to compare the contents, or <strong>Must exist</strong> to check only for the file’s presence. To test changes to an existing file, use the same path for the input and expected file.</li>
+<li>The bottom panel lists created, modified and deleted files. A missing expected file fails the sample. Extra changes are listed for information by default. Turn on <strong>Fail on unexpected file changes</strong> to reject these changes.</li>
+</ul>
+<p>Each sample runs in a fresh temporary folder. Files left by a previous run do not carry over. <strong>Run only code you trust.</strong> A temporary working folder does not restrict the program's access to other files on your computer.</p>
+<h3 id="comparison-rules" data-translation="比对规则">Comparison rules</h3>
+<ul>
+<li>Stemma normalizes line endings and allows one trailing newline for a nonempty answer. Other blank lines and spaces matter.</li>
+<li>For numeric answers, set <strong>Absolute tolerance</strong> under <strong>Check settings</strong>. With a tolerance of <code>0.001</code>, an actual value of <code>3.1405</code> passes when the expected value is <code>3.14</code>.</li>
+<li>The time limit applies separately to each sample in the set. It defaults to five seconds and can range from 0.1 to 60 seconds. Stemma reports timeouts, abnormal exits and compilation failures separately.</li>
+<li>Each input or file can be up to 256 KiB. The entire sample set must fit in 2 MiB.</li>
+</ul>
+<h2 id="java-coursework" data-translation="java-课程作业">Java coursework</h2>
+<p>Install the JDK your course uses, such as 17, 21 or 25. Check it under Help &gt; Check Environment. Enter the JDK home folder in Settings &gt; Run or switch versions from the Java menu. Add absolute paths to course JARs or class directories there, separated by semicolons on Windows or colons on macOS and Linux.</p>
+<p>Create <code>Main.java</code> and insert a Java program from the Java menu. The public class takes its name from the file. F5 compiles and runs the program. Choose an entry class if several have a main method. Type input in the output panel. F6 only compiles, which also works for helper classes. Shift+F5 stops the program. The Java menu also lets you run in a terminal or edit the command.</p>
+<p>Each build uses a fresh temporary directory. Keep assignments in separate folders to reuse <code>Main.java</code>. For <code>package lab;</code>, put the file under <code>src/lab/</code> and other packages under the same <code>src/</code>. The program runs from the file’s folder. Click a compiler error or a file and line in a stack trace to go to the source.</p>
+<p>For completion, diagnostics, F12, parameter help and formatting, choose <strong>Install Java language tools</strong> in Settings &gt; Run. Stemma verifies Eclipse JDT LS and downloads a separate Temurin 25 runtime if needed. For offline setup, enter the unpacked JDT LS folder and a Java 25 or newer home. The course JDK still determines which APIs your assignment can use. Running and basic editing work without this service.</p>
+<p>Open a Java file, type <code>ArrayLis</code>, and pick <code>ArrayList</code>. Settings &gt; Add imports for suggestions controls whether to add <code>import java.util.ArrayList;</code>. Each assignment folder opens separately, so F12 can find its own helper class.</p>
+<p>For a quick experiment, use <strong>Java &gt; Run Line or Selection in JShell</strong> on a statement, an expression or a complete method. <strong>Open JShell</strong> returns to the same terminal for that folder, JDK and classpath. Use <code>/reset</code> to clear variables and <code>/exit</code> to close it. Send complete multi-line definitions together.</p>
+<h2 id="code-blocks-in-notes" data-translation="笔记里的代码块">Code blocks in notes</h2>
+<p>Click <strong>Run block alone</strong> at the top right of a <code>```python</code>, <code>```java</code>, <code>```c</code> or <code>```cpp</code> block, or put the cursor in the block and press Cmd/Ctrl+Enter.</p>
+<p>Completion can find names from earlier blocks. Python, C and C++ blocks run on their own, so include the imports and definitions each block needs. To share variables across several pieces of Python code, use a <a href="12-notebooks.html">notebook</a>.</p>
+<p>After adding or removing lines above the block, click <strong>Run again</strong> in the output panel to run the latest code in the same block. If Stemma cannot identify the original block, go back to the note and use the run or check button on the block you want.</p>
+<p>Use <code>java</code> after the opening fence. Each block can have its own <code>public class Main</code>, or just statements such as <code>System.out.println(6 * 7);</code>. Imports stay outside the generated main method. A later block can use a uniquely named helper class from an earlier block without a main method. Other programs and earlier statements do not run. Click a stack frame to return to the original line, including inside a callout.</p>
+<h2 id="choosing-python-and-the-compilers" data-translation="选择解释器和编译器">Choosing Python and the compilers</h2>
+<p>Under Settings &gt; Run, choose Python, the C and C++ compilers and their flags. The list includes conda and pyenv environments and the folder's own virtual environment (<code>.venv</code>). Click Refresh to search again.</p>
+<p>Click the language in the status bar to open the current file's menu. Use it to format code, insert common code or look up documentation.</p>
+<ul>
+<li>Choose <strong>Python &gt; Python Interpreter</strong> to switch environments. <strong>Send Selection or Line to Python</strong> then uses a prompt in the selected environment. Stemma keeps the previous terminal open. Switch back to keep working with its variables. Hover over a Python terminal tab to see its interpreter setting.</li>
+<li>In a blank <code>.c</code> file, choose <strong>C &gt; Insert Code &gt; Program</strong> and press F5 to run it. The menu also has examples for integer input and output, arrays and pointers. <strong>C &gt; C Standard</strong> defaults to C17. You can also choose C99, C11 or C23 if your compiler supports it. Stemma links the math library for C programs.</li>
+<li>Choose the C++ standard separately under <strong>C++ &gt; C++ Standard</strong>. Header files, including <code>.h</code>, also use the C++ menu.</li>
+</ul>
+<h2 id="compiling-and-linking-c-and-c" data-translation="c-和-c-的编译与链接">Compiling and linking C and C++</h2>
+<p>F5 compiles only the current source file by default. If F6 passes but F5 reports an <code>undefined reference</code> or an <code>undefined symbol</code>, check that you are linking the source file or library that defines the function.</p>
+<p>For example, suppose <code>main.cpp</code> includes <code>score.h</code> and the function is defined in <code>score.cpp</code> in the same folder. Open <code>main.cpp</code>, choose <strong>C++ &gt; Run with Command…</strong> and add a space and <code>score.cpp</code> after <code>main.cpp</code> in the compiler command. Keep the rest of the command intact. Confirm to run it in the terminal. <strong>Run with Command…</strong> remembers that command for this file.</p>
+<p>On macOS and Linux, choose <strong>Run with Memory Checks (Sanitizers)</strong> to catch errors such as out-of-bounds access if your compiler supports it. On Windows, <strong>Compile and Run a Debug Build</strong> adds <code>-g -O0</code>. Memory checks are off by default.</p>
+<h2 id="formatting-code" data-translation="格式化代码">Formatting code</h2>
+<p>Opt+Shift+F (Windows and Linux: Alt+Shift+F), Edit &gt; Format Code, or Format File on the right-click menu lays code out in one consistent style:</p>
+<ul>
+<li>Java is formatted by Eclipse JDT LS.</li>
+<li>Python is formatted with ruff, or black if ruff is not installed; C++ and C with clang-format. Without them you are told what to install (such as <code>pip install ruff</code> or <code>brew install clang-format</code>). Python formatter under Settings &gt; Run &gt; Python can pick only ruff or only black.</li>
+<li>The tools follow the settings of the file's folder: <code>pyproject.toml</code>, <code>ruff.toml</code>, <code>.clang-format</code>.</li>
+<li>In a note, with the cursor in a <code>```python</code>, <code>```cpp</code>, <code>```java</code> or <code>```c</code> block, that block is formatted; in a callout or a list, its <code>&gt;</code> marks and indentation stay.</li>
+<li>Formatting is an edit like any other: Cmd/Ctrl+Z takes it back.</li>
+<li>To format each time you save, turn on Format code when pressing Save in Settings &gt; General &gt; Saving. Only pressing Cmd/Ctrl+S does it, not the saving that follows typing.</li>
+</ul>
+<h2 id="completion-and-hover" data-translation="补全和悬停">Completion and hover</h2>
+<p>Hover cards typeset math in function documentation. Use <code>$...$</code> for inline math and <code>$$...$$</code> for display math. For backslashes in Python docstrings use a raw string such as <code>r&quot;&quot;&quot;Kinetic energy $E_k = \frac{1}{2}mv^2$.&quot;&quot;&quot;</code>.</p>
+<ul>
+<li>Python is completed by pyright, which comes with the app: <code>math.sq</code> offers <code>sqrt</code>, <code>(</code> shows the parameters, and resting the mouse on a name shows its documentation. Installed libraries such as numpy are completed too.</li>
+<li>C and C++ need clangd (on a Mac it comes with the Xcode command line tools: <code>xcode-select --install</code>; on Debian or Ubuntu, <code>sudo apt install clangd</code>).</li>
+<li>Suggestions are found by the starts of the words of a name (<code>ke</code> finds <code>kinetic_energy</code>, <code>lsp</code> finds <code>linspace</code>); the one picked last after the same letters comes first. The highlighted one's signature and documentation show beside the list. Enter or Tab takes it, even while a newer list is still being worked out.</li>
+<li>The same servers read the code blocks of a note, the cells of a <a href="12-notebooks.html">notebook</a> and the scratchpad's code, so library names are completed there too, and a block or cell knows what earlier ones define.</li>
+<li>Taking a suggestion from a module or header not yet imported also writes its <code>import</code> or <code>#include</code> at the top (in a note, at the top of the code block). Turn this off under Settings &gt; Editor &gt; Add imports for suggestions.</li>
+<li>Without a language server, built-in names, keywords and the file's own names are completed.</li>
+<li>Turn off Suggest completions while typing under Settings &gt; Editor if you do not want them.</li>
+</ul>
+<h2 id="errors-definitions-and-parameters" data-translation="错误定义和参数">Errors, definitions and parameters</h2>
+<p>In code files and in the code of notes, notebooks and the scratchpad:</p>
+<ul>
+<li>What the language server finds wrong, such as a name that is not defined or a missing bracket, is underlined; rest the mouse on it to read why. The <a href="08-checking.html#the-problems-panel">problems panel</a> lists it too.</li>
+<li>Point at a function for its signature and documentation, or at a variable for its type. Click the definition location to go there. When <strong>Details</strong> appears, click it for the full declaration or more documentation. Scroll inside the card to read long entries. Click <strong>Collapse</strong> in the same spot to return to the summary. A static value from C/C++ analysis can come from an initializer. The variable may have changed at run time.</li>
+<li>F12, or Cmd+click on a name, goes to its definition: in the same file, another cell, or another file of the folder. Press Cmd+Opt+Left to <a href="05-links.html#following-links-back-and-forward">go back</a> to where you were.</li>
+<li>Typing <code>(</code> or <code>,</code> in a call shows its parameters, with the one being typed highlighted; Cmd+Shift+Space shows them again.</li>
+</ul>
+<p>Move the pointer into the card to select and copy text. Press Esc to close it. The definition link can appear a moment after the signature. In a split view, the card stays in the same pane when there is room.</p>
+<h2 id="terminals" data-translation="终端">Terminals</h2>
+<p>Ctrl+` opens a terminal below, in the open folder; Ctrl+Shift+` opens another. You can have several, and programs and colors work as in the system's terminal.</p>
+<h2 id="see-also" data-translation="相关">See also</h2>
+<ul>
+<li><code>.ipynb</code> notebooks: <a href="12-notebooks.html">Notebooks</a>.</li>
+<li>The function list, usage cards and offline documentation: <a href="13-functions-and-docs.html">Functions and documentation</a>.</li>
+</ul>
+<h3 id="interactive-c-and-c" data-translation="c-和-c-交互式终端">Interactive C and C++</h3>
+<p>In a C or C++ file, choose <strong>Open Interactive Console</strong> from the language menu. Install Jupyter Console and a matching kernel in the same environment (see <a href="12-notebooks.html">Notebooks</a>). Pick the kernel if several are available. Use <strong>Run Line or Selection in Console</strong> for a line or a complete multiline definition, including its closing brace. You can also type at the prompt.</p>
+<p><strong>Choose Console Kernel</strong> switches standards. Return to an existing console to keep its variables. Each folder, language, environment and kernel has its own terminal. A notebook has a separate session. <strong>Restart Interactive Console</strong> closes that console and starts with empty state. Finish any partial input at the prompt before sending more code. Use <strong>Run in Terminal</strong> for a full program that reads stdin.</p>
+</div>
+        <nav class="pager"><a href="10-plotting.html"><small>← Previous</small>Plotting</a><a href="12-notebooks.html"><small>Next →</small>Notebooks</a></nav>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/11-running-code.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+      <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#running-with-one-key">Running with one key</a><a class="level-2" href="#giving-a-program-input">Giving a program input</a><a class="level-2" href="#check-an-assignment-with-samples">Check an assignment with samples</a><a class="level-3" href="#file-inputs-and-outputs">File inputs and outputs</a><a class="level-3" href="#comparison-rules">Comparison rules</a><a class="level-2" href="#java-coursework">Java coursework</a><a class="level-2" href="#code-blocks-in-notes">Code blocks in notes</a><a class="level-2" href="#choosing-python-and-the-compilers">Choosing Python and the compilers</a><a class="level-2" href="#compiling-and-linking-c-and-c">Compiling and linking C and C++</a><a class="level-2" href="#formatting-code">Formatting code</a><a class="level-2" href="#completion-and-hover">Completion and hover</a><a class="level-2" href="#errors-definitions-and-parameters">Errors, definitions and parameters</a><a class="level-2" href="#terminals">Terminals</a><a class="level-2" href="#see-also">See also</a><a class="level-3" href="#interactive-c-and-c">Interactive C and C++</a></nav></aside>
+    </div></main>
+<footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
+<a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+</div></div></footer>
+<dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
+</body></html>
