@@ -34,7 +34,7 @@ npm test
 
 1. 当前站点使用 [GitHub Pages](https://driver066.github.io/stemma-site/)。**Settings → Pages** 中的发布来源为 **Deploy from a branch → gh-pages → / (root)**。该分支只放自动生成的静态文件和 `.nojekyll`，有自定义域名时保留 `CNAME`。请在源码分支提交修改。
 2. 功能分支向 `main` 发起 PR。拉取请求只构建和验证。合入后工作流核对发布来源，仅将通过测试的 `dist/` 内容发布到 `gh-pages`。安装包、桌面版源码及内部评审文件不进入站点。
-3. 工作流使用仓库自带的短期令牌推送，并显式请求 Pages 构建。无内容变化且已构建时跳过。可在 Actions 中查看 **Stemma website** 和 **pages build and deployment** 的结果。在 [version.json](https://driver066.github.io/stemma-site/version.json) 中，`commit` 是桌面版提交，`siteCommit` 是官网构建使用的提交。本地复现发布产物可在构建和测试前运行 `export SITE_COMMIT=$(git rev-parse HEAD)`。
+3. 工作流使用仓库自带的短期令牌推送，只在内容变化时提交。推送后先核对 Pages 的构建记录，同一提交已排队、正在构建或已构建成功时直接结束。若短暂等待后仍没有对应构建，或上一次构建失败，则补发一次请求。可在 Actions 中查看 **Stemma website** 和 **pages build and deployment** 的结果。在 [version.json](https://driver066.github.io/stemma-site/version.json) 中，`commit` 是桌面版提交，`siteCommit` 是官网构建使用的提交。本地复现发布产物可在构建和测试前运行 `export SITE_COMMIT=$(git rev-parse HEAD)`。
 4. 如将来源改为 **GitHub Actions**，请确认 `github-pages` 环境允许 `main` 部署。工作流会自动改为上传 Pages 产物并直接部署。其他分支或目录配置会暂停发布，避免意外覆盖文件。
 5. 官网 `main` 更新会构建。定时任务每六小时检查稳定版，也可从 Actions 手动运行 **Stemma website**。主仓库的 Release 事件不会直接触发另一个仓库里的同名事件。若 GitHub 停用长期无活动仓库的定时任务，需在 Actions 重新启用。
 6. 若需锁定回退版本，在 **Settings → Secrets and variables → Actions → Variables** 设置 `STEMMA_TAG`，例如 `v0.16.1`，再从 `main` 手动重跑。恢复跟随后删除变量并再次运行。校验失败时部署作业跳过，线上保留前一次成功结果。站点样式或实现需回退时对该修改发起回退 PR。
