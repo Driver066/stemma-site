@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PDF · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · PDF · Reading PDFs / Marking PDFs / Exporting a Word document / Exporting a note to PDF / Handing in homework / The PDF toolbox">
+<title>PDF · Stemma Manual</title><meta name="description" content="Stemma v0.16.2 · PDF · Reading PDFs / Marking PDFs / Exporting a Word document / Exporting a note to PDF / Handing in homework / The PDF toolbox">
 <link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/15-pdf.html">
-<meta property="og:title" content="PDF · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · PDF · Reading PDFs / Marking PDFs / Exporting a Word document / Exporting a note to PDF / Handing in homework / The PDF toolbox">
+<meta property="og:title" content="PDF · Stemma Manual"><meta property="og:description" content="Stemma v0.16.2 · PDF · Reading PDFs / Marking PDFs / Exporting a Word document / Exporting a note to PDF / Handing in homework / The PDF toolbox">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
 <link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <div class="manual-head"><b>Manual</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -49,13 +49,16 @@
 <p>Stemma saves your changes in the PDF so other PDF readers can show them.</p>
 <h2 id="exporting-a-word-document" data-translation="导出-word-文档">Exporting a Word document</h2>
 <p>Open a Markdown note and choose File &gt; Export Word document (.docx)…. Paper, orientation, margins, font, size and line spacing start with the last PDF settings. Adjust them for this manuscript, then choose Export… and a destination.</p>
-<p>The document includes headings, paragraphs, lists, quotations, tables, web links, code, bold, italics, underline, strikethrough, supported local images and native Word footnotes. Common fractions, roots and scripts stay editable as equations. When a formula needs more complex notation, its LaTeX source is kept. Remote or unreadable images leave their description in the text. A notice reports these substitutions so you can check them. Front matter and hidden comments stay out of the manuscript.</p>
+<p>Before saving, check the note name and the two kinds of findings. Source warnings and errors come from the same checks as PDF. Conversion notices identify pictures that will become descriptions and equations that will stay in LaTeX. Select a row to go back to that line, correct it and reopen the dialog, or export with the notices.</p>
+<p>Headings stay with the following text. The table header repeats across pages and the columns keep their Markdown alignment. Quoted text has a left rule and code blocks use a shaded background with fixed-width type.</p>
+<p>The document includes headings, paragraphs, lists, quotations, tables, web links, code, bold, italics, underline, strikethrough, supported local images and native Word footnotes. Stemma converts common LaTeX into editable Word equations, including fractions, roots, scripts, sums, vectors, number sets, matrices and piecewise functions. Click an equation in Word to change an individual element. Unsupported notation, such as an annotated overbrace, keeps its LaTeX source. Remote or unreadable images leave their description in the text. A notice reports these substitutions so you can check them. Front matter and hidden comments stay out of the manuscript.</p>
 <h2 id="exporting-a-note-to-pdf" data-translation="把笔记导出为-pdf">Exporting a note to PDF</h2>
 <p>Open a note and choose File &gt; Export to PDF…. The options are in sections listed down the left of the dialog, each with what it is set to under its name; the preview on the right shows the pages as you change them:</p>
 <ul>
 <li>Homework: homework mode, a page per problem, see <a href="15-pdf.html#handing-in-homework">Handing in homework</a>.</li>
 <li>Page: paper size, orientation, scale and margins.</li>
 <li>Text: font, text size and line spacing; whether the file name is the title, whether the properties show below it, and PDF bookmarks from the headings. &quot;Labels in English&quot; prints callout titles (Problem, Solution, Proof…) and the other words the app adds in English even when the app is in Chinese, for a class taught in English.</li>
+<li>With File name as a title on, a matching opening heading stands in for the file name. If <code>Experiment.md</code> starts with <code># Experiment</code>, the preview and PDF show the heading once. Turn off Merge matching titles under Text to print both. The PDF and editor preferences are independent.</li>
 <li>Footnotes appear at the bottom of the page that cites them, once per page. To use endnotes, turn on Collect footnotes at the end of the document under Text.</li>
 <li>Header and footer: <code>{title}</code> the file name, <code>{page}</code> the page, <code>{pages}</code> the number of pages, <code>{date}</code> the date, split into left, middle and right by <code>|</code>.</li>
 <li>Page breaks: before each <code>#</code> or <code>##</code> heading, and at <code>---</code> rules. A line with only <code>\newpage</code> or <code>\pagebreak</code> always starts a new page. In Live Preview, move the cursor off the line to see a small “Page break” label. Click the label to edit the mark.</li>
@@ -87,13 +90,13 @@
 </ul>
 </div>
         <nav class="pager"><a href="14-latex.html"><small>← Previous</small>LaTeX</a><a href="16-organizing.html"><small>Next →</small>Organizing notes</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/15-pdf.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/en/15-pdf.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
       <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#reading-pdfs">Reading PDFs</a><a class="level-2" href="#marking-pdfs">Marking PDFs</a><a class="level-2" href="#exporting-a-word-document">Exporting a Word document</a><a class="level-2" href="#exporting-a-note-to-pdf">Exporting a note to PDF</a><a class="level-2" href="#handing-in-homework">Handing in homework</a><a class="level-2" href="#the-pdf-toolbox">The PDF toolbox</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
-<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

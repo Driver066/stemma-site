@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>练习和新手引导 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 练习和新手引导 · 新手引导 / 沙盒里的练习 / 自己写练习">
+<title>练习和新手引导 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 练习和新手引导 · 新手引导 / 沙盒里的练习 / 自己写练习">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/23-exercises.html">
-<meta property="og:title" content="练习和新手引导 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 练习和新手引导 · 新手引导 / 沙盒里的练习 / 自己写练习">
+<meta property="og:title" content="练习和新手引导 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 练习和新手引导 · 新手引导 / 沙盒里的练习 / 自己写练习">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -33,18 +33,21 @@
 <ol>
 <li><strong>选好语言和外观</strong>：直接在这里选界面语言和主题，其余的点「全部设置…」。没打开文件夹也能开设置，点「← 返回」回来。</li>
 <li><strong>看看这台电脑装了什么</strong>：和「帮助 &gt; 检查运行环境…」是同一个检查（见<a href="01-getting-started.html#检查运行环境">检查运行环境</a>）。它告诉你是不是都装好了；展开「逐项查看」看每一项和安装方法。「选择 Python 和编译器…」打开「设置 &gt; 运行」，「选择 LaTeX…」打开「设置 &gt; LaTeX」。</li>
-<li><strong>在沙盒里边做边学</strong>：「从学习路线开始」打开沙盒里的学习路线。做过练习以后，这里会显示做了几道。</li>
+<li><strong>在沙盒里边做边学</strong>：「从学习路线开始」打开沙盒里的学习路线。这里的完成数只统计沙盒练习。</li>
 <li><strong>打开自己的文件夹</strong>：任何笔记文件夹，Obsidian 库也可以直接打开。</li>
 </ol>
 <p>点「隐藏」后引导就不再显示，原处换成「显示新手引导」，点它找回来。</p>
 <h2 id="沙盒里的练习" data-translation="exercises-in-the-sandbox">沙盒里的练习</h2>
+<p>这是一个<strong>临时文件夹</strong>。退出时清除练习文件和文件历史，保留完成记录。侧栏页签和格式栏布局只在本窗口练习，其他设置、草稿和待办仍与个人工作区共用。</p>
+<p>用「文件 &gt; 返回沙盒首页」或「查看学习路线」回到引导，文件照旧。要留下成果，先选「文件 &gt; 把练习另存到…」并选择沙盒外的目录。只有确认「重置沙盒…」才会换成一套新样例。</p>
+<p>如果练习文件之间有符号链接，另存后会指向副本中的对应文件。链接到沙盒外的文件仍指向原处，外部文件不会复制进来。</p>
 <p>沙盒的每个文件夹都有一篇「说明」用来读，一篇或多篇「练习」用来做。沙盒最上面的「学习路线」按推荐顺序列出所有练习，每篇后面都显示「已完成题数/当前总题数」。例如，一篇练习有 16 道题，第一次打开前就会显示 0/16。如果你做完了旧版的 12 道题，新版又加了 4 道，学习路线会直接显示 12/16。「24 快捷键」文件夹给<a href="20-shortcuts.html">快捷键</a>里的每一个快捷键都出了一道题，分成几组：学到哪个功能，就把那一组练了。</p>
 <ul>
 <li>每道题是一个框，标题旁写着「待做」。照着做，在题目下面改笔记或者在软件里操作：所有核对都满足时，框变绿，写着「✓ 完成」。</li>
 <li>要按键的题核对的是那个键按过了，题目写了文件名的，还要那个文件在前面。菜单的快捷键也算；题目要的是某个命令时，从菜单或命令面板执行也算。</li>
 <li>悬停预览里也能看到每道题的状态。预览只显示上次核对的结果，不会重新核对答案或记录进度。</li>
 <li>状态栏右边的「练习」显示当前笔记做了几道。点它跳到下一道没做的。</li>
-<li>做过的题 Stemma 会记住。沙盒每次打开都是新的，以前做过的题标成「做过」，再做一遍就变绿。「帮助 &gt; 重置练习进度…」全部忘掉。</li>
+<li>「完成」表示本次核对通过，「做过」表示过去通过。用「帮助 &gt; 重置练习进度…」只清除选中范围的历史，默认选中沙盒。它会保留笔记和答案。选择个人文件夹前，请核对文件夹路径和已完成题数。原答案仍满足条件时会再次计入。</li>
 <li>少数题下面折叠着「提示」，点一下展开。</li>
 </ul>
 <h2 id="自己写练习" data-translation="writing-your-own">自己写练习</h2>
@@ -175,16 +178,17 @@ $y = a\sqrt{x^2} = ax$
 <li><code>outline:pdf-bookmark</code> 核对点击 PDF 大纲书签，<code>tab:show-in-tree</code> 核对从标签页定位文件。</li>
 <li><code>settings:run</code>、<code>settings:latex</code> 核对进入对应设置页，<code>panel-hidden:functions</code> 核对从页签菜单隐藏函数，<code>panels:reset</code> 和 <code>format-bar:reset</code> 核对恢复侧栏布局和笔记格式栏按钮。</li>
 <li><code>panels:overflow</code> 核对从任一侧栏的 <strong>…</strong> 列表中选中页签。只展开列表或用快捷键切换页签都不计入。</li>
+<li><code>panels:expand</code> 核对点击右侧栏的斜向双箭头进入全屏。<code>manual:last-result</code> 核对手册搜索有多项结果时按回车打开最后一项。</li>
 </ul>
 </div>
         <nav class="pager"><a href="22-drawing.html"><small>← 上一章</small>画板</a><a href="24-timer.html"><small>下一章 →</small>计时器</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/23-exercises.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/23-exercises.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#新手引导">新手引导</a><a class="level-2" href="#沙盒里的练习">沙盒里的练习</a><a class="level-2" href="#自己写练习">自己写练习</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

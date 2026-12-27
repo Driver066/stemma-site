@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>草稿栏 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 草稿栏 · 打开 / 草稿会一直留着 / 清空 / 另存为文档 / 画图 / 计算器 / 结构式 / 代码 / Markdown / 画板">
+<title>草稿栏 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 草稿栏 · 打开 / 草稿会一直留着 / 清空 / 另存为文档 / 画图 / 计算器 / 结构式 / 代码 / Markdown / 画板">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/21-scratchpad.html">
-<meta property="og:title" content="草稿栏 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 草稿栏 · 打开 / 草稿会一直留着 / 清空 / 另存为文档 / 画图 / 计算器 / 结构式 / 代码 / Markdown / 画板">
+<meta property="og:title" content="草稿栏 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 草稿栏 · 打开 / 草稿会一直留着 / 清空 / 另存为文档 / 画图 / 计算器 / 结构式 / 代码 / Markdown / 画板">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -28,11 +28,14 @@
       <article class="reader"><div class="kicker">使用手册　 /　21</div><h1>草稿栏</h1>
         <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#草稿会一直留着">草稿会一直留着</a><a class="level-2" href="#清空">清空</a><a class="level-2" href="#另存为文档">另存为文档</a><a class="level-2" href="#画图">画图</a><a class="level-2" href="#计算器">计算器</a><a class="level-2" href="#结构式">结构式</a><a class="level-2" href="#代码">代码</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#画板">画板</a></div></details>
         <div class="prose"><p>草稿是右侧栏里的几个页签，放用完就丢的东西：随手画的图、算一下的数、一个结构式、想试试的一段代码、随手的草图，或者拷到旁边的题干。它不属于哪篇笔记，打开别的文件夹也还在。所有窗口共用同一个草稿栏：在一个窗口里算完的数、画的结构式，到另一个窗口打开草稿栏就能接着用，改动会马上同步过去。</p>
+<p>在沙盒中，侧栏页签的位置和隐藏状态可以临时练习。草稿内容仍然共用，清空前请先把想保留的内容另存到沙盒外。</p>
 <h2 id="打开" data-translation="opening-it">打开</h2>
 <ul>
 <li>点标题栏右上角、设置按钮左边的右侧栏按钮，或者按 Cmd+Opt+\，或者用菜单「视图 &gt; 显示或隐藏右侧栏」。草稿页签默认排在细竖线后面，放不下的可以点行尾的 <strong>…</strong> 找到。草稿页签也可以拖到左侧栏，见<a href="01-getting-started.html#整理侧栏页签">整理侧栏页签</a>。</li>
 <li>每个页签有自己的键：Ctrl+Opt+1 画图、2 计算器、3 结构式、4 代码、5 Markdown、6 画板（Windows 和 Linux：Ctrl+Alt+Shift+1–6）。页签已经在前面时再按一次，草稿栏就收起来。</li>
 <li>拖动右侧栏左边的边可以调宽，双击这条边回到默认宽度。每个页签的宽度分别记住。</li>
+<li>窗口变窄时，两侧栏一起为正文留出空间，拉宽后恢复原来的宽度。放大界面后空间特别小时，右侧栏暂时只留展开和关闭按钮，左侧栏仍可用。</li>
+<li>在右侧打开画板、结构式草稿、画图草稿、Markdown 草稿或网页，点右上角的斜向双箭头可全屏使用该工具。它只占用正文和右侧栏。左侧栏保持原样。点「退出全屏」回到并排布局，或在左侧打开文件回到正文。</li>
 </ul>
 <h2 id="草稿会一直留着" data-translation="drafts-stay">草稿会一直留着</h2>
 <ul>
@@ -90,7 +93,7 @@
 <p>和打开结构式文件时一样是 Ketcher 编辑器，ChemDraw 的快捷键和<a href="18-chemistry.html">孤对电子、箭头工具</a>都能用。上方的「插入笔记」把画好的结构作为 <code>smiles</code> 代码块放到当前笔记的光标处（只带结构本身，不带电子标注）。深色主题下这一页也是深色，工具栏里半黑半白的圆形按钮切换浅色或深色（见<a href="18-chemistry.html#深色和浅色">化学</a>）。</p>
 <h2 id="代码" data-translation="code">代码</h2>
 <ul>
-<li><strong>Notebook</strong>：可选 Python、Java (JShell) 或已安装的 C、C++ 内核，另存为笔记本时保留所选标准。各单元格共用一个内核，用法和<a href="12-notebooks.html">Notebook</a>一样，Shift+Enter 运行并到下一格。内核在打开的文件夹里启动，可以直接读那里的文件。清空草稿时内核也会重启。</li>
+<li><strong>Notebook</strong>：可选 Python、Java (JShell) 或已安装的 C、C++ 内核，另存为笔记本时保留所选标准。各单元格共用一个内核，用法和<a href="12-notebooks.html">Notebook</a>一样，Shift+Enter 运行并到下一格。「未启动」表示运行第一格时才会启动内核。内核在打开的文件夹里启动，可以直接读那里的文件。清空草稿时内核也会重启。</li>
 <li>Java 程序可以只写 <code>System.out.println(42);</code>。另存为文档时会在 <code>StemmaDraft.java</code> 里补上主程序，草稿原文保持不变。写了公开类时，建议的文件名跟随类名。</li>
 <li><strong>程序</strong>：一段 Python、Java、C 或 C++，按「运行」或 Cmd/Ctrl+Enter 运行，输出在下方的输出面板，有输入时也在那里输入。同样在打开的文件夹里运行。</li>
 </ul>
@@ -106,13 +109,13 @@
 <p>和打开<a href="22-drawing.html">画板</a>文件时一样的 Excalidraw 白板，画不需要单独存成文件的草图。「插入笔记」把它存成当前笔记附件文件夹里的 <code>.excalidraw</code> 文件，并嵌入到光标处。</p>
 </div>
         <nav class="pager"><a href="20-shortcuts.html"><small>← 上一章</small>快捷键</a><a href="22-drawing.html"><small>下一章 →</small>画板</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/21-scratchpad.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/21-scratchpad.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#打开">打开</a><a class="level-2" href="#草稿会一直留着">草稿会一直留着</a><a class="level-2" href="#清空">清空</a><a class="level-2" href="#另存为文档">另存为文档</a><a class="level-2" href="#画图">画图</a><a class="level-2" href="#计算器">计算器</a><a class="level-2" href="#结构式">结构式</a><a class="level-2" href="#代码">代码</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#画板">画板</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

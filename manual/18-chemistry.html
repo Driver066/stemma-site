@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>化学 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 化学 · 写化学式和方程式 / 配平检查 / 摩尔质量 / 周期表 / 结构式 / 深色和浅色 / 孤对电子、电荷和弯箭头 / ChemDraw 快捷键 / 在笔记里 / SMILES / 3D / 从 ChemDraw 粘贴 / 有效数字 / 不确定度 / 结果的单位">
+<title>化学 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 化学 · 写化学式和方程式 / 配平检查 / 摩尔质量 / 周期表 / 结构式 / 深色和浅色 / 孤对电子、电荷和弯箭头 / ChemDraw 快捷键 / 在笔记里 / SMILES / 3D / 从 ChemDraw 粘贴 / 有效数字 / 不确定度 / 结果的单位">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/18-chemistry.html">
-<meta property="og:title" content="化学 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 化学 · 写化学式和方程式 / 配平检查 / 摩尔质量 / 周期表 / 结构式 / 深色和浅色 / 孤对电子、电荷和弯箭头 / ChemDraw 快捷键 / 在笔记里 / SMILES / 3D / 从 ChemDraw 粘贴 / 有效数字 / 不确定度 / 结果的单位">
+<meta property="og:title" content="化学 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 化学 · 写化学式和方程式 / 配平检查 / 摩尔质量 / 周期表 / 结构式 / 深色和浅色 / 孤对电子、电荷和弯箭头 / ChemDraw 快捷键 / 在笔记里 / SMILES / 3D / 从 ChemDraw 粘贴 / 有效数字 / 不确定度 / 结果的单位">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -111,7 +111,7 @@
 <h3 id="深色和浅色" data-translation="dark-and-light">深色和浅色</h3>
 <p>应用是深色主题时，结构式编辑器也是深色：白底变成近黑，键和碳变成浅色，各元素保留原来的颜色，只调亮到在深色底上看得清（氯、硫、氟这些浅色元素不会变暗）。上方工具栏立方体旁边那个半黑半白的圆形按钮可以单独把这个编辑器换成浅色或深色，草稿栏的结构式页也有；换主题或改设置后，各编辑器回到设置的样子。想在深色主题下一直用白底，在「设置 &gt; 外观」里打开「深色主题下结构式编辑器用浅色」。笔记里嵌入的结构式图和导出的 PDF 不受影响。</p>
 <h3 id="孤对电子电荷和弯箭头" data-translation="lone-pairs-charges-and-curved-arrows">孤对电子、电荷和弯箭头</h3>
-<p>Ketcher 不画的东西在编辑器右下角的工具条上：</p>
+<p>画布下方的工具条用来标电子和画箭头。选中工具后，左端会提示怎么用。把指针停在按钮上可看完整说明。窗口变窄时，按钮会换行，右边的元素栏仍可用。在右侧栏的结构式草稿里，点右上角的斜向双箭头，可以展开画布。</p>
 <ul>
 <li><strong>孤对电子</strong>：按价电子、电荷、键和氢的个数，自动显示每个原子的孤对电子：醇的氧上两对，卤离子上三对，大多数碳上没有。旁边的按钮切换画成两个点还是一条短线。</li>
 <li>孤对电子工具：点原子加一对，点已有的一对去掉它；单电子工具：点原子加一个电子，用于自由基或路易斯电子式。这样改过的原子按手放的位置保存，不再自动计数。</li>
@@ -389,13 +389,13 @@ unknown: 0.150, 0.153, 0.149
 <p>导出 LaTeX 时，用到 <code>\ce</code> 或 <code>\pu</code> 的笔记会自动加上 <code>\usepackage[version=4]{mhchem}</code>。</p>
 </div>
         <nav class="pager"><a href="17-browser.html"><small>← 上一章</small>浏览器</a><a href="19-settings.html"><small>下一章 →</small>设置</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/18-chemistry.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/18-chemistry.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#写化学式和方程式">写化学式和方程式</a><a class="level-2" href="#配平检查">配平检查</a><a class="level-2" href="#摩尔质量">摩尔质量</a><a class="level-2" href="#周期表">周期表</a><a class="level-2" href="#结构式">结构式</a><a class="level-3" href="#深色和浅色">深色和浅色</a><a class="level-3" href="#孤对电子电荷和弯箭头">孤对电子、电荷和弯箭头</a><a class="level-3" href="#chemdraw-快捷键">ChemDraw 快捷键</a><a class="level-3" href="#在笔记里">在笔记里</a><a class="level-3" href="#smiles">SMILES</a><a class="level-3" href="#3d">3D</a><a class="level-3" href="#从-chemdraw-粘贴">从 ChemDraw 粘贴</a><a class="level-2" href="#有效数字">有效数字</a><a class="level-3" href="#不确定度">不确定度</a><a class="level-3" href="#结果的单位">结果的单位</a><a class="level-2" href="#公式包">公式包</a><a class="level-2" href="#ice-表">ICE 表</a><a class="level-2" href="#试剂表">试剂表</a><a class="level-2" href="#标准曲线">标准曲线</a><a class="level-2" href="#tlc-薄层板">TLC 薄层板</a><a class="level-2" href="#单位">单位</a><a class="level-2" href="#导出">导出</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

@@ -1,5 +1,5 @@
 Stemma © 2026 Xiaocheng Zhu · GPL-3.0-or-later
-Manual, logo, coursework screenshots and rendered examples from https://github.com/Driver066/stemma/tree/v0.16.1
+Manual, logo, coursework screenshots and rendered examples from https://github.com/Driver066/stemma/tree/v0.16.2
 Original bilingual essay and writing screenshots from Stemma 0.16.1 for this website.
 
 KaTeX

@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>编辑笔记 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 编辑笔记 · 编辑和阅读模式 / 标题和属性 / 拖动移动块 / 格式辅助栏 / 自定义格式栏 / Markdown 菜单 / 右键菜单 / 文字颜色 / 居中 / 粘贴网址变成链接 / 括号和引号 / 多光标和列选择 / 表格 / 多选与列对齐 / 填充、排序与统计 / ">
+<title>编辑笔记 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 编辑笔记 · 编辑和阅读模式 / 标题和属性 / 拖动移动块 / 格式辅助栏 / 自定义格式栏 / Markdown 菜单 / 右键菜单 / 文字颜色 / 居中 / 粘贴网址变成链接 / 括号和引号 / 多光标和列选择 / 表格 / 多选与列对齐 / 填充、排序与统计 / ">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/02-editing.html">
-<meta property="og:title" content="编辑笔记 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 编辑笔记 · 编辑和阅读模式 / 标题和属性 / 拖动移动块 / 格式辅助栏 / 自定义格式栏 / Markdown 菜单 / 右键菜单 / 文字颜色 / 居中 / 粘贴网址变成链接 / 括号和引号 / 多光标和列选择 / 表格 / 多选与列对齐 / 填充、排序与统计 / ">
+<meta property="og:title" content="编辑笔记 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 编辑笔记 · 编辑和阅读模式 / 标题和属性 / 拖动移动块 / 格式辅助栏 / 自定义格式栏 / Markdown 菜单 / 右键菜单 / 文字颜色 / 居中 / 粘贴网址变成链接 / 括号和引号 / 多光标和列选择 / 表格 / 多选与列对齐 / 填充、排序与统计 / ">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -47,7 +47,8 @@
 <p>想在正文里原样显示反引号、星号等符号，可以在前面加反斜杠。例如，写成 <code>Ctrl+Shift+\`</code>，快捷键里的反引号就不会和后面命令的反引号配对。实时预览里，光标移到这个符号旁边时会显示反斜杠，移开后它就隐藏。行内代码和代码块里的反斜杠原样保留。</p>
 <h2 id="标题和属性" data-translation="title-and-properties">标题和属性</h2>
 <ul>
-<li>笔记上方的大标题就是文件名，点进去改，按回车后文件跟着改名。不想显示它，在「设置 &gt; 编辑器」里关掉「在笔记上方显示标题」。</li>
+<li>「设置 &gt; 编辑器 &gt; 在笔记上方显示标题」会把文件名放在正文上方。在编辑模式下点进文件名，改好后按回车即可重命名。</li>
+<li>「同名时合并标题」默认开启。例如 <code>实验记录.md</code> 的正文以 <code># 实验记录</code> 开头，就只显示这个一级标题。开头的属性和空行不影响判断。修改正文标题只改笔记内容，要改文件名请右键点文件页签，选「重命名…」。想始终看到文件名，关闭合并选项。</li>
 <li>文件开头 <code>---</code> 之间是属性（YAML），实时预览里显示成属性表。</li>
 </ul>
 <h2 id="拖动移动块" data-translation="dragging-blocks">拖动移动块</h2>
@@ -251,7 +252,8 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <li>LaTeX 文件里，块是一个段落（空行隔开），段落里开始或结束了环境（如 <code>\begin{equation}</code>）时会扩到整个环境；节按 <code>\section</code>、<code>\subsection</code> 等划分。</li>
 <li>Python、Java、C 和 C++ 文件里，块是光标所在的函数或类（最内层，连同装饰器、<code>template</code> 行），节是最外层的类或函数。不在任何函数里时，块是不隔空行的那几行，节是前后两个定义之间的代码。</li>
 <li><strong>打字机滚动</strong>：在菜单「视图 &gt; 打字机滚动」或设置里打开后，专注模式下正在输入的那一行保持在编辑器中间。用鼠标点别处时文字不跟着跳。</li>
-<li>这三项都在「设置 &gt; 编辑器 &gt; 专注模式」里，所有窗口和标签页共用。Notebook、链接悬浮预览和草稿栏不变暗。</li>
+<li>在 <a href="12-notebooks.html#专注模式">Notebook</a> 里，「块」是选中的单元格和它的输出，「节」按 Markdown 标题划分。</li>
+<li>这三项都在「设置 &gt; 编辑器 &gt; 专注模式」里，所有窗口和标签页共用。链接悬浮预览和草稿栏不变暗。</li>
 </ul>
 <h2 id="保存" data-translation="saving">保存</h2>
 <p>默认不自动保存：改了没存的文件，标签页上的 × 变成圆点，状态栏左边显示「有未保存的更改」。用 Cmd/Ctrl+S 保存当前文件，「文件 &gt; 全部保存」保存所有打开的文件。</p>
@@ -267,7 +269,7 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <h3 id="闪退后恢复" data-translation="recovering-after-a-crash">闪退后恢复</h3>
 <p>没保存的修改每隔两秒会另外留一份在 Stemma 自己的数据里（不碰你的文件），不管开没开自动保存。Stemma 闪退、被强制退出或者断电后，下次打开这个文件夹会问：</p>
 <ul>
-<li><strong>恢复</strong>：这些文件在标签页里打开，修改放回去，但还没保存（标签页上是圆点）。看过没问题再按 Cmd/Ctrl+S（开了自动保存的话会照常自动存上）。文件在闪退之后被别的程序改过的话，标签页顶上会显示「这个文件在 Stemma 之外被修改了」，不会自动存，由你选「保留我的版本」还是「从磁盘重新加载」；文件已经不在了，就按留下的修改重新写出来。</li>
+<li><strong>恢复</strong>：这些文件在标签页里打开，修改放回去，但还没保存（标签页上是圆点）。看过没问题再按 Cmd/Ctrl+S（开了自动保存的话会照常自动存上）。文件在闪退之后被别的程序改过的话，标签页顶上会显示「这个文件在 Stemma 之外被修改了」，不会自动存，可以先<a href="16-organizing.html#保存冲突">比较差异</a>，再决定另存副本、覆盖或从磁盘重新加载；文件已经不在了，就按留下的修改重新写出来。</li>
 <li><strong>丢弃修改</strong>：留下的修改删掉，文件保持原样。</li>
 <li><strong>以后再说</strong>：先不管，下次打开这个文件夹再问。</li>
 </ul>
@@ -331,13 +333,13 @@ word-limit: 1800         # 上限，超过变红
 <p>中文键名也行：<code>目标字数</code>、<code>字数上限</code>、<code>目标页数</code>、<code>每页字数</code>、<code>字数不计</code>。数字里的千分位逗号（<code>1,500</code>）会被忽略。鼠标停在状态栏的字数上，会说明目标来自哪里、哪些没算。选中文字时仍然显示选中部分的字数。</p>
 </div>
         <nav class="pager"><a href="01-getting-started.html"><small>← 上一章</small>入门</a><a href="03-math.html"><small>下一章 →</small>公式与 snippet</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/02-editing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/02-editing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#编辑和阅读模式">编辑和阅读模式</a><a class="level-2" href="#标题和属性">标题和属性</a><a class="level-2" href="#拖动移动块">拖动移动块</a><a class="level-2" href="#格式辅助栏">格式辅助栏</a><a class="level-3" href="#自定义格式栏">自定义格式栏</a><a class="level-2" href="#markdown-菜单">Markdown 菜单</a><a class="level-2" href="#右键菜单">右键菜单</a><a class="level-2" href="#文字颜色">文字颜色</a><a class="level-2" href="#居中">居中</a><a class="level-2" href="#粘贴网址变成链接">粘贴网址变成链接</a><a class="level-2" href="#括号和引号">括号和引号</a><a class="level-2" href="#多光标和列选择">多光标和列选择</a><a class="level-2" href="#表格">表格</a><a class="level-3" href="#多选与列对齐">多选与列对齐</a><a class="level-3" href="#填充排序与统计">填充、排序与统计</a><a class="level-3" href="#实验数据分析与快速填充">实验数据分析与快速填充</a><a class="level-2" href="#查找和替换">查找和替换</a><a class="level-2" href="#中英文之间加空格">中英文之间加空格</a><a class="level-2" href="#标题路径">标题路径</a><a class="level-2" href="#专注模式">专注模式</a><a class="level-2" href="#保存">保存</a><a class="level-3" href="#闪退后恢复">闪退后恢复</a><a class="level-2" href="#查词典和同义词">查词典和同义词</a><a class="level-2" href="#朗读校对">朗读校对</a><a class="level-2" href="#字数统计">字数统计</a><a class="level-3" href="#字数目标">字数目标</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

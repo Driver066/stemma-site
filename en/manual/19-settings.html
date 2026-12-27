@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Settings · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Settings · Color themes, note colors and fonts / Motion / Searching the settings / Where settings are kept">
+<title>Settings · Stemma Manual</title><meta name="description" content="Stemma v0.16.2 · Settings · Color themes, note colors and fonts / Motion / Searching the settings / Where settings are kept">
 <link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/19-settings.html">
-<meta property="og:title" content="Settings · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Settings · Color themes, note colors and fonts / Motion / Searching the settings / Where settings are kept">
+<meta property="og:title" content="Settings · Stemma Manual"><meta property="og:description" content="Stemma v0.16.2 · Settings · Color themes, note colors and fonts / Motion / Searching the settings / Where settings are kept">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
 <link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <div class="manual-head"><b>Manual</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -138,14 +138,14 @@
 </table></div>
 <p><strong>Different themes for light and dark</strong> splits the picker into Light theme and Dark theme, one theme each, such as Paper in light and Catppuccin Mocha in dark. Each card then shows only that look, under that look's own name (Glacier, Nebula, Latte, Mocha, Graph paper, Chalkboard…). Both start from the theme you had; turned off, the theme of the look showing now stays for both. Until you turn it on, both looks keep the same theme, as before.</p>
 <p>The theme colors the whole app: the sidebars, tabs, code, callouts, the lines of plots, the terminal and notebook output, and the paper of the structure editor, drawing boards and 3D molecules. Graph and Chalk adds a grid or chalk dust to notes. Tracing Paper and Blueprint adds fine ticks along the edges of notes.</p>
-<p>Headings, callouts, tabs, outline markers, drafts, notebooks and manual chapters follow the theme. The illustration to the right of a note title changes with the theme and the light or dark look. It disappears in narrow panes, when you hide the title, and in focus mode.</p>
-<p>You can control the following items separately in Settings &gt; Appearance. Focus mode hides them all. The illustrations stay out of your files and exported PDFs keep their white background.</p>
+<p>In <strong>Settings &gt; Appearance &gt; Theme decorations</strong>, turn off Callout frames to keep collapsible callouts with a plain border. Note title ornaments and Heading ornaments are separate, so you can keep the picture in the corner while removing the flourish below the title. Paper patterns, tabs, files and outline, drafts, notebook cells, the code editor and the manual also have their own switches. These choices apply across themes and both looks. Your colors and font choices stay in place.</p>
+<p>Under <strong>Appearance &gt; Illustrations</strong>, each picture has a <strong>Show</strong> switch and an <strong>Animate</strong> switch. Turn off Animate to keep a still picture. Hiding a picture remembers your motion choice for the next time you show it. Pictures stay out of your files and exported PDFs. Focus mode temporarily hides all three pictures and code navigation.</p>
 <ul>
+<li><strong>Note corner illustration</strong> sits beside the title and disappears in narrow panes or when you hide the title.</li>
 <li><strong>Illustration below files and outline</strong> uses the space left below the list. A long list gets the whole panel.</li>
-<li><strong>Note endpiece</strong> adds a small illustration below the last line.</li>
-<li><strong>Note corner motion</strong> lets the illustration beside the title move occasionally. Turn it off to keep the picture still without changing other <a href="19-settings.html#motion">motion</a>.</li>
-<li><strong>Code navigation</strong> shows nearby functions and comments along the right edge of wide Python, C, C++ and Java editors. Hover over a number to see its label, or click to jump to that line. The button at the top right of the editor also toggles navigation.</li>
+<li><strong>Note endpiece</strong> sits below the last line of a note or Markdown draft. Scroll to the end to see it.</li>
 </ul>
+<p>Under Appearance &gt; Theme, <strong>Code navigation</strong> shows nearby functions and comments along the right edge of wide Python, C, C++ and Java editors. Hover over a number to see its label, or click to jump to that line. The button at the top right of the editor also toggles navigation.</p>
 <p><strong>Note colors</strong>, as with Obsidian's Style Settings plugin, change single colors over the theme: the accent, the note title, headings 1 to 6, bold, italics, math, links and highlights. Pick the light or the dark look first: each keeps its own. A color you changed has a Follow the theme button beside it, which gives it back to the theme.</p>
 <p><strong>LaTeX syntax highlighting</strong> lets you change the colors of structure commands, environment names, general and math commands, math content, delimiters and alignment, reference keys and comments. Choose Light or Dark and change a swatch to see the sample update. Follow the theme resets one color. Follow the theme for all resets all LaTeX colors for that look.</p>
 <p><strong>Fonts</strong> pick one font each for Latin text, Chinese text, headings and code. These come with Stemma, with nothing to install:</p>
@@ -179,7 +179,8 @@
 <p>Choose <strong>LXGW WenKai</strong> for Chinese text or Headings to show the <strong>LXGW WenKai bold stroke</strong> slider above the font sample. Drag it to compare the bold Chinese characters in 角动量 with the adjacent Latin letters. Only bold Chinese characters set in WenKai get a thicker stroke. It follows the text color. Headings set to Same as the text follow the Chinese text font.</p>
 <p>The width scales with the font size. The default of <code>0.025 em</code> adds a 0.4 pixel stroke at 16 pixels. Choose a width from 0 to 0.050 em. Set it to 0 to use the font's original bold or click Reset to return to 0.025 em. Stemma remembers the width when you switch fonts.</p>
 <h2 id="motion" data-translation="动效">Motion</h2>
-<p>Click in a note with the title in view and pause for at least four seconds. The Christmas ornaments sway, a firework opens above 2027, or a kitten blinks. In a split, only the focused note moves. Typing, choosing an input method candidate or dragging a selection brings the picture to rest. Depending on the theme, gestures are at least 18 to 36 seconds apart.</p>
+<p>Click in a note and pause for at least four seconds. Visible illustrations with Animate on take turns, one at a time, with at least 18 seconds between gestures. In a split, only the focused editor and the sidebar participate. Typing, composing text, scrolling or dragging a selection brings the picture to rest.</p>
+<p>To watch the sidebar first, turn on Animate only for the illustration below files and outline. In Catppuccin Latte, watch the sleeping kitten breathe as steam rises from the cup. In Christmas, the lights come on one row at a time.</p>
 <p>Stemma also gives feedback as you work.</p>
 <ul>
 <li>A result written by Shift+Cmd/Ctrl+E (or worked out by SymPy) lights up for a moment, with a small tick after it.</li>
@@ -188,21 +189,21 @@
 <li>With Save automatically off, the tab's close button turns into a tick for a moment after Cmd/Ctrl+S.</li>
 <li>When a pomodoro focus session ends, the timer in the status bar shows &quot;Focus done&quot; with a leaf for a few seconds.</li>
 </ul>
-<p>In Appearance &gt; Motion, <strong>Motion</strong> defaults to Follow the system. Choose On for full motion. Reduced keeps the color changes, and Off hides the marks and the specks on the timer ring. Both keep note corners still, as does Follow the system when your system asks for less motion.</p>
+<p>In Appearance &gt; Motion, <strong>Motion</strong> defaults to Follow the system. Choose On for full motion. Reduced keeps the color changes, and Off hides the marks and the specks on the timer ring. Both keep all three pictures still, as does Follow the system when your system asks for less motion.</p>
 <p>For <strong>Pomodoro picture</strong>, choose the <a href="24-timer.html#the-focus-forest">focus forest</a>, the squares alone, or none.</p>
 <h2 id="searching-the-settings" data-translation="搜索设置">Searching the settings</h2>
 <p>The box above the list of sections searches all of them at once. Every word typed has to be found, in the name of a setting, in its explanation, or in the title of its group or section (&quot;save&quot; lists everything that happens on Save, &quot;dark&quot; everything about the dark look). Chinese names are also found by the first letters of their pinyin. The settings found can be changed right there; Open this page beside a section goes to the whole section, and Escape clears the search.</p>
 <h2 id="where-settings-are-kept" data-translation="设置存在哪里">Where settings are kept</h2>
-<p>Settings belong to this computer, not to a folder: another folder or the sandbox uses the same settings. A vault's own settings (where attachments go, the templates folder, Callout Manager) are read from its <code>.obsidian/</code> folder and never changed.</p>
+<p>Settings are shared across folders on this computer. In the sandbox, Appearance &gt; Sidebar tabs and Editor &gt; Format bar buttons (including format bar visibility) are temporary. Restore my layout or leave the sandbox to return to your personal settings. Restore Default Layout uses the factory order. To keep your choices, confirm Apply to my settings… for that group only. A vault's own settings (where attachments go, the templates folder, Callout Manager) are read from its <code>.obsidian/</code> folder and never changed.</p>
 </div>
         <nav class="pager"><a href="18-chemistry.html"><small>← Previous</small>Chemistry</a><a href="20-shortcuts.html"><small>Next →</small>Keyboard shortcuts</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/19-settings.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/en/19-settings.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
       <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#color-themes-note-colors-and-fonts">Color themes, note colors and fonts</a><a class="level-2" href="#motion">Motion</a><a class="level-2" href="#searching-the-settings">Searching the settings</a><a class="level-2" href="#where-settings-are-kept">Where settings are kept</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
-<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

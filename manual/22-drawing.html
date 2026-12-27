@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>画板 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 画板 · 画板文件 / 在白板上画 / 在笔记里 / Obsidian 的画板 / 画板上的公式 / 草稿栏里">
+<title>画板 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 画板 · 画板文件 / 在白板上画 / 在笔记里 / Obsidian 的画板 / 画板上的公式 / 草稿栏里">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/22-drawing.html">
-<meta property="og:title" content="画板 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 画板 · 画板文件 / 在白板上画 / 在笔记里 / Obsidian 的画板 / 画板上的公式 / 草稿栏里">
+<meta property="og:title" content="画板 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 画板 · 画板文件 / 在白板上画 / 在笔记里 / Obsidian 的画板 / 画板上的公式 / 草稿栏里">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -38,6 +38,7 @@
 <h2 id="在白板上画" data-translation="drawing-on-the-board">在白板上画</h2>
 <ul>
 <li>工具图标右下角标着快捷键。把鼠标停在图标上还能看到数字键，例如 A 和 5 都能画箭头。拖动画直线，逐点点击画折线，再按 A 切换箭头类型。按 V 或 1 回到选择，双击空白处可以写字。分屏或草稿栏太窄时，工具会自动换行。</li>
+<li>画板在右侧栏时，点右上角的斜向双箭头可以全屏画图，左侧文件树仍然可用。点「退出全屏」回到笔记旁边继续画，刚才的笔画和撤销记录都保留。</li>
 <li>其他常用快捷键有 R 矩形、D 菱形、O 椭圆、L 直线、P 画笔、T 文字、9 图片和 E 橡皮。</li>
 <li>按住空格拖动，或者按住中键拖动，平移白板；Cmd/Ctrl+滚轮缩放。Cmd/Ctrl+Z 撤销，Cmd/Ctrl+Shift+Z 重做。</li>
 <li>图片可以粘贴或拖到白板上。点画板的 ☰ 菜单可以把画板导出成 PNG 或 SVG 图片、换背景色。书本图标是 Excalidraw 的素材库。</li>
@@ -71,13 +72,13 @@
 <p>草稿栏的「画板」页签（Ctrl+Opt+6，Windows 和 Linux：Ctrl+Alt+Shift+6）是不用存文件的白板，见<a href="21-scratchpad.html#画板">草稿栏</a>。</p>
 </div>
         <nav class="pager"><a href="21-scratchpad.html"><small>← 上一章</small>草稿栏</a><a href="23-exercises.html"><small>下一章 →</small>练习和新手引导</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/22-drawing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/22-drawing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#画板文件">画板文件</a><a class="level-2" href="#在白板上画">在白板上画</a><a class="level-2" href="#在笔记里">在笔记里</a><a class="level-2" href="#obsidian-的画板">Obsidian 的画板</a><a class="level-2" href="#画板上的公式">画板上的公式</a><a class="level-2" href="#草稿栏里">草稿栏里</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

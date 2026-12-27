@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>入门 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 入门 · 打开文件夹 / 界面 / 状态栏 / 通知 / 命令面板 / 整理侧栏页签 / 标签页 / 同一文件并排看 / 测试沙盒 / 检查运行环境 / 语言和外观">
+<title>入门 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 入门 · 打开文件夹 / 界面 / 状态栏 / 通知 / 命令面板 / 整理侧栏页签 / 标签页 / 同一文件并排看 / 测试沙盒 / 检查运行环境 / 语言和外观">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/01-getting-started.html">
-<meta property="og:title" content="入门 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 入门 · 打开文件夹 / 界面 / 状态栏 / 通知 / 命令面板 / 整理侧栏页签 / 标签页 / 同一文件并排看 / 测试沙盒 / 检查运行环境 / 语言和外观">
+<meta property="og:title" content="入门 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 入门 · 打开文件夹 / 界面 / 状态栏 / 通知 / 命令面板 / 整理侧栏页签 / 标签页 / 同一文件并排看 / 测试沙盒 / 检查运行环境 / 语言和外观">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -27,10 +27,11 @@
       </aside>
       <article class="reader"><div class="kicker">使用手册　 /　01</div><h1>入门</h1>
         <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#打开文件夹">打开文件夹</a><a class="level-2" href="#界面">界面</a><a class="level-2" href="#状态栏">状态栏</a><a class="level-2" href="#通知">通知</a><a class="level-2" href="#命令面板">命令面板</a><a class="level-2" href="#整理侧栏页签">整理侧栏页签</a><a class="level-2" href="#标签页">标签页</a><a class="level-2" href="#同一文件并排看">同一文件并排看</a><a class="level-2" href="#测试沙盒">测试沙盒</a><a class="level-2" href="#检查运行环境">检查运行环境</a><a class="level-2" href="#语言和外观">语言和外观</a></div></details>
-        <div class="prose"><p>Stemma 是写数学、物理和编程作业的编辑器：笔记用 Markdown 加 LaTeX 公式，代码可以直接运行。它读写的就是普通文件夹里的普通文件，可以直接打开 Obsidian 库。</p>
+        <div class="prose"><p>Stemma 用来写理工科笔记、作业和实验报告。你可以在 Markdown 里写 LaTeX 公式、核对推导、画分子、<a href="26-labs.html">做虚拟实验</a>，也能在旁边运行代码。文件保存在自己的文件夹里，可以直接打开 Obsidian 库。</p>
 <div class="callout callout-blue" data-callout="tip">
 <div class="callout-title"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 11V7 M8 4v.5 M15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>这份手册</span></div>
-<p>状态栏左下角的「使用手册」随时打开这份手册，菜单「帮助 &gt; Stemma 使用手册」（F1）也可以。左边的搜索框能搜全部章节。想动手试，用「文件 &gt; 打开测试沙盒」，那里每个功能都有能直接改、直接运行的样例。</p>
+<p>状态栏左下角的「使用手册」随时打开这份手册，菜单「帮助 &gt; Stemma 使用手册」（F1）也可以。左边的搜索框能搜全部章节。想动手试，用「文件 &gt; 打开测试沙盒」，那里每个功能都有能直接改、直接运行的样例。<br>
+输入关键词后，用 ↑ 或 ↓ 循环选择结果，按回车读到对应小节。按 Esc 清空搜索和高亮，正文停在刚才读到的位置。</p>
 </div>
 <p>Windows 和 Linux 的「文件」「编辑」「视图」在窗口左上角。窗口放不下的菜单收在这一排末尾的「…」里。按 F10 打开第一个菜单，用方向键移动，回车选择，Esc 返回原来的位置。macOS 沿用屏幕顶部的系统菜单栏。</p>
 <h2 id="打开文件夹" data-translation="opening-a-folder">打开文件夹</h2>
@@ -56,6 +57,9 @@
 </li>
 <li>
 <p>把选中的项目一起拖到树里的文件夹就能移动。右键点选区内任意一行，可以复制路径（每行一条）或移到废纸篓。移动或删除文件夹时，其中的内容会一起处理。如果选中的都是文件，还可以分别在新标签页打开。</p>
+</li>
+<li>
+<p>「移到废纸篓」会检查所选文件和文件夹里的未保存修改，包括绘图、化学结构式和 PDF 批注。默认是「取消」。选「先保存再移入」能保留最后的编辑。选「放弃修改并移入」只能从废纸篓找回已存盘的版本。</p>
 </li>
 <li>
 <p>新建文件：Cmd/Ctrl+N，或者在文件树上右键。文件名不写扩展名时建成笔记（<code>.md</code>）。</p>
@@ -189,8 +193,10 @@
 </ul>
 <p>两个视图都能编辑，改一边另一边马上跟着变，文件只保存一份。关掉其中一个，另一个照常编辑和保存。笔记、代码、LaTeX 这些文本文件都可以这样开；PDF、图片、notebook 不行。</p>
 <h2 id="测试沙盒" data-translation="the-sandbox">测试沙盒</h2>
-<p>「文件 &gt; 打开测试沙盒」会在临时文件夹里放一套样例并打开，每个功能一个文件夹，先读里面的「说明」，再做「练习」：每道题自动核对，做对了就变绿。沙盒里的「学习路线」告诉你先做哪篇，见<a href="23-exercises.html">练习和新手引导</a>。沙盒在你点标题栏的「退出」、打开别的文件夹或退出 Stemma 时整个删除。沙盒用的是你自己的设置，在那里改的设置会保留。</p>
+<p>「文件 &gt; 打开测试沙盒」会打开一份临时样例。按<a href="23-exercises.html">学习路线</a>读「说明」、做「练习」，做完的题会变绿。想复现首页的抛体实验，打开「33 运动、场与波」的第一题，比较 30° 和 60° 两次发射。</p>
+<p>要保留文件，离开前选「文件 &gt; 把练习另存到…」，把副本放在沙盒外。点标题栏的「退出」、打开其他文件夹或退出 Stemma 时，会清除练习文件和文件历史，保留做题进度。侧栏页签和格式栏布局只在沙盒窗口临时调整，其他设置、草稿和待办仍与个人工作区共用。</p>
 <h2 id="检查运行环境" data-translation="checking-what-is-installed">检查运行环境</h2>
+<p>欢迎页先列出可以直接做的事。点「运行代码」或「Notebook」等任务，可以展开相关工具和安装步骤。点「逐项查看」展开完整列表。只需准备当前任务用到的工具。</p>
 <p>写笔记、公式、画图、导出 PDF 不需要装别的东西。运行代码、Notebook、符号计算、编译 LaTeX 要用到电脑上的程序，Stemma 不会假设它们都装好了。「帮助 &gt; 检查运行环境…」（也就是「设置 &gt; 通用 &gt; 运行环境」）会逐项检查：</p>
 <div class="scroll-table" tabindex="0"><table>
 <thead>
@@ -236,6 +242,7 @@
 </table></div>
 <ul>
 <li>找到的显示版本或路径；没找到的标红，点「安装方法」看这台电脑（macOS、Windows 或 Linux）上怎么装，命令旁边有复制按钮，网页链接在系统浏览器里打开。</li>
+<li>「Matplotlib 和 NumPy」会分别列出两个包的版本。如果只找到一个，仍会显示它的版本，并标红缺少的包。「Jupyter 内核」也会这样列出 <code>ipykernel</code> 和 <code>jupyter_client</code>。</li>
 <li>装 Python 包的命令写的是「设置 &gt; 运行」里选的那个 Python 的完整路径，保证装到 Stemma 用的地方。pip 报 externally-managed-environment（Homebrew 或较新 Linux 自带的 Python）时，照提示建一个虚拟环境，再在设置里选它。</li>
 <li>装好后点「重新检查」。刚装的编译器、LaTeX 有时要退出再打开 Stemma 才找得到。</li>
 <li>用哪个 Python、编译器在「设置 &gt; 运行」里选，见<a href="11-running-code.html">运行代码</a>。</li>
@@ -248,13 +255,13 @@
 </ul>
 </div>
         <nav class="pager"><span></span><a href="02-editing.html"><small>下一章 →</small>编辑笔记</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/01-getting-started.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/01-getting-started.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#打开文件夹">打开文件夹</a><a class="level-2" href="#界面">界面</a><a class="level-2" href="#状态栏">状态栏</a><a class="level-2" href="#通知">通知</a><a class="level-2" href="#命令面板">命令面板</a><a class="level-2" href="#整理侧栏页签">整理侧栏页签</a><a class="level-2" href="#标签页">标签页</a><a class="level-2" href="#同一文件并排看">同一文件并排看</a><a class="level-2" href="#测试沙盒">测试沙盒</a><a class="level-2" href="#检查运行环境">检查运行环境</a><a class="level-2" href="#语言和外观">语言和外观</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

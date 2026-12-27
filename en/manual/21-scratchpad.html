@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Scratchpad · Stemma Manual</title><meta name="description" content="Stemma v0.16.1 · Scratchpad · Opening it / Drafts stay / Clearing / Saving as a document / Plot / Calculator / Structure / Code / Markdown / Drawing board">
+<title>Scratchpad · Stemma Manual</title><meta name="description" content="Stemma v0.16.2 · Scratchpad · Opening it / Drafts stay / Clearing / Saving as a document / Plot / Calculator / Structure / Code / Markdown / Drawing board">
 <link rel="icon" href="../../assets/icon.png"><link rel="alternate" hreflang="zh-CN" href="../../manual/21-scratchpad.html">
-<meta property="og:title" content="Scratchpad · Stemma Manual"><meta property="og:description" content="Stemma v0.16.1 · Scratchpad · Opening it / Drafts stay / Clearing / Saving as a document / Plot / Calculator / Structure / Code / Markdown / Drawing board">
+<meta property="og:title" content="Scratchpad · Stemma Manual"><meta property="og:description" content="Stemma v0.16.2 · Scratchpad · Opening it / Drafts stay / Clearing / Saving as a document / Plot / Calculator / Structure / Code / Markdown / Drawing board">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../../assets/katex.min.css"><script defer src="../../assets/index-en.js"></script>
 <link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>Manual</b><small>v0.16.1</small>
+        <div class="manual-head"><b>Manual</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">Contents <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="Search manual" placeholder="Search manual"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -28,11 +28,14 @@
       <article class="reader"><div class="kicker">Manual　 /　21</div><h1>Scratchpad</h1>
         <details class="toc-mobile"><summary>On this page</summary><div class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#drafts-stay">Drafts stay</a><a class="level-2" href="#clearing">Clearing</a><a class="level-2" href="#saving-as-a-document">Saving as a document</a><a class="level-2" href="#plot">Plot</a><a class="level-2" href="#calculator">Calculator</a><a class="level-2" href="#structure">Structure</a><a class="level-2" href="#code">Code</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#drawing-board">Drawing board</a></div></details>
         <div class="prose"><p>The scratchpad is the drafts: tabs of the right sidebar for what you use once and throw away: a quick plot, a sum, a structure, a bit of code to try, a sketch, or a problem copied beside your working. It belongs to no note, and stays when you open another folder. Every window shares the same scratchpad: a sum worked out or a structure drawn in one window is there to go on with in another, and changes show in the other windows as you make them.</p>
+<p>In the sandbox you can practise arranging and hiding sidebar tabs temporarily. Draft contents are still shared. Save anything important outside the sandbox before clearing a draft.</p>
 <h2 id="opening-it" data-translation="打开">Opening it</h2>
 <ul>
 <li>Click the right sidebar button at the top right, left of the settings button, press Cmd+Opt+\, or choose View &gt; Toggle Right Sidebar. By default, drafts follow the thin line. Click <strong>…</strong> at the end of the row to find any that did not fit. You can also drag draft tabs to the left sidebar as described in <a href="01-getting-started.html#arranging-the-sidebar-tabs">Arranging the sidebar tabs</a>.</li>
 <li>Each tab has its own key: Ctrl+Opt+1 plot, 2 calculator, 3 structure, 4 code, 5 Markdown, 6 drawing board (Windows and Linux: Ctrl+Alt+Shift+1–6). Pressing the key of the tab in front hides its sidebar.</li>
 <li>Drag the right sidebar's left edge to make it wider; double-click the edge for the usual width. Each tab keeps its own width.</li>
+<li>Both sidebars make room for the note as the window narrows and regain their widths when it grows. At high zoom the right bar may shrink to its expand and close buttons. The left bar stays available.</li>
+<li>On the right, open the drawing board, structure, plot or Markdown draft, or a web page. Click the diagonal arrows at the top right to fill the editor and right sidebar. The left sidebar stays as it was. Click Exit full screen to return to the side-by-side layout, or open a file from the left to return to the editor.</li>
 </ul>
 <h2 id="drafts-stay" data-translation="草稿会一直留着">Drafts stay</h2>
 <ul>
@@ -90,7 +93,7 @@
 <p>It is the Ketcher editor, as for a structure file, with ChemDraw's keys and the <a href="18-chemistry.html">lone pair and arrow tools</a>. &quot;Insert into note&quot; puts the structure into the note in front, as a <code>smiles</code> block at the cursor (the structure only, without the electrons drawn over it). In the dark theme this page is dark too; the half-filled circle in its toolbar switches it between light and dark (see <a href="18-chemistry.html#dark-and-light">Chemistry</a>).</p>
 <h2 id="code" data-translation="代码">Code</h2>
 <ul>
-<li><strong>Notebook</strong>: Choose Python, Java (JShell), or an installed C or C++ kernel. Saving the notebook retains the selected standard. The cells share one kernel, used as in <a href="12-notebooks.html">Notebooks</a>; Shift+Enter runs a cell and moves on. The kernel starts in the open folder, so it can read the files there. Clearing the draft restarts the kernel too.</li>
+<li><strong>Notebook</strong>: Choose Python, Java (JShell), or an installed C or C++ kernel. Saving the notebook retains the selected standard. The cells share one kernel, used as in <a href="12-notebooks.html">Notebooks</a>; Shift+Enter runs a cell and moves on. When the status says <strong>Off</strong>, running a cell starts the kernel in the open folder so it can read the files there. Clearing the draft restarts the kernel too.</li>
 <li>In a Java program, try <code>System.out.println(42);</code>. Saving as a document adds a main method in <code>StemmaDraft.java</code>, leaving the draft untouched. If you wrote a public class, the suggested file name matches it.</li>
 <li><strong>Program</strong>: a piece of Python, Java, C or C++. Run or Cmd/Ctrl+Enter runs it, and what it prints, and asks for, is in the output panel below. It also runs in the open folder.</li>
 </ul>
@@ -106,13 +109,13 @@
 <p>An Excalidraw board, as in a <a href="22-drawing.html">drawing</a>'s tab, for a sketch that needs no file. &quot;Insert into note&quot; saves it as an <code>.excalidraw</code> file in the attachment folder of the note in front and embeds it at the cursor.</p>
 </div>
         <nav class="pager"><a href="20-shortcuts.html"><small>← Previous</small>Keyboard shortcuts</a><a href="22-drawing.html"><small>Next →</small>Drawing</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/en/21-scratchpad.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/en/21-scratchpad.md" target="_blank" rel="noopener">Chapter source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · Press F1 to read in the desktop app</div></article>
       <aside class="onpage"><b>On this page</b><nav class="toc"><a class="level-2" href="#opening-it">Opening it</a><a class="level-2" href="#drafts-stay">Drafts stay</a><a class="level-2" href="#clearing">Clearing</a><a class="level-2" href="#saving-as-a-document">Saving as a document</a><a class="level-2" href="#plot">Plot</a><a class="level-2" href="#calculator">Calculator</a><a class="level-2" href="#structure">Structure</a><a class="level-2" href="#code">Code</a><a class="level-2" href="#markdown">Markdown</a><a class="level-2" href="#drawing-board">Drawing board</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">Features</a><a href="../manual/01-getting-started.html">Manual</a>
-<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
+<a href="../practice.html">Exercises</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.md" target="_blank" rel="noopener">Changelog <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">Report an issue <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">App source <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../../assets/notices.txt">Notices</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

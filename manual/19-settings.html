@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>设置 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 设置 · 配色主题、笔记颜色和字体 / 动效 / 搜索设置 / 设置存在哪里">
+<title>设置 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 设置 · 配色主题、笔记颜色和字体 / 动效 / 搜索设置 / 设置存在哪里">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/19-settings.html">
-<meta property="og:title" content="设置 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 设置 · 配色主题、笔记颜色和字体 / 动效 / 搜索设置 / 设置存在哪里">
+<meta property="og:title" content="设置 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 设置 · 配色主题、笔记颜色和字体 / 动效 / 搜索设置 / 设置存在哪里">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -138,14 +138,14 @@
 </table></div>
 <p><strong>浅色和深色用不同配色</strong>：打开这个开关，上面就分成「浅色配色」和「深色配色」两排，各选一套，比如浅色用纸、深色用 Catppuccin Mocha。这时每张卡片只画那一种外观，名字也换成那一种的名字（冰川、星夜、Latte、Mocha、方格纸、黑板……）。刚打开时两排都是原来那套；关掉时留下现在显示的那一种的主题。以前的设置不用改，打开之前两种外观一直用同一套。</p>
 <p>主题管整个应用：侧栏、标签页、代码配色、callout、画图的曲线、终端和 Notebook 输出的颜色，结构式编辑器、画板和 3D 分子的底色也跟着变。「方格纸 / 黑板」给笔记加上网格（浅色）或粉笔灰（深色），「描图纸 / 蓝晒」在笔记页边加上细刻度。</p>
-<p>每套主题都有自己的标题、Callout、页签和大纲标记，草稿、Notebook 和手册也会跟着变。笔记标题右侧的小插画随主题和明暗变化。分栏太窄、隐藏笔记标题或进入专注模式时，插画会收起。</p>
-<p>以下各项可以在「设置 &gt; 外观」里分别开关，专注模式会暂时隐藏它们。插画不会写入文件，导出的 PDF 仍是白底。</p>
+<p>在「设置 &gt; 外观 &gt; 主题装饰」里，可以分别开关 <strong>Callout 装饰</strong>、<strong>笔记标题装饰</strong>、<strong>正文标题装饰</strong>和<strong>纸张底纹</strong>。例如，关掉 Callout 的主题边框仍能折叠提示框，关掉标题花边也能保留右上角的小插画。页签、文件树和大纲、草稿、Notebook 单元格、代码编辑器和使用手册也各有开关。这些选择适用于所有主题的浅色和深色外观，配色和自选字体照常保留。</p>
+<p>「外观 &gt; 插画」里的每一处都有「显示」和「动效」两个开关。只关「动效」可以保留静态插画，隐藏再显示时会记住原来的动效选择。插画不会写入文件或导出的 PDF。专注模式会暂时隐藏这三处插画和代码导航。</p>
 <ul>
+<li><strong>笔记页角插画</strong>在标题右侧，分栏太窄或隐藏标题时会收起。</li>
 <li><strong>文件树与大纲下方的插画</strong>只占列表剩下的空白。文件多时，列表优先。</li>
-<li><strong>笔记页脚插画</strong>在最后一行下面添一枚尾花。</li>
-<li><strong>笔记页角动效</strong>让标题旁的小插画偶尔动一下。关掉这项，插画就会保持静止，其他<a href="19-settings.html#动效">动效</a>不受影响。</li>
-<li><strong>代码导航</strong>在较宽的 Python、C、C++ 和 Java 编辑区右边显示附近的函数和注释。悬停在数字上看内容，点数字跳到对应行。也可以点代码区右上角的按钮收起或展开导航。</li>
+<li><strong>笔记页脚插画</strong>在笔记或 Markdown 草稿的末行下方。把文末滚到视野里，就能看到尾花。</li>
 </ul>
+<p>「外观 &gt; 主题」中的<strong>代码导航</strong>在较宽的 Python、C、C++ 和 Java 编辑区右边显示附近的函数和注释。悬停在数字上看内容，点数字跳到对应行。也可以点代码区右上角的按钮收起或展开导航。</p>
 <p><strong>笔记颜色</strong>：像 Obsidian 的 Style Settings 插件，在主题之上单独改强调色、笔记标题、一到六级标题、粗体、斜体、公式、链接和高亮的颜色。先选改「浅色」还是「深色」，两种外观各记各的；改过的颜色旁边有「跟随主题」按钮，点了就恢复主题的颜色。</p>
 <p><strong>LaTeX 语法高亮</strong>可以分别调整结构命令、环境名、一般命令、数学命令、公式内容、公式边界与对齐、引用键和注释的颜色。选好浅色或深色后，点色块看示例如何变化。点「跟随主题」可还原一项，点「全部跟随主题」可还原当前外观的全部 LaTeX 颜色。</p>
 <p><strong>字体</strong>：英文正文、中文正文、标题、代码各选一种。下面这些随 Stemma 一起安装，不用另外下载：</p>
@@ -179,7 +179,8 @@
 <p>「中文正文」或「标题」选了<strong>霞鹜文楷</strong>，字体预览上方就会出现「霞鹜文楷粗体描边」。拖动滑块，对比例句里加粗的「角动量」和旁边的英文。只有用文楷显示的粗体汉字会加厚，颜色跟着文字走。标题选「和正文一样」时跟随中文正文。</p>
 <p>描边宽度随字号缩放，默认 <code>0.025 em</code>，也就是 16 像素的字加 0.4 像素的描边。可以在 0 到 0.050 em 之间调整，调到 0 就只用字体自带的粗体。「恢复默认」回到 0.025 em。换用别的字体后，Stemma 会记住上次的宽度。</p>
 <h2 id="动效" data-translation="motion">动效</h2>
-<p>点进笔记，让标题留在视野里，停笔至少 4 秒。圣诞挂饰会轻轻摇晃，「2027」上方会绽开一朵烟花，猫咪会眨眨眼睛。分栏时，只有当前笔记的页角会动。打字、用输入法选词或拖选文字时，插画会静下来。不同主题的两次动作之间会留出 18 到 36 秒。</p>
+<p>点进笔记，停笔至少 4 秒。页角、侧栏和页脚中可见且开了动效的插画会轮流动，每次只动一处，播完至少歇 18 秒。分栏时，只有正在编辑的笔记和侧栏会参与。打字、用输入法选词、滚动或拖选时，插画会静下来。</p>
+<p>想先看侧栏，在「外观 &gt; 插画」只给文件树与大纲开启动效。用 Catppuccin 浅色外观，看看睡猫的后背和杯口的热气。换成圣诞主题，灯光会沿着松树一层层亮起来。</p>
 <p>做完一件事时，Stemma 也会给出一些提示。</p>
 <ul>
 <li>⇧⌘E 算出的结果（或 SymPy 算出来的）写进去时亮一下，后面带一个小勾。</li>
@@ -188,21 +189,21 @@
 <li>关掉自动保存时，按 ⌘S 存好后，标签页的关闭按钮变成小勾一会儿。</li>
 <li>番茄钟专注结束时，状态栏的计时器显示几秒「专注完成」和一片叶子。</li>
 </ul>
-<p>在「外观 &gt; 动效」里，<strong>动效</strong>默认跟随系统。选「开」可以看到完整动作，选「减少」只保留颜色变化，选「关」则连标记和计时器圆环的光点也一起隐藏。选「减少」「关」，或跟随系统且系统要求减少动态效果时，页角插画都会保持静止。</p>
+<p>在「外观 &gt; 动效」里，<strong>动效</strong>默认跟随系统。选「开」可以看到完整动作，选「减少」只保留颜色变化，选「关」则连标记和计时器圆环的光点也一起隐藏。选「减少」「关」，或跟随系统且系统要求减少动态效果时，这三处插画都会保持静止。</p>
 <p><strong>番茄钟画面</strong>可以选<a href="24-timer.html#专注小树林">专注小树林</a>、只有方格或不显示。</p>
 <h2 id="搜索设置" data-translation="searching-the-settings">搜索设置</h2>
 <p>分类列表上面的搜索框一次搜全部分类。输入的每个词都要找得到：在设置的名字、说明，或者所在的组名、分类名里（搜「保存」列出按保存时会做的所有事，搜「深色」列出和深色主题有关的设置）。中文名字也能用拼音首字母搜，比如 <code>zdbc</code> 找到「自动保存」。搜到的设置可以直接在这里改；分类名旁边的「打开这一页」跳到整页，按 Esc 清空搜索。</p>
 <h2 id="设置存在哪里" data-translation="where-settings-are-kept">设置存在哪里</h2>
-<p>设置是这台电脑上的，不跟着文件夹走：打开别的文件夹或测试沙盒，用的是同一套设置。Obsidian 库自己的设置（附件位置、模板文件夹、Callout Manager）从库的 <code>.obsidian/</code> 里读，不会被改动。</p>
+<p>设置由这台电脑上的所有文件夹共用。沙盒会临时保存「外观 &gt; 侧栏页签」和「编辑器 &gt; 格式栏按钮」的改动，包括格式栏开关。选「还原练习前布局」回到个人设置，或在退出时自动还原。「恢复默认」换成出厂布局。若想保留当前布局，点「应用到我的设置…」并确认，只同步这一组布局。Obsidian 库自己的设置（附件位置、模板文件夹、Callout Manager）从库的 <code>.obsidian/</code> 里读，不会被改动。</p>
 </div>
         <nav class="pager"><a href="18-chemistry.html"><small>← 上一章</small>化学</a><a href="20-shortcuts.html"><small>下一章 →</small>快捷键</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/19-settings.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/19-settings.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#配色主题笔记颜色和字体">配色主题、笔记颜色和字体</a><a class="level-2" href="#动效">动效</a><a class="level-2" href="#搜索设置">搜索设置</a><a class="level-2" href="#设置存在哪里">设置存在哪里</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PDF · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · PDF · 阅读 PDF / 标记 PDF / 导出 Word 文档 / 把笔记导出为 PDF / 交作业 / PDF 工具箱">
+<title>PDF · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · PDF · 阅读 PDF / 标记 PDF / 导出 Word 文档 / 把笔记导出为 PDF / 交作业 / PDF 工具箱">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/15-pdf.html">
-<meta property="og:title" content="PDF · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · PDF · 阅读 PDF / 标记 PDF / 导出 Word 文档 / 把笔记导出为 PDF / 交作业 / PDF 工具箱">
+<meta property="og:title" content="PDF · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · PDF · 阅读 PDF / 标记 PDF / 导出 Word 文档 / 把笔记导出为 PDF / 交作业 / PDF 工具箱">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,7 +19,7 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
@@ -49,13 +49,16 @@
 <p>改动自动存回 PDF 文件，别的 PDF 阅读器也能看到。</p>
 <h2 id="导出-word-文档" data-translation="exporting-a-word-document">导出 Word 文档</h2>
 <p>需要把稿件发给编辑继续修改时，打开 Markdown 笔记，选「文件 &gt; 导出 Word 文档 (.docx)…」。纸张、方向、页边距、字体、字号和行距沿用上次 PDF 设置，可以单独调整。点「导出…」选择保存位置。</p>
-<p>标题、正文、列表、引文、表格、网页链接、代码、加粗、斜体、下划线、删除线、可读取的本地图片和脚注都会带入文档。在 Word 里可以继续编辑脚注和常见的上下标、分式、根式。复杂公式会保留 LaTeX 原文，远程或无法读取的图片会保留说明文字。导出后如有提示，请检查对应位置。文首属性和隐藏注释不随稿件导出。</p>
+<p>保存前先核对文件名。原文检查和 PDF 一样，会列出笔记中的错误和警告。Word 转换提示会单独标出哪些图片将改用说明文字、哪些公式将保留 LaTeX。点一项可回到原文对应行，改好后重新打开导出窗口。也可以带着提示直接导出。</p>
+<p>标题会与下段一起排版。表格保留 Markdown 的列对齐方式，跨页重复表头。引文左侧有竖线，代码块用等宽字体和浅色底纹。</p>
+<p>标题、正文、列表、引文、表格、网页链接、代码、加粗、斜体、下划线、删除线、可读取的本地图片和脚注都会带入文档。常见的 LaTeX 会转换为 Word 原生公式，包括上下标、分式、根式、求和、向量、数集、矩阵和分段函数。在 Word 里点公式就可以修改其中一项。暂不支持的写法（如带说明的上花括号）会保留 LaTeX 原文，远程或无法读取的图片会保留说明文字。导出后如有提示，请检查对应位置。文首属性和隐藏注释不随稿件导出。</p>
 <h2 id="把笔记导出为-pdf" data-translation="exporting-a-note-to-pdf">把笔记导出为 PDF</h2>
 <p>打开一篇笔记，选「文件 &gt; 导出为 PDF…」。选项分成几个分区列在对话框左边，每个分区名下面写着它现在的设置；右边一边调一边看实时的分页预览：</p>
 <ul>
 <li>交作业：作业模式，每题一页，见<a href="15-pdf.html#交作业">交作业</a>。</li>
 <li>页面：纸张大小、方向、缩放和页边距。</li>
 <li>文字：字体、字号和行距；是否把文件名作为标题、是否在标题下显示属性、是否按标题生成 PDF 书签。「自动文字用英文」让 callout 标题（Problem、Solution、Proof…）等由应用加上的文字印成英文，界面是中文也一样，适合英文授课的课。</li>
+<li>打开「文件名作为标题」时，默认合并同名标题。比如 <code>实验记录.md</code> 以 <code># 实验记录</code> 开头，预览和 PDF 都只显示正文里的标题。要同时印出文件名，请在「文字」中关闭「同名时合并标题」。这项选择和编辑器的显示设置各自保存。</li>
 <li>脚注默认排在引用页底部。同一页重复引用只列一次。要沿用文末注，在「文字」下打开「将脚注集中排在文末」。</li>
 <li>页眉和页脚：<code>{title}</code> 文件名、<code>{page}</code> 页码、<code>{pages}</code> 总页数、<code>{date}</code> 日期，用 <code>|</code> 分成左、中、右三段。</li>
 <li>分页：在每个一级或二级标题前、在 <code>---</code> 横线处分页。单独一行写 <code>\newpage</code> 或 <code>\pagebreak</code> 总会分页。实时预览里，光标移开后，标记显示为「分页」小方框。点一下方框就能编辑原文。</li>
@@ -87,13 +90,13 @@
 </ul>
 </div>
         <nav class="pager"><a href="14-latex.html"><small>← 上一章</small>LaTeX</a><a href="16-organizing.html"><small>下一章 →</small>整理笔记</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/15-pdf.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/15-pdf.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
       <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#阅读-pdf">阅读 PDF</a><a class="level-2" href="#标记-pdf">标记 PDF</a><a class="level-2" href="#导出-word-文档">导出 Word 文档</a><a class="level-2" href="#把笔记导出为-pdf">把笔记导出为 PDF</a><a class="level-2" href="#交作业">交作业</a><a class="level-2" href="#pdf-工具箱">PDF 工具箱</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>

@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>整理笔记 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.1 · 整理笔记 · 搜索 / 在文件中替换 / 大纲 / Notebook 和 PDF / 编辑 PDF 的书签 / 链接面板 / 模板 / 文件历史">
+<title>整理笔记 · Stemma 使用手册</title><meta name="description" content="Stemma v0.16.2 · 整理笔记 · 搜索 / 在文件中替换 / 大纲 / Notebook 和 PDF / 编辑 PDF 的书签 / 链接面板 / 模板 / 文件历史 / 保存冲突">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="en" href="../en/manual/16-organizing.html">
-<meta property="og:title" content="整理笔记 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.1 · 整理笔记 · 搜索 / 在文件中替换 / 大纲 / Notebook 和 PDF / 编辑 PDF 的书签 / 链接面板 / 模板 / 文件历史">
+<meta property="og:title" content="整理笔记 · Stemma 使用手册"><meta property="og:description" content="Stemma v0.16.2 · 整理笔记 · 搜索 / 在文件中替换 / 大纲 / Notebook 和 PDF / 编辑 PDF 的书签 / 链接面板 / 模板 / 文件历史 / 保存冲突">
 <meta name="theme-color" content="#f9fbff">
 <link rel="stylesheet" href="../assets/katex.min.css"><script defer src="../assets/index-zh-CN.js"></script>
 <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
@@ -19,14 +19,14 @@
 </div></header>
 <main id="content"><div class="docs-grid">
       <aside class="library">
-        <div class="manual-head"><b>使用手册</b><small>v0.16.1</small>
+        <div class="manual-head"><b>使用手册</b><small>v0.16.2</small>
         <button id="open-list" aria-controls="chapters" aria-expanded="false">目录 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
         <label class="field"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></svg><input type="search" id="find" aria-label="搜索全部手册" placeholder="搜索全部手册"><kbd>/</kbd></label>
         <div id="result" hidden aria-live="polite"></div>
         <nav id="chapters" aria-label="使用手册"><a href="01-getting-started.html" ><span>01</span>入门</a><a href="02-editing.html" ><span>02</span>编辑笔记</a><a href="03-math.html" ><span>03</span>公式与 snippet</a><a href="04-callouts.html" ><span>04</span>Callout</a><a href="05-links.html" ><span>05</span>双链与图片</a><a href="06-obsidian-syntax.html" ><span>06</span>Obsidian 语法</a><a href="07-formulas.html" ><span>07</span>公式库与计算</a><a href="08-checking.html" ><span>08</span>核对推导</a><a href="09-symbolic.html" ><span>09</span>符号计算</a><a href="10-plotting.html" ><span>10</span>画图</a><a href="11-running-code.html" ><span>11</span>运行代码与终端</a><a href="12-notebooks.html" ><span>12</span>Notebook</a><a href="13-functions-and-docs.html" ><span>13</span>函数列表与文档</a><a href="14-latex.html" ><span>14</span>LaTeX</a><a href="15-pdf.html" ><span>15</span>PDF</a><a href="16-organizing.html" aria-current="page"><span>16</span>整理笔记</a><a href="17-browser.html" ><span>17</span>浏览器</a><a href="18-chemistry.html" ><span>18</span>化学</a><a href="19-settings.html" ><span>19</span>设置</a><a href="20-shortcuts.html" ><span>20</span>快捷键</a><a href="21-scratchpad.html" ><span>21</span>草稿栏</a><a href="22-drawing.html" ><span>22</span>画板</a><a href="23-exercises.html" ><span>23</span>练习和新手引导</a><a href="24-timer.html" ><span>24</span>计时器</a><a href="25-tasks.html" ><span>25</span>待办</a><a href="26-labs.html" ><span>26</span>虚拟实验</a></nav>
       </aside>
       <article class="reader"><div class="kicker">使用手册　 /　16</div><h1>整理笔记</h1>
-        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#搜索">搜索</a><a class="level-2" href="#在文件中替换">在文件中替换</a><a class="level-2" href="#大纲">大纲</a><a class="level-3" href="#notebook-和-pdf">Notebook 和 PDF</a><a class="level-3" href="#编辑-pdf-的书签">编辑 PDF 的书签</a><a class="level-2" href="#链接面板">链接面板</a><a class="level-2" href="#模板">模板</a><a class="level-2" href="#文件历史">文件历史</a></div></details>
+        <details class="toc-mobile"><summary>本章目录</summary><div class="toc"><a class="level-2" href="#搜索">搜索</a><a class="level-2" href="#在文件中替换">在文件中替换</a><a class="level-2" href="#大纲">大纲</a><a class="level-3" href="#notebook-和-pdf">Notebook 和 PDF</a><a class="level-3" href="#编辑-pdf-的书签">编辑 PDF 的书签</a><a class="level-2" href="#链接面板">链接面板</a><a class="level-2" href="#模板">模板</a><a class="level-2" href="#文件历史">文件历史</a><a class="level-2" href="#保存冲突">保存冲突</a></div></details>
         <div class="prose"><h2 id="搜索" data-translation="search">搜索</h2>
 <p>点标题栏中间的搜索框，或按 Cmd/Ctrl+P：</p>
 <ul>
@@ -44,6 +44,7 @@
 <li>按住 Cmd（Windows 和 Linux 上用 Ctrl）把鼠标停在一条结果上，可以查看这一处替换和前后各三行原文。把鼠标移进预览可以滚动查看长行。「设置 &gt; 通用 &gt; 链接预览」也控制这里的预览，可以改成直接悬停或关闭。</li>
 <li>鼠标停在一行上（或用方向键选中），右边有「替换」和「×」：替换只换这一处，× 把这一处从列表里去掉、不替换。文件那一行的两个按钮作用于整个文件。</li>
 <li>「全部替换」替换列表里剩下的所有匹配。快捷键：Cmd/Ctrl+Enter 替换选中的这一处，Cmd/Ctrl+Shift+Enter 全部替换。</li>
+<li>先看「全部替换」旁的文件数。按 Tab 可依次到达输入框、匹配选项、替换按钮和可用的「撤销」。聚焦按钮后按 Enter 或空格确认。用鼠标时只在主键点下并在按钮内松开时执行。要打开文件菜单，请右键点匹配的文字。</li>
 <li>替换后上面显示换了多少处，点「撤销」把这次替换的所有文件改回去（之后又被改过的文件不动，会列出来）。开着的文件在编辑器里改，也可以在那个文件里按 Cmd/Ctrl+Z 单独撤销。</li>
 <li>打开了「正则表达式」时，「替换为」里可以用 <code>$1</code>、<code>$2</code>、<code>$&lt;名字&gt;</code> 引用括号里匹配到的部分，<code>$&amp;</code> 是整个匹配，<code>$$</code> 是一个 <code>$</code>。比如把 <code>\\vec\{(\w)\}</code> 换成 <code>\mathbf{$1}</code>，所有 <code>\vec{v}</code> 都变成 <code>\mathbf{v}</code>。</li>
 <li>匹配只在一行之内找。Notebook（<code>.ipynb</code>）的内容能搜，但不在这里替换，打开它在单元格里改。</li>
@@ -101,15 +102,23 @@
 <li>默认只给笔记（Markdown）留历史。在「设置 &gt; 通用 &gt; 保存 &gt; 保留历史的文件」里可以再勾上 LaTeX、代码、Notebook、画板、结构式（.ket、.mol、.cdxml 等）和其它文本文件。PDF、图片和 .cdx 这类非文本文件没有历史。</li>
 <li>也可以在同一处关掉整个文件历史。</li>
 </ul>
+<h2 id="保存冲突" data-translation="save-conflicts">保存冲突</h2>
+<ul>
+<li>如果自己还没保存，另一个程序也改了同一文件，Stemma 会暂停写入。点「比较差异」查看磁盘版本（−）和自己的修改（+）。收起提示后，点底栏的「磁盘上的文件已变化」可以重新打开。</li>
+<li>想保留两个版本，点「另存我的副本」。例如，原来的「推导.md」显示磁盘上的内容，自己的修改会存到旁边的「推导-2.md」。重名会继续编号。</li>
+<li>只想保留磁盘版可选「从磁盘重新加载」。确定要用自己的修改替换磁盘版时，在比较窗口点「覆盖…」再确认。如果磁盘版又变了，先重新核对。</li>
+<li>如果原文件已移走或删除，选「在原处重建」或「另存我的副本」。重建不会覆盖后来出现在原位置的文件。</li>
+<li>在 Stemma 里移到废纸篓时也要留意未保存的文件。选「先保存再移入」时，如果保存冲突或写入失败，这批文件都会留在原处。</li>
+</ul>
 </div>
         <nav class="pager"><a href="15-pdf.html"><small>← 上一章</small>PDF</a><a href="17-browser.html"><small>下一章 →</small>浏览器</a></nav>
-        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.1/manual/zh-CN/16-organizing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
-      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#搜索">搜索</a><a class="level-2" href="#在文件中替换">在文件中替换</a><a class="level-2" href="#大纲">大纲</a><a class="level-3" href="#notebook-和-pdf">Notebook 和 PDF</a><a class="level-3" href="#编辑-pdf-的书签">编辑 PDF 的书签</a><a class="level-2" href="#链接面板">链接面板</a><a class="level-2" href="#模板">模板</a><a class="level-2" href="#文件历史">文件历史</a></nav></aside>
+        <div class="source"><a href="https://github.com/Driver066/stemma/blob/v0.16.2/manual/zh-CN/16-organizing.md" target="_blank" rel="noopener">手册原文 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · 桌面版按 F1 也能查阅</div></article>
+      <aside class="onpage"><b>本章目录</b><nav class="toc"><a class="level-2" href="#搜索">搜索</a><a class="level-2" href="#在文件中替换">在文件中替换</a><a class="level-2" href="#大纲">大纲</a><a class="level-3" href="#notebook-和-pdf">Notebook 和 PDF</a><a class="level-3" href="#编辑-pdf-的书签">编辑 PDF 的书签</a><a class="level-2" href="#链接面板">链接面板</a><a class="level-2" href="#模板">模板</a><a class="level-2" href="#文件历史">文件历史</a><a class="level-2" href="#保存冲突">保存冲突</a></nav></aside>
     </div></main>
 <footer><div class="wrap end"><div><a href="../index.html" class="brand"><img src="../assets/icon.png" width="41" height="41" alt="">Stemma</a><p>© 2026 Xiaocheng Zhu · <a href="../assets/LICENSE.txt">GPL-3.0-or-later</a></p></div><div class="endlinks">
 <a href="../features.html">功能目录</a><a href="../manual/01-getting-started.html">使用手册</a>
-<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.1/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="https://github.com/Driver066/stemma/tree/v0.16.1" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
+<a href="../practice.html">沙盒练习</a> <a href="https://github.com/Driver066/stemma/blob/v0.16.2/CHANGELOG.zh-CN.md" target="_blank" rel="noopener">更新日志 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="https://github.com/Driver066/stemma/issues" target="_blank" rel="noopener">反馈问题 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a href="https://github.com/Driver066/stemma/tree/v0.16.2" target="_blank" rel="noopener">软件源码 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../assets/notices.txt">第三方许可</a>
 </div></div></footer>
 <dialog class="lightbox" aria-label="应用截图"><form method="dialog"><button aria-label="关闭"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><div class="zoomview"></div></dialog>
 </body></html>
