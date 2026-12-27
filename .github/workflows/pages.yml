@@ -118,14 +118,19 @@ jobs:
               commit -m "Publish Stemma website from ${GITHUB_SHA:0:12}"
             git push origin HEAD:refs/heads/gh-pages
           fi
-          # A push using GITHUB_TOKEN does not trigger a Pages build. Also retry
-          # a previous interrupted publication when there is no new content.
+          # Pages may enqueue a branch build before the push returns. Allow for
+          # propagation and request one only if the new revision still needs it.
           head=$(git rev-parse HEAD)
-          if gh api "$endpoint/builds/latest" | jq -e --arg head "$head" '.commit == $head and .status == "built"'; then
-            echo "Pages has already built $head."
-          else
-            gh api --method POST "$endpoint/builds"
-          fi
+          for delay in 0 3 6 10; do
+            sleep "$delay"
+            builds=$(gh api "$endpoint/builds?per_page=5")
+            if jq -e --arg head "$head" 'any(.[]; .commit == $head and
+              (.status == "queued" or .status == "building" or .status == "built"))' <<< "$builds"; then
+              echo "Pages already has a build for $head."
+              exit 0
+            fi
+          done
+          gh api --method POST "$endpoint/builds"
   deploy:
     needs: build
     if: needs.build.outputs.publish == 'workflow' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
