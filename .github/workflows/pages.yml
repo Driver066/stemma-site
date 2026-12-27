@@ -1,0 +1,82 @@
+name: Stemma website
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      publish: ${{ steps.release.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Resolve a published desktop version
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIN: ${{ vars.STEMMA_TAG }}
+        run: |
+          set -euo pipefail
+          endpoint=latest
+          if [[ -n "$PIN" ]]; then
+            [[ "$PIN" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            endpoint="tags/$PIN"
+          fi
+          gh api "repos/Driver066/stemma/releases/$endpoint" > release.json
+          tag=$(jq -er 'select(.prerelease == false and .draft == false and .published_at != null) | .tag_name' release.json)
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          if [[ -n "$PIN" ]]; then test "$tag" = "$PIN"; fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          # Pull requests build and test without enabling a deployment.
+          publish=false
+          if [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_EVENT_NAME" != pull_request ]]; then
+            publish=true
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          repository: Driver066/stemma
+          ref: refs/tags/${{ steps.release.outputs.tag }}
+          path: upstream
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.release.outputs.publish == 'true'
+        with:
+          path: dist
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy static pages
+        id: deployment
+        uses: actions/deploy-pages@v5
