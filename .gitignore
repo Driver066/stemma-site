@@ -1,0 +1,8 @@
+node_modules/
+dist/
+upstream/
+release.json
+.vscode/
+.cache/
+review/
+.DS_Store
